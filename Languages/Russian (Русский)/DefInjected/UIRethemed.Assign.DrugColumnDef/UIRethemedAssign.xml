@@ -1,5 +1,3 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <UIRethemedAssign_OnlyIfToleranceBelow.label>толерантность ниже</UIRethemedAssign_OnlyIfToleranceBelow.label>
-  <UIRethemedAssign_OnlyIfToleranceBelow.description>Поселенец принимает вещество, только пока его толерантность к нему ниже этого значения.</UIRethemedAssign_OnlyIfToleranceBelow.description>
 </LanguageData>

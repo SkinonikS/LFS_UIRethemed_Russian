@@ -198,36 +198,4 @@
   <Pollution.description>Насколько загрязнена клетка. Показывается, только если загрязнение есть.</Pollution.description>
   <Distance.label>расстояние</Distance.label>
   <Distance.description>Сколько клеток до вашей ближайшей колонии.</Distance.description>
-  <ReGrowth_WeakestFertility.label>худшее плодородие</ReGrowth_WeakestFertility.label>
-  <ReGrowth_WeakestFertility.description>Наименее плодородная почва в зоне, из модуля Smart Farming для ReGrowth 2. Там культура растёт медленнее всего.</ReGrowth_WeakestFertility.description>
-  <ReGrowth_PotentialNutrition.label>возможная питательность</ReGrowth_PotentialNutrition.label>
-  <ReGrowth_PotentialNutrition.description>Питательность, которую даст урожай зоны при сборе, из модуля Smart Farming для ReGrowth 2.</ReGrowth_PotentialNutrition.description>
-  <ReGrowth_EarliestHarvest.label>самый ранний сбор</ReGrowth_EarliestHarvest.label>
-  <ReGrowth_EarliestHarvest.description>Первый день, когда урожай зоны можно собрать, по прогнозу погоды и сезонов модуля Smart Farming для ReGrowth 2. Красным, если прогноз — растения погибнут раньше. Показывается, пока урожай не готов.</ReGrowth_EarliestHarvest.description>
-  <ReGrowth_EarliestHarvest.noText>Погибнет раньше</ReGrowth_EarliestHarvest.noText>
-  <SmartFarming_WeakestFertility.label>худшее плодородие</SmartFarming_WeakestFertility.label>
-  <SmartFarming_WeakestFertility.description>Наименее плодородная почва в зоне, из Smart Farming. Там культура растёт медленнее всего.</SmartFarming_WeakestFertility.description>
-  <SmartFarming_PotentialNutrition.label>возможная питательность</SmartFarming_PotentialNutrition.label>
-  <SmartFarming_PotentialNutrition.description>Питательность, которую даст урожай зоны при сборе, из Smart Farming.</SmartFarming_PotentialNutrition.description>
-  <SmartFarming_EarliestHarvest.label>самый ранний сбор</SmartFarming_EarliestHarvest.label>
-  <SmartFarming_EarliestHarvest.description>Первый день, когда урожай зоны можно собрать, по прогнозу погоды и сезонов Smart Farming. Красным, если прогноз — растения погибнут раньше. Показывается, пока урожай не готов.</SmartFarming_EarliestHarvest.description>
-  <SmartFarming_EarliestHarvest.noText>Погибнет раньше</SmartFarming_EarliestHarvest.noText>
-  <VehicleStatus.label>состояние</VehicleStatus.label>
-  <VehicleStatus.description>Работает ли двигатель; красным, если транспорт не может двигаться.</VehicleStatus.description>
-  <VehicleStatus.yesText>Двигатель вкл.</VehicleStatus.yesText>
-  <VehicleStatus.noText>Двигатель выкл.</VehicleStatus.noText>
-  <VehicleStatus.warnText>Не может двигаться</VehicleStatus.warnText>
-  <VehicleHealth.label>здоровье</VehicleHealth.label>
-  <VehicleHealth.description>Здоровье транспорта по всем его компонентам.</VehicleHealth.description>
-  <VehicleCrew.label>экипаж</VehicleCrew.label>
-  <VehicleCrew.description>Кто на борту против числа мест; красным, пока не хватает экипажа для движения.</VehicleCrew.description>
-  <VehicleCrew.warnText>Не хватает экипажа для движения.</VehicleCrew.warnText>
-  <VehicleFuel.label>топливо</VehicleFuel.label>
-  <VehicleFuel.description>Топливо транспорта или заряд электрического против объёма бака.</VehicleFuel.description>
-  <VehicleCargo.label>груз</VehicleCargo.label>
-  <VehicleCargo.description>Сколько транспорт везёт против грузоподъёмности.</VehicleCargo.description>
-  <VehicleSpeed.label>скорость</VehicleSpeed.label>
-  <VehicleSpeed.description>Скорость транспорта в клетках в секунду.</VehicleSpeed.description>
-  <VehicleMass.label>масса</VehicleMass.label>
-  <VehicleMass.description>Собственная масса транспорта.</VehicleMass.description>
 </LanguageData>

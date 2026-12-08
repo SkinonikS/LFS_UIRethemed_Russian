@@ -50,6 +50,4 @@
   <WorldObject.description>Любое другое место на карте мира: караваны, лагеря, места заданий.</WorldObject.description>
   <WorldTile.label>клетка мира</WorldTile.label>
   <WorldTile.description>Клетка на карте мира, на которой ничего не выбрано.</WorldTile.description>
-  <Vehicle.label>транспорт</Vehicle.label>
-  <Vehicle.description>Транспорт из Vehicle Framework, Vanilla Vehicles Expanded или другого мода на его основе.</Vehicle.description>
 </LanguageData>

@@ -48,7 +48,7 @@
   <UIRethemedFactions_Group_Traits>Особенности</UIRethemedFactions_Group_Traits>
   <UIRethemedFactions_Group_Dev>Разработка</UIRethemedFactions_Group_Dev>
   <UIRethemedFactions_ShowAll>Показать скрытые</UIRethemedFactions_ShowAll>
-  <UIRethemedFactions_ShowAllTip>Стандартное «Показать все» режима разработчика: показывает и скрытые фракции (число — сколько их).</UIRethemedFactions_ShowAllTip>
+  <UIRethemedFactions_ShowAllTip>Показывает и скрытые фракции ({0}), как настройка режима разработчика в игре. Есть только при включённом режиме разработчика.</UIRethemedFactions_ShowAllTip>
   <UIRethemedFactions_TraitCycleTip>Щёлкните, чтобы показать только фракции с этим, ещё раз — только без этого, и ещё раз — отключить фильтр.</UIRethemedFactions_TraitCycleTip>
   <UIRethemedFactions_Trait_Trade>Открыты для торговли</UIRethemedFactions_Trait_Trade>
   <UIRethemedFactions_Trait_TradeTip>Не враждебны, есть поселения для посещения или торговцы, которых можно вызвать.</UIRethemedFactions_Trait_TradeTip>

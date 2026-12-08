@@ -1,8 +1,3 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <UIRethemedIdeology_AlliedIdeologies.description>Задать, какие идеолигии союзны и какая из двух доминирует.</UIRethemedIdeology_AlliedIdeologies.description>
-  <UIRethemedIdeology_TheseAreOurPeople_Factions.label>Фракции</UIRethemedIdeology_TheseAreOurPeople_Factions.label>
-  <UIRethemedIdeology_TheseAreOurPeople_Factions.description>Перейти на страницу «Фракции»: фракции этого мира, их уставы и отношения с вами.</UIRethemedIdeology_TheseAreOurPeople_Factions.description>
-  <UIRethemedIdeology_TheseAreOurPeople_People.label>Люди</UIRethemedIdeology_TheseAreOurPeople_People.label>
-  <UIRethemedIdeology_TheseAreOurPeople_People.description>Перейти на страницу «Люди»: люди, известные вашей колонии, их положение и что они для вас сделают.</UIRethemedIdeology_TheseAreOurPeople_People.description>
 </LanguageData>

@@ -1,7 +1,3 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <UIRethemedCore_AnimalTraits.label>черты животных</UIRethemedCore_AnimalTraits.label>
-  <UIRethemedCore_AnimalTraits.description>Есть хотя бы одна собственная черта.</UIRethemedCore_AnimalTraits.description>
-  <UIRethemedCore_AnimalGenes.label>гены животных</UIRethemedCore_AnimalGenes.label>
-  <UIRethemedCore_AnimalGenes.description>Есть хотя бы один ген, который помогает или мешает.</UIRethemedCore_AnimalGenes.description>
 </LanguageData>

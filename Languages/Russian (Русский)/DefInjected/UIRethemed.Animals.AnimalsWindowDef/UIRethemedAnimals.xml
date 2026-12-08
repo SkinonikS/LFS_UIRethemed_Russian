@@ -1,7 +1,3 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <UIRethemedAnimals_AnimalTraitsSpare.label>щадящие черты</UIRethemedAnimals_AnimalTraitsSpare.label>
-  <UIRethemedAnimals_AnimalTraitsSpare.description>Выбрать черты, которые не дают автоматически забить животное. Окно Animal Traits System.</UIRethemedAnimals_AnimalTraitsSpare.description>
-  <UIRethemedAnimals_AnimalTraitsCull.label>черты на забой</UIRethemedAnimals_AnimalTraitsCull.label>
-  <UIRethemedAnimals_AnimalTraitsCull.description>Выбрать черты, отмечающие животное на забой, если его не спасает щадящая черта. Окно Animal Traits System.</UIRethemedAnimals_AnimalTraitsCull.description>
 </LanguageData>

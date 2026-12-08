@@ -51,7 +51,7 @@
   <UIRethemedWork_NoColonists>Нет поселенцев, которым можно дать работу.</UIRethemedWork_NoColonists>
   <UIRethemedWork_NoneShown>Никто не подходит под поиск и фильтры.</UIRethemedWork_NoneShown>
   <UIRethemedWork_PickGroup>Выбрать всех в группе</UIRethemedWork_PickGroup>
-  <UIRethemedWork_PickGroupTip>Выбрать их всех для панели под списком или снять выбор, если все уже выбраны.</UIRethemedWork_PickGroupTip>
+  <UIRethemedWork_PickGroupTip>Выбрать всех в «{0}» или никого, если выбраны все.</UIRethemedWork_PickGroupTip>
   <UIRethemedWork_RowTip>Щёлкните, чтобы выбрать для панели под списком: Ctrl добавляет или убирает одного, Shift — диапазон. Двойной щелчок — перейти к нему, ПКМ — другие действия.</UIRethemedWork_RowTip>
   <UIRethemedWork_ShownOf>Показано {0} из {1}</UIRethemedWork_ShownOf>
   <UIRethemedWork_SortNameTip>Сортировать по имени, ещё раз — перевернуть.</UIRethemedWork_SortNameTip>

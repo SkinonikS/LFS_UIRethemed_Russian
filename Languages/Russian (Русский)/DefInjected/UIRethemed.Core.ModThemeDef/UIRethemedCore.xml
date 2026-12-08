@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedInspectorTabs_Theme.label>вкладки инспектора</UIRethemedInspectorTabs_Theme.label>
+  <UIRethemedInspectorTabs_Theme.description>Вкладки «Персона», «Вещи», «Социум», «Нужды», «Здоровье», «Обучение» и «Журнал», а также «Местность» и «Планета» на карте мира.</UIRethemedInspectorTabs_Theme.description>
+  <UIRethemedMainBar_Theme.label>главная панель</UIRethemedMainBar_Theme.label>
+  <UIRethemedMainBar_Theme.description>Нижняя панель, её показатели и выпадающие меню, а также меню игры.</UIRethemedMainBar_Theme.description>
+  <UIRethemedNotifications_Theme.label>уведомления</UIRethemedNotifications_Theme.label>
+  <UIRethemedNotifications_Theme.description>Письма, игровые условия и оповещения на карте, их заголовки и «Календарь».</UIRethemedNotifications_Theme.description>
+  <UIRethemedColonistCard_Theme.label>карточка поселенца</UIRethemedColonistCard_Theme.label>
+  <UIRethemedColonistCard_Theme.description>Карточка поселенца в левом нижнем углу и кнопки вкладок на ней.</UIRethemedColonistCard_Theme.description>
+  <UIRethemedWildlife_Theme.label>фауна</UIRethemedWildlife_Theme.label>
+  <UIRethemedWildlife_Theme.description>Вкладка «Фауна»: заголовок, панели, список и подробности, а также цвета угроз.</UIRethemedWildlife_Theme.description>
+  <UIRethemedQuests_Theme.label>задания</UIRethemedQuests_Theme.label>
+  <UIRethemedQuests_Theme.description>Вкладка «Задания» и предпочтения наград: заголовки, панели, список и подробности, а также цвета состояния задания.</UIRethemedQuests_Theme.description>
+  <UIRethemedArchitect_Theme.label>проекты</UIRethemedArchitect_Theme.label>
+  <UIRethemedArchitect_Theme.description>Вкладка «Проекты»: заголовок, панели, карточки, подробности, меню и круг избранного, а также цвета того, что колония может построить.</UIRethemedArchitect_Theme.description>
+  <UIRethemedHistory_Theme.label>история</UIRethemedHistory_Theme.label>
+  <UIRethemedHistory_Theme.description>Вкладка «История»: графики, богатство, архив, угрозы и статистика.</UIRethemedHistory_Theme.description>
+  <UIRethemedAnimals_Theme.label>питомцы</UIRethemedAnimals_Theme.label>
+  <UIRethemedAnimals_Theme.description>Вкладка «Питомцы»: заголовок, панели, таблица и подробности, оформленные окна и цвета состояния животного.</UIRethemedAnimals_Theme.description>
+  <UIRethemedCore_Theme.label>черты</UIRethemedCore_Theme.label>
+  <UIRethemedCore_Theme.description>Как выглядят черты, фракции и пол во всех модах UI Rethemed: зелёный — что помогает поселенцу, красный — что вредит, жёлтый — и то и другое, синий — кто он, фиолетовый — психическое; зелёный — союзная фракция, синий — нейтральная, красный — враждебная; свой цвет для символа каждого пола; жёлтый — галочка, где включено не всё; и чёрный туман пустоты, переходящий в фиолетовый, — при любой палитре.</UIRethemedCore_Theme.description>
+  <UIRethemedFactions_Theme.label>фракции</UIRethemedFactions_Theme.label>
+  <UIRethemedFactions_Theme.description>Вкладка «Фракции»: заголовок, список, граф и подробности, а также цвета отношений с фракцией.</UIRethemedFactions_Theme.description>
+  <UIRethemedIdeology_Theme.label>идеолигия</UIRethemedIdeology_Theme.label>
+  <UIRethemedIdeology_Theme.description>Вкладка «Идеолигия» и оформляемые ею окна идеолигии: заголовки, панели, графы и карточки, а также цвета состояния.</UIRethemedIdeology_Theme.description>
+  <UIRethemedWork_Theme.label>работа</UIRethemedWork_Theme.label>
+  <UIRethemedWork_Theme.description>Вкладка «Работа»: ячейки приоритетов, заголовки, строки и виды поселенцев, а также узоры на заголовках и слотах.</UIRethemedWork_Theme.description>
+  <UIRethemedRelationships_Theme.label>отношения</UIRethemedRelationships_Theme.label>
+  <UIRethemedInfoCard_Theme.label>информация</UIRethemedInfoCard_Theme.label>
+  <UIRethemedInfoCard_Theme.description>Окно информации, открываемое кнопками «i»: заголовок, шапка, список параметров и подробности.</UIRethemedInfoCard_Theme.description>
+  <UIRethemedSchedule_Theme.label>расписание</UIRethemedSchedule_Theme.label>
+  <UIRethemedSchedule_Theme.description>Вкладка «Расписание»: заголовок, занятия, часы и зоны поселенцев, а также цвета времени суток.</UIRethemedSchedule_Theme.description>
+  <UIRethemedColonistPortrait_Theme.label>панель поселенцев</UIRethemedColonistPortrait_Theme.label>
+  <UIRethemedColonistPortrait_Theme.description>Панель поселенцев, её группы и меню.</UIRethemedColonistPortrait_Theme.description>
+  <UIRethemedLoadingScreen_Theme.label>экран загрузки</UIRethemedLoadingScreen_Theme.label>
+  <UIRethemedLoadingScreen_Theme.description>Фоны загрузки и окно загрузки.</UIRethemedLoadingScreen_Theme.description>
+  <UIRethemedAssign_Theme.label>назначения</UIRethemedAssign_Theme.label>
+  <UIRethemedAssign_Theme.description>Вкладка «Назначения» и окна политик: заголовки, политики поселенцев, лечение, реакции и носимое, а также цвета их значений.</UIRethemedAssign_Theme.description>
+</LanguageData>

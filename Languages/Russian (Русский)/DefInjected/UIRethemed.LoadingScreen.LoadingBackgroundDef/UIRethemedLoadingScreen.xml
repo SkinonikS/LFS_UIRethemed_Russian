@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Space.label>гипердвигатель</Space.label>
+  <Space.description>Полёт мимо звёзд и планет.</Space.description>
+  <DropPod.label>десантная капсула</DropPod.label>
+  <DropPod.description>Падение сквозь небо вместе с другими капсулами.</DropPod.description>
+  <Ocean.label>глубокий океан</Ocean.label>
+  <Ocean.description>Погружение мимо косяков рыб.</Ocean.description>
+  <Neolithic.label>неолит</Neolithic.label>
+  <Neolithic.description>Костёр в лесу, днём или ночью.</Neolithic.description>
+  <Archotech.label>архотех</Archotech.label>
+  <Archotech.description>Архонексус среди деревьев анимы.</Archotech.description>
+  <Battle.label>битва</Battle.label>
+  <Battle.description>Поселенцы сдерживают механоидов.</Battle.description>
+  <ThroneRoom.label>тронный зал</ThroneRoom.label>
+  <ThroneRoom.description>Стелларх на троне.</ThroneRoom.description>
+  <RoyalLanding.label>королевская посадка</RoyalLanding.label>
+  <RoyalLanding.description>Шаттл распорядителя приземляется.</RoyalLanding.description>
+</LanguageData>

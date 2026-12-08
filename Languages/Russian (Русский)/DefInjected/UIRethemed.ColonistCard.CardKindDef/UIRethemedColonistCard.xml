@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Person.label>человек</Person.label>
+  <Person.description>Поселенцы и все остальные гуманоиды: заключённые, рабы, гости, налётчики. Рядом с портретом, затем на всю ширину карточки под ним: метки, показатели, занятие и эффекты состояния — такие же блоки, как остальные.</Person.description>
+  <Animal.label>животное</Animal.label>
+  <Animal.description>Прирученные животные — ваши или другой фракции. Рядом с портретом, затем на всю ширину карточки под ним: метки, показатели, занятие и эффекты состояния — такие же блоки, как остальные.</Animal.description>
+  <WildAnimal.label>дикое животное</WildAnimal.label>
+  <WildAnimal.description>Животные без фракции, включая бешеных. Рядом с портретом, затем на всю ширину карточки под ним: метки, показатели, занятие и эффекты состояния — такие же блоки, как остальные.</WildAnimal.description>
+  <Crop.label>посев</Crop.label>
+  <Crop.description>Растение, посаженное вашими поселенцами или растущее в зоне выращивания.</Crop.description>
+  <Plant.label>дикое растение или дерево</Plant.label>
+  <Plant.description>Любое другое растение: трава, кусты, деревья.</Plant.description>
+  <GrowingZone.label>зона выращивания</GrowingZone.label>
+  <GrowingZone.description>Зона выращивания и состояние её урожая по всей зоне.</GrowingZone.description>
+  <FishingZone.label>зона рыбалки</FishingZone.label>
+  <FishingZone.description>Зона рыбалки и сколько рыбы в её воде.</FishingZone.description>
+  <Stockpile.label>склад</Stockpile.label>
+  <Stockpile.description>Складская зона, её заполненность и содержимое.</Stockpile.description>
+  <Storage.label>хранилище</Storage.label>
+  <Storage.description>Полка или любая другая постройка для хранения, её заполненность и содержимое.</Storage.description>
+  <RangedWeapon.label>дальнобойное оружие</RangedWeapon.label>
+  <RangedWeapon.description>Ружьё, лук или любое другое лежащее дальнобойное оружие.</RangedWeapon.description>
+  <MeleeWeapon.label>оружие ближнего боя</MeleeWeapon.label>
+  <MeleeWeapon.description>Клинок, дубина или любое другое лежащее оружие ближнего боя.</MeleeWeapon.description>
+  <Apparel.label>одежда</Apparel.label>
+  <Apparel.description>Одежда, броня и всё остальное, что можно надеть.</Apparel.description>
+  <Medicine.label>медикаменты или вещества</Medicine.label>
+  <Medicine.description>Медикаменты и вещества — от пива до люцифериума.</Medicine.description>
+  <Food.label>еда</Food.label>
+  <Food.description>Блюда, сырая еда и всё остальное, чем можно питаться.</Food.description>
+  <Turret.label>турель</Turret.label>
+  <Turret.description>Турель и её орудие.</Turret.description>
+  <Workbench.label>верстак</Workbench.label>
+  <Workbench.description>Место, принимающее заказы: места для ремесла, плиты, кузницы, разделочные столы, лаборатории веществ.</Workbench.description>
+  <ResearchBench.label>исследовательский стол</ResearchBench.label>
+  <ResearchBench.description>Исследовательский стол, простой или высокотехнологичный.</ResearchBench.description>
+  <Bed.label>кровать</Bed.label>
+  <Bed.description>Кровать или спальное место — человека или животного — и комната, где оно стоит.</Bed.description>
+  <Drill.label>глубинный бур</Drill.label>
+  <Drill.description>Глубинный бур, что он добывает из недр и сколько до следующей порции.</Drill.description>
+  <Building.label>постройка</Building.label>
+  <Building.description>Любая другая постройка: мебель, искусство, энергетика, стены.</Building.description>
+  <Corpse.label>тело</Corpse.label>
+  <Corpse.description>Тело человека или животного с портретом того, кем он был. Рядом с портретом, затем на всю ширину карточки под ним.</Corpse.description>
+  <Item.label>предмет</Item.label>
+  <Item.description>Любой другой предмет: ресурсы, материалы, тела, артефакты.</Item.description>
+  <Settlement.label>поселение</Settlement.label>
+  <Settlement.description>Поселение на карте мира — ваше или другой фракции.</Settlement.description>
+  <WorldObject.label>место на карте мира</WorldObject.label>
+  <WorldObject.description>Любое другое место на карте мира: караваны, лагеря, места заданий.</WorldObject.description>
+  <WorldTile.label>клетка мира</WorldTile.label>
+  <WorldTile.description>Клетка на карте мира, на которой ничего не выбрано.</WorldTile.description>
+  <Vehicle.label>транспорт</Vehicle.label>
+  <Vehicle.description>Транспорт из Vehicle Framework, Vanilla Vehicles Expanded или другого мода на его основе.</Vehicle.description>
+</LanguageData>

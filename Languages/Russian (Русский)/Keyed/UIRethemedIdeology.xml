@@ -288,4 +288,84 @@
   <UIRethemedIdeology_Settings_RiskTip>Последователь с уверенностью на этом уровне или ниже отмечается как находящийся под угрозой.</UIRethemedIdeology_Settings_RiskTip>
   <UIRethemedIdeology_Settings_StyleInCore>Анимации и шестерёнка настроек находятся в настройках UI Rethemed - Ядро.</UIRethemedIdeology_Settings_StyleInCore>
   <UIRethemedIdeology_Settings_StyleInCoreTip>Они общие для всех модов UI Rethemed, поэтому задаются один раз — в Ядре.</UIRethemedIdeology_Settings_StyleInCoreTip>
+
+  <!-- Добавлено 2026-12-08 -->
+  <UIRethemedIdeology_WindowsPart>Окна идеолигии</UIRethemedIdeology_WindowsPart>
+  <UIRethemedIdeology_Dev_Reform>Реформировать сейчас</UIRethemedIdeology_Dev_Reform>
+  <UIRethemedIdeology_Dev_ReformTip>Открывает окно реформы игры независимо от очков развития. Завершение реформы обнуляет их.</UIRethemedIdeology_Dev_ReformTip>
+  <UIRethemedIdeology_Edit>Изменить</UIRethemedIdeology_Edit>
+  <UIRethemedIdeology_EditTip>Что редактор игры предлагает для того, что показано на этой странице. Выберите что-нибудь на странице, чтобы изменить.</UIRethemedIdeology_EditTip>
+  <UIRethemedIdeology_Edit_AddTip>Открывает список игры: {0} — что можно добавить.</UIRethemedIdeology_Edit_AddTip>
+  <UIRethemedIdeology_Edit_RandomizePreceptsTip>Заново выбирает все принципы по мемам. Спрашивает, если какой-то уже изменён вручную.</UIRethemedIdeology_Edit_RandomizePreceptsTip>
+  <UIRethemedIdeology_Edit_LockStory>Закрепить описание</UIRethemedIdeology_Edit_LockStory>
+  <UIRethemedIdeology_Edit_RandomizeGodsTip>Создаёт новый набор богов, переименовывает принципы и переписывает описание под них.</UIRethemedIdeology_Edit_RandomizeGodsTip>
+  <UIRethemedIdeology_Edit_AddGodTip>Добавляет нового бога, до допустимого числа.</UIRethemedIdeology_Edit_AddGodTip>
+  <UIRethemedIdeology_Edit_GodTip>Удалить {0}, создать заново или изменить имя и то, чей это бог.</UIRethemedIdeology_Edit_GodTip>
+  <UIRethemedIdeology_Edit_Change>Изменить...</UIRethemedIdeology_Edit_Change>
+  <UIRethemedIdeology_Edit_ChangeTip>Что редактор игры предлагает для «{0}»: собственные правки, пересоздание или замену, а также удаление.</UIRethemedIdeology_Edit_ChangeTip>
+  <UIRethemedIdeology_Unmade>Сначала выберите структуру и мемы.</UIRethemedIdeology_Unmade>
+  <UIRethemedIdeology_Edit_Ideoligion>Идеолигия</UIRethemedIdeology_Edit_Ideoligion>
+  <UIRethemedIdeology_Edit_Fold>Нажмите, чтобы свернуть этот раздел.</UIRethemedIdeology_Edit_Fold>
+  <UIRethemedIdeology_Edit_Unfold>Нажмите, чтобы раскрыть этот раздел.</UIRethemedIdeology_Edit_Unfold>
+  <UIRethemedIdeology_Edit_NameTip>Нажмите, чтобы изменить название, прилагательное, название последователей, титулы лидера, символ и цвет.</UIRethemedIdeology_Edit_NameTip>
+  <UIRethemedIdeology_Reform_ChangeStructure>Сменить структуру</UIRethemedIdeology_Reform_ChangeStructure>
+  <UIRethemedIdeology_Reform_AddMeme>Добавить или убрать</UIRethemedIdeology_Reform_AddMeme>
+  <UIRethemedIdeology_Edit_Others>Оружие, животные и одежда</UIRethemedIdeology_Edit_Others>
+  <UIRethemedIdeology_Edit_AddStyle>Добавить стиль</UIRethemedIdeology_Edit_AddStyle>
+  <UIRethemedIdeology_Edit_ChangeMemes>Сменить мемы</UIRethemedIdeology_Edit_ChangeMemes>
+  <UIRethemedIdeology_Edit_CantRemove>Это нельзя убрать.</UIRethemedIdeology_Edit_CantRemove>
+  <UIRethemedIdeology_Edit_RemoveTip>Убирает: {0}.</UIRethemedIdeology_Edit_RemoveTip>
+  <UIRethemedIdeology_Add_InColony>В колонии</UIRethemedIdeology_Add_InColony>
+  <UIRethemedIdeology_Add_OtherAnimals>Другие животные</UIRethemedIdeology_Add_OtherAnimals>
+  <UIRethemedIdeology_Add_ColonyCount>В колонии: {0}</UIRethemedIdeology_Add_ColonyCount>
+  <UIRethemedIdeology_Add_OtherApparel>Другая одежда</UIRethemedIdeology_Add_OtherApparel>
+  <UIRethemedIdeology_Memes_Picked>Выбрано: {0}</UIRethemedIdeology_Memes_Picked>
+  <UIRethemedIdeology_Picker_FoldAll>Свернуть все</UIRethemedIdeology_Picker_FoldAll>
+  <UIRethemedIdeology_Picker_FoldAllTip>Сворачивает все разделы до заголовков.</UIRethemedIdeology_Picker_FoldAllTip>
+  <UIRethemedIdeology_Picker_OpenAll>Раскрыть все</UIRethemedIdeology_Picker_OpenAll>
+  <UIRethemedIdeology_Picker_OpenAllTip>Раскрывает все разделы.</UIRethemedIdeology_Picker_OpenAllTip>
+  <UIRethemedIdeology_NewGame_Start>Как начать</UIRethemedIdeology_NewGame_Start>
+  <UIRethemedIdeology_NewGame_Presets>Готовые идеолигии</UIRethemedIdeology_NewGame_Presets>
+  <UIRethemedIdeology_Reform_Changed>Изменено</UIRethemedIdeology_Reform_Changed>
+  <UIRethemedIdeology_Reform_OneChange>Одно изменение за реформу</UIRethemedIdeology_Reform_OneChange>
+  <UIRethemedIdeology_Reform_ResetConfirm>Вернуть структуру, мемы и стили как было? Сделанное здесь изменение будет потеряно.</UIRethemedIdeology_Reform_ResetConfirm>
+  <UIRethemedIdeology_Reform_RandomizeTip>Заново выбирает название, символ, культуру, богов, принципы и описание реформируемой идеолигии.</UIRethemedIdeology_Reform_RandomizeTip>
+  <UIRethemedIdeology_Reform_RandomizeConfirm>Заново выбрать название, символ, культуру, богов, принципы и описание? Все изменения на этих страницах будут потеряны.</UIRethemedIdeology_Reform_RandomizeConfirm>
+  <UIRethemedIdeology_NewGame_ClassicShort>Классический RimWorld, без идеолигий.</UIRethemedIdeology_NewGame_ClassicShort>
+  <UIRethemedIdeology_NewGame_FluidShort>Начните с простого и развивайте её со временем.</UIRethemedIdeology_NewGame_FluidShort>
+  <UIRethemedIdeology_NewGame_FixedShort>Создайте свою и задайте все детали.</UIRethemedIdeology_NewGame_FixedShort>
+  <UIRethemedIdeology_NewGame_LoadShort>Используйте сохранённую в другой игре.</UIRethemedIdeology_NewGame_LoadShort>
+  <UIRethemedIdeology_Looks_Mixed>Смешанно</UIRethemedIdeology_Looks_Mixed>
+  <UIRethemedIdeology_Looks_Tip>Как часто это носят верующие: {0}. Задайте ниже — от «никогда» (крестик) и «редко» (1) до «часто» (5); проведите мышью, чтобы задать несколько.</UIRethemedIdeology_Looks_Tip>
+  <UIRethemedIdeology_Looks_GenderTip>Нажмите, чтобы изменить, кто это носит: мужчины и женщины, мужчины или женщины.</UIRethemedIdeology_Looks_GenderTip>
+  <UIRethemedIdeology_Looks_ResetConfirm>Вернуть все причёски, бороды и татуировки как было при открытии окна? Сделанные здесь изменения будут потеряны.</UIRethemedIdeology_Looks_ResetConfirm>
+  <UIRethemedIdeology_NewGame_LoadTip>Начать с идеолигией, сохранённой в другой игре.</UIRethemedIdeology_NewGame_LoadTip>
+  <UIRethemedIdeology_NewGame_LoadOverTip>Загрузить сохранённую идеолигию вместо «{0}» для всех фракций, которые ей следуют.</UIRethemedIdeology_NewGame_LoadOverTip>
+  <UIRethemedIdeology_NewGame_DeleteConfirm>Удалить «{0}»? Всё созданное для неё будет потеряно, а ваша фракция перейдёт на другую идеолигию.</UIRethemedIdeology_NewGame_DeleteConfirm>
+  <UIRethemedIdeology_NewGame_RandomizeTip>Заново выбирает всё в показанной идеолигии, включая мемы.</UIRethemedIdeology_NewGame_RandomizeTip>
+  <UIRethemedIdeology_NewGame_RandomizeConfirm>Заново выбрать всё в «{0}», включая мемы? Все внесённые изменения будут потеряны.</UIRethemedIdeology_NewGame_RandomizeConfirm>
+  <UIRethemedIdeology_Reform>Реформа</UIRethemedIdeology_Reform>
+  <UIRethemedIdeology_FluidConversionTip>Каждый обращённый в эту идеолигию приносит очко развития.</UIRethemedIdeology_FluidConversionTip>
+  <UIRethemedIdeology_FluidRitualTip>Проведение этого ритуала приносит очки развития: тем больше, чем лучше он пройдёт.</UIRethemedIdeology_FluidRitualTip>
+  <UIRethemedIdeology_FluidQuestTip>Выполнение этого задания приносит очки развития.</UIRethemedIdeology_FluidQuestTip>
+  <UIRethemedIdeology_FluidPoints>Очки развития: {0}</UIRethemedIdeology_FluidPoints>
+  <UIRethemedIdeology_Starting>Начальная идеолигия</UIRethemedIdeology_Starting>
+  <UIRethemedIdeology_StyleAffects>Меняет облик</UIRethemedIdeology_StyleAffects>
+  <UIRethemedIdeology_OpenSettingsTip>Открывает эти настройки на карточке окна, где задаётся ширина вкладки.</UIRethemedIdeology_OpenSettingsTip>
+  <UIRethemedIdeology_Settings_PartsSummary>{0} из {1}</UIRethemedIdeology_Settings_PartsSummary>
+  <UIRethemedIdeology_Settings_PartsHint>Какие части оформлены в стиле темы. Выключенные — стандартные игровые.</UIRethemedIdeology_Settings_PartsHint>
+  <UIRethemedIdeology_Settings_IdeoWindows>Оформленные окна идеолигии</UIRethemedIdeology_Settings_IdeoWindows>
+  <UIRethemedIdeology_Settings_IdeoWindowsTip>Показывать в стиле темы окно реформы, выбор мемов и структуры и страницы идеолигии при новой игре. Выключите, чтобы были стандартные.</UIRethemedIdeology_Settings_IdeoWindowsTip>
+  <UIRethemedIdeology_Settings_NewGameWindows>Оформлять при начале игры</UIRethemedIdeology_Settings_NewGameWindows>
+  <UIRethemedIdeology_Settings_NewGameWindowsTip>Также оформлять выбор и создание идеолигии при новой игре. Выключите, чтобы при создании колонии были стандартные окна; когда игра уже идёт, они оформлены.</UIRethemedIdeology_Settings_NewGameWindowsTip>
+  <UIRethemedIdeology_Settings_Window>Окно</UIRethemedIdeology_Settings_Window>
+  <UIRethemedIdeology_Settings_ResetSize>Сбросить ширину</UIRethemedIdeology_Settings_ResetSize>
+  <UIRethemedIdeology_Settings_ResetSizeTip>Возвращает вкладке обычную ширину.</UIRethemedIdeology_Settings_ResetSizeTip>
+  <UIRethemedIdeology_Settings_ResetSizeNothing>Вкладка уже обычной ширины.</UIRethemedIdeology_Settings_ResetSizeNothing>
+  <UIRethemedIdeology_Settings_ResetSizeConfirm>Вернуть вкладке «Идеолигия» обычную ширину? Заданная вами ширина будет потеряна.</UIRethemedIdeology_Settings_ResetSizeConfirm>
+  <UIRethemedIdeology_Settings_ListColumn>список идеолигий</UIRethemedIdeology_Settings_ListColumn>
+  <UIRethemedIdeology_Settings_PageColumn>страница</UIRethemedIdeology_Settings_PageColumn>
+  <UIRethemedIdeology_Settings_PagesCard>Страницы</UIRethemedIdeology_Settings_PagesCard>
+  <UIRethemedIdeology_Settings_PagesBubbles>Пузыри</UIRethemedIdeology_Settings_PagesBubbles>
+  <UIRethemedIdeology_Settings_PagesList>Список</UIRethemedIdeology_Settings_PagesList>
 </LanguageData>

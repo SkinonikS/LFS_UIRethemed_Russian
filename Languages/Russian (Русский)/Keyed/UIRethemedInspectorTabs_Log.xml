@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedInspectorTabs_Log_Today>Сегодня</UIRethemedInspectorTabs_Log_Today>
+  <UIRethemedInspectorTabs_Log_Yesterday>Вчера</UIRethemedInspectorTabs_Log_Yesterday>
+  <UIRethemedInspectorTabs_Log_Entry>Записей: {0}</UIRethemedInspectorTabs_Log_Entry>
+  <UIRethemedInspectorTabs_Log_Entries>Записей: {0}</UIRethemedInspectorTabs_Log_Entries>
+  <UIRethemedInspectorTabs_Log_Combat>Бой</UIRethemedInspectorTabs_Log_Combat>
+  <UIRethemedInspectorTabs_Log_Event>Событие</UIRethemedInspectorTabs_Log_Event>
+  <UIRethemedInspectorTabs_Log_Details>Подробности</UIRethemedInspectorTabs_Log_Details>
+  <UIRethemedInspectorTabs_Log_Initiator>Начал</UIRethemedInspectorTabs_Log_Initiator>
+  <UIRethemedInspectorTabs_Log_Recipient>С кем</UIRethemedInspectorTabs_Log_Recipient>
+  <UIRethemedInspectorTabs_Log_With>Участники</UIRethemedInspectorTabs_Log_With>
+  <UIRethemedInspectorTabs_Log_When>Когда</UIRethemedInspectorTabs_Log_When>
+  <UIRethemedInspectorTabs_Log_ShowSocialTip>Показывать социальные взаимодействия, по карточке на каждый день.</UIRethemedInspectorTabs_Log_ShowSocialTip>
+  <UIRethemedInspectorTabs_Log_ShowCombatTip>Показывать стычки, по карточке на каждый бой.</UIRethemedInspectorTabs_Log_ShowCombatTip>
+  <UIRethemedInspectorTabs_Log_ShowAllTip>Показывать все боевые записи, а не только главные.</UIRethemedInspectorTabs_Log_ShowAllTip>
+  <UIRethemedInspectorTabs_Log_ClickToJump>Нажмите, чтобы перейти ко второму участнику на карте.</UIRethemedInspectorTabs_Log_ClickToJump>
+</LanguageData>

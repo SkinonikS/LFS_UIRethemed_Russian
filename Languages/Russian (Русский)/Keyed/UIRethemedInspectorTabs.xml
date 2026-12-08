@@ -55,4 +55,67 @@
   <UIRethemedInspectorTabs_OpenSettingsTip>Изменить размер этой вкладки и выбрать, что показывают вкладки.</UIRethemedInspectorTabs_OpenSettingsTip>
   <UIRethemedInspectorTabs_TabFailed>В оформленной вкладке «{0}» произошла ошибка, поэтому до перезапуска игры используется стандартная вкладка: {1}</UIRethemedInspectorTabs_TabFailed>
   <UIRethemedInspectorTabs_Settings_AnimationsTip>В заголовках и выбранных слотах медленно плывёт узор из шестиугольников, полосы заполняются и плавно переходят к новым значениям, подсветка при наведении и переключатели плавно появляются и исчезают, при открытии вкладки по заголовку пробегает линия, а всплывающие карточки и меню проявляются с линией под заголовком. Снимите галочку, чтобы всё было неподвижно.</UIRethemedInspectorTabs_Settings_AnimationsTip>
+
+  <!-- Добавлено 2026-12-08 -->
+  <UIRethemedInspectorTabs_Settings_ColumnPlace>Расположение</UIRethemedInspectorTabs_Settings_ColumnPlace>
+  <UIRethemedInspectorTabs_Settings_ColumnPlaceTip>Где находится {0}: в столбце рядом с вкладкой, с вертикальными полосами, или в полосе внизу вкладки под всем остальным, с горизонтальными полосами.</UIRethemedInspectorTabs_Settings_ColumnPlaceTip>
+  <UIRethemedInspectorTabs_Settings_ColumnBeside>Рядом с вкладкой</UIRethemedInspectorTabs_Settings_ColumnBeside>
+  <UIRethemedInspectorTabs_Settings_ColumnUnder>Под вкладкой</UIRethemedInspectorTabs_Settings_ColumnUnder>
+  <UIRethemedInspectorTabs_Settings_ColumnWidthTip>Ширина {0} рядом с вкладкой — от обычной до вдвое большей; вкладка расширяется вместе с ней, но не дальше края экрана. Картинка, которую в нём рисует другой мод, например схема тела, растёт вместе с ним.</UIRethemedInspectorTabs_Settings_ColumnWidthTip>
+  <UIRethemedInspectorTabs_Settings_InteractiveInventory>Интерактивный инвентарь</UIRethemedInspectorTabs_Settings_InteractiveInventory>
+  <UIRethemedInspectorTabs_Settings_InteractiveInventoryTip>Берите предметы во вкладке «Вещи» и кладите их куда нужно. Нажмите на предмет, чтобы взять его, или перетащите, затем нажмите или отпустите там, куда он должен попасть. На манекене предмет из инвентаря надевается или берётся в руки, а то, что он заменяет, уходит в инвентарь; на инвентаре надетое или экипированное убирается. На карте предмет доставляется к чертежу или каркасу, которому он нужен, кладётся на склад или полку, куда его положили, или просто на клетку. Поселенец выполняет каждое действие как работу. Escape или правый клик возвращают предмет на место, а правый клик по предмету открывает его меню. Если выключено, клик по предмету открывает его меню, как раньше.</UIRethemedInspectorTabs_Settings_InteractiveInventoryTip>
+  <UIRethemedInspectorTabs_Settings_InstantInteraction>Мгновенное взаимодействие</UIRethemedInspectorTabs_Settings_InstantInteraction>
+  <UIRethemedInspectorTabs_Settings_InstantInteractionTip>Вещи, перемещённые через интерактивный инвентарь, надеваются, снимаются и убираются сразу, без времени, которое занимают обычные приказы игры. Положенный на карту предмет сразу оказывается в руках поселенца, а относит он его всё равно пешком. В мультиплеере для перемещаемого каждым игроком действует его собственная настройка. Если выключено, всё занимает столько же, сколько обычные приказы.</UIRethemedInspectorTabs_Settings_InstantInteractionTip>
+  <UIRethemedInspectorTabs_Settings_InstantPickup>Мгновенное подбирание</UIRethemedInspectorTabs_Settings_InstantPickup>
+  <UIRethemedInspectorTabs_Settings_InstantPickupTip>Когда вы приказываете поселенцу надеть или подобрать что-то с карты или со стойки для одежды, это происходит в момент, когда он подходит, без времени, которое занимают обычные приказы игры. Экипировка оружия и так мгновенна. Поселенцы, сами меняющие одежду, по-прежнему не спешат. В мультиплеере для приказов каждого игрока действует его собственная настройка. Если выключено, всё занимает столько же, сколько обычные приказы.</UIRethemedInspectorTabs_Settings_InstantPickupTip>
+  <UIRethemedInspectorTabs_Settings_Resistances>Карточка сопротивлений</UIRethemedInspectorTabs_Settings_Resistances>
+  <UIRethemedInspectorTabs_Settings_SocialStats>Карточка социальных параметров</UIRethemedInspectorTabs_Settings_SocialStats>
+  <UIRethemedInspectorTabs_Settings_ColouredMoods>Цветное настроение</UIRethemedInspectorTabs_Settings_ColouredMoods>
+  <UIRethemedInspectorTabs_Settings_ColouredMoodsTip>Даёт каждому уровню настроения во вкладке «Нужды» свой цвет вместо красного, жёлтого и зелёного: фиолетовый для срыва, затем красный, оранжевый и жёлтый по мере приближения к срыву, синий для нейтрального, зелёный для довольного и розовый для счастливого. Мысли окрашиваются так же по своей силе.</UIRethemedInspectorTabs_Settings_ColouredMoodsTip>
+  <UIRethemedInspectorTabs_Settings_ResistancesTip>Обзор показывает сопротивление токсинам, сопротивление токсичной среде и пси-чувствительность полосами, разбитыми по вкладу каждого источника, — для пешки, у которой гены, черты или вещи их меняют.</UIRethemedInspectorTabs_Settings_ResistancesTip>
+  <UIRethemedInspectorTabs_Settings_TraitDisplay>Отображение черт и недоступных работ</UIRethemedInspectorTabs_Settings_TraitDisplay>
+  <UIRethemedInspectorTabs_Settings_TraitDisplayTip>Как во вкладке «Персона» показываются каждая черта и каждый вид работы, к которому пешка неспособна: значок и название, только значок (название при наведении) или только название.</UIRethemedInspectorTabs_Settings_TraitDisplayTip>
+  <UIRethemedInspectorTabs_TraitDisplay_IconsAndNames>Значки и названия</UIRethemedInspectorTabs_TraitDisplay_IconsAndNames>
+  <UIRethemedInspectorTabs_TraitDisplay_IconsOnly>Только значки</UIRethemedInspectorTabs_TraitDisplay_IconsOnly>
+  <UIRethemedInspectorTabs_TraitDisplay_NamesOnly>Только названия</UIRethemedInspectorTabs_TraitDisplay_NamesOnly>
+  <UIRethemedInspectorTabs_Settings_BioColors>Цвета черт и предысторий</UIRethemedInspectorTabs_Settings_BioColors>
+  <UIRethemedInspectorTabs_Settings_BioColorsTip>Каждая черта своим цветом (зелёный — помогает, красный — вредит, жёлтый — и то и другое) или цветом мода, если он его задаёт, а значок каждой предыстории обведён зелёным или красным в зависимости от того, чего она даёт больше — плюсов или минусов. Снимите галочку, чтобы всё было серо-синим.</UIRethemedInspectorTabs_Settings_BioColorsTip>
+  <UIRethemedInspectorTabs_Settings_ModBadges>Значки модов</UIRethemedInspectorTabs_Settings_ModBadges>
+  <UIRethemedInspectorTabs_Settings_ModBadgesTip>Показывать значок мода, из которого взяты черта или предыстория, если мод его задаёт (Trait and Backstory Icons).</UIRethemedInspectorTabs_Settings_ModBadgesTip>
+  <UIRethemedInspectorTabs_Settings_NameplateTags>Метки на табличке с именем</UIRethemedInspectorTabs_Settings_NameplateTags>
+  <UIRethemedInspectorTabs_Settings_NameplateTagsHint>Какие метки показывает табличка с именем во вкладке «Персона». Имя и фракция видны всегда.</UIRethemedInspectorTabs_Settings_NameplateTagsHint>
+  <UIRethemedInspectorTabs_Nameplate_Title>Титул</UIRethemedInspectorTabs_Nameplate_Title>
+  <UIRethemedInspectorTabs_Nameplate_Gender>Пол</UIRethemedInspectorTabs_Nameplate_Gender>
+  <UIRethemedInspectorTabs_Nameplate_Age>Возраст</UIRethemedInspectorTabs_Nameplate_Age>
+  <UIRethemedInspectorTabs_Nameplate_Xenotype>Ксенотип</UIRethemedInspectorTabs_Nameplate_Xenotype>
+  <UIRethemedInspectorTabs_Nameplate_Ideoligion>Идеолигия</UIRethemedInspectorTabs_Nameplate_Ideoligion>
+  <UIRethemedInspectorTabs_Nameplate_Role>Роль в идеолигии</UIRethemedInspectorTabs_Nameplate_Role>
+  <UIRethemedInspectorTabs_Nameplate_Titles>Королевские титулы</UIRethemedInspectorTabs_Nameplate_Titles>
+  <UIRethemedInspectorTabs_Nameplate_Birthday>Следующий день рождения</UIRethemedInspectorTabs_Nameplate_Birthday>
+  <UIRethemedInspectorTabs_Nameplate_Colony>Время в колонии</UIRethemedInspectorTabs_Nameplate_Colony>
+  <UIRethemedInspectorTabs_Nameplate_Kills>Убийства</UIRethemedInspectorTabs_Nameplate_Kills>
+  <UIRethemedInspectorTabs_Nameplate_Quests>Задания</UIRethemedInspectorTabs_Nameplate_Quests>
+  <UIRethemedInspectorTabs_Nameplate_ModTags>Метки других модов</UIRethemedInspectorTabs_Nameplate_ModTags>
+  <UIRethemedInspectorTabs_Settings_MedicineButtons>Медикаменты рядом кнопок</UIRethemedInspectorTabs_Settings_MedicineButtons>
+  <UIRethemedInspectorTabs_Settings_MedicineButtonsTip>Вкладка «Здоровье» показывает каждый уровень лечения кнопкой, плюс шестерёнку для настроек колонии по умолчанию. Снимите галочку, чтобы был один слот, открывающий меню. Если уровней лечения больше шести (медикаменты из других модов), всё равно будет меню.</UIRethemedInspectorTabs_Settings_MedicineButtonsTip>
+  <UIRethemedInspectorTabs_Settings_OperationsMenu>Добавлять операции из меню</UIRethemedInspectorTabs_Settings_OperationsMenu>
+  <UIRethemedInspectorTabs_Settings_OperationsMenuTip>Кнопка «Добавить операцию» во вкладке «Здоровье» открывает меню у курсора. Снимите галочку, чтобы выбирать операции из списка на панели, с поиском и фильтрами по частям тела и модам.</UIRethemedInspectorTabs_Settings_OperationsMenuTip>
+  <UIRethemedInspectorTabs_Settings_WidthName>Ширина</UIRethemedInspectorTabs_Settings_WidthName>
+  <UIRethemedInspectorTabs_Settings_HeightName>Высота</UIRethemedInspectorTabs_Settings_HeightName>
+  <UIRethemedInspectorTabs_Settings_DollSizeName>Размер манекена</UIRethemedInspectorTabs_Settings_DollSizeName>
+  <UIRethemedInspectorTabs_Settings_ResetSizeTip>Возвращает вкладке «{0}» обычный размер.</UIRethemedInspectorTabs_Settings_ResetSizeTip>
+  <UIRethemedInspectorTabs_Settings_ResetSizeNothing>Вкладка уже обычного размера.</UIRethemedInspectorTabs_Settings_ResetSizeNothing>
+  <UIRethemedInspectorTabs_Settings_ResetSizeConfirm>Вернуть вкладке «{0}» обычный размер? Заданные для неё ширина, высота и размер манекена будут потеряны.</UIRethemedInspectorTabs_Settings_ResetSizeConfirm>
+  <UIRethemedInspectorTabs_TabPart_ITab_Pawn_Character>Оформленная вкладка «Персона»</UIRethemedInspectorTabs_TabPart_ITab_Pawn_Character>
+  <UIRethemedInspectorTabs_TabPart_ITab_Pawn_Gear>Оформленная вкладка «Вещи»</UIRethemedInspectorTabs_TabPart_ITab_Pawn_Gear>
+  <UIRethemedInspectorTabs_TabPart_ITab_Pawn_Needs>Оформленная вкладка «Нужды»</UIRethemedInspectorTabs_TabPart_ITab_Pawn_Needs>
+  <UIRethemedInspectorTabs_TabPart_ITab_Pawn_Health>Оформленная вкладка «Здоровье»</UIRethemedInspectorTabs_TabPart_ITab_Pawn_Health>
+  <UIRethemedInspectorTabs_TabPart_ITab_Pawn_Social>Оформленная вкладка «Социум»</UIRethemedInspectorTabs_TabPart_ITab_Pawn_Social>
+  <UIRethemedInspectorTabs_TabPart_ITab_Pawn_Training>Оформленная вкладка «Обучение»</UIRethemedInspectorTabs_TabPart_ITab_Pawn_Training>
+  <UIRethemedInspectorTabs_TabPart_ITab_Pawn_Prisoner>Оформленные вкладки «Заключённый» и «Раб»</UIRethemedInspectorTabs_TabPart_ITab_Pawn_Prisoner>
+  <UIRethemedInspectorTabs_TabPart_ITab_Pawn_Log>Оформленная вкладка «Журнал»</UIRethemedInspectorTabs_TabPart_ITab_Pawn_Log>
+  <UIRethemedInspectorTabs_TabPart_WITab_Terrain>Оформленная вкладка «Местность»</UIRethemedInspectorTabs_TabPart_WITab_Terrain>
+  <UIRethemedInspectorTabs_TabPart_WITab_Planet>Оформленная вкладка «Планета»</UIRethemedInspectorTabs_TabPart_WITab_Planet>
+  <UIRethemedInspectorTabs_Menu_Search>Поиск</UIRethemedInspectorTabs_Menu_Search>
+  <UIRethemedInspectorTabs_Menu_Found>Найдено: {0}</UIRethemedInspectorTabs_Menu_Found>
 </LanguageData>

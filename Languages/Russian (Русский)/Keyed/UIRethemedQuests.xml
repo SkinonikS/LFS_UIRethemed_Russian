@@ -128,4 +128,20 @@
   <UIRethemedQuests_Rewards_NoneTip>Щёлкните, чтобы не хотеть это ни от одной фракции.</UIRethemedQuests_Rewards_NoneTip>
   <UIRethemedQuests_Rewards_Wanted>Нужно</UIRethemedQuests_Rewards_Wanted>
   <UIRethemedQuests_Rewards_NotWanted>Не нужно</UIRethemedQuests_Rewards_NotWanted>
+
+  <!-- Добавлено 2026-12-08 -->
+  <UIRethemedQuests_TabPart>Вкладка «Задания»</UIRethemedQuests_TabPart>
+  <UIRethemedQuests_RewardPrefsPart>Окно предпочтений наград</UIRethemedQuests_RewardPrefsPart>
+  <UIRethemedQuests_OpenSettingsTip>Задать размер вкладки «Задания» и её панелей, а также выбрать, какие части оформлять.</UIRethemedQuests_OpenSettingsTip>
+  <UIRethemedQuests_Settings_PartsHint>Снимите галочку с части, чтобы использовать стандартную. Собственные настройки вкладки «Задания» видны, только пока она оформлена.</UIRethemedQuests_Settings_PartsHint>
+  <UIRethemedQuests_Settings_PartsSummary>Оформлено {0} из {1}</UIRethemedQuests_Settings_PartsSummary>
+  <UIRethemedQuests_Settings_Window>Окно</UIRethemedQuests_Settings_Window>
+  <UIRethemedQuests_Settings_ResetSize>Сбросить размер окна</UIRethemedQuests_Settings_ResetSize>
+  <UIRethemedQuests_Settings_ResetSizeTip>Возвращает вкладке «Задания» обычные ширину и высоту, без подгонки под экран.</UIRethemedQuests_Settings_ResetSizeTip>
+  <UIRethemedQuests_Settings_ResetSizeNothing>Вкладка «Задания» уже обычного размера.</UIRethemedQuests_Settings_ResetSizeNothing>
+  <UIRethemedQuests_Settings_ResetSizeConfirm>Вернуть вкладке «Задания» обычный размер? Заданные вами ширина и высота будут потеряны.</UIRethemedQuests_Settings_ResetSizeConfirm>
+  <UIRethemedQuests_Settings_ListName>список заданий</UIRethemedQuests_Settings_ListName>
+  <UIRethemedQuests_Settings_DetailsName>подробности</UIRethemedQuests_Settings_DetailsName>
+  <UIRethemedQuests_RewardValueTip>Сколько стоит всё в этой награде, в серебре.</UIRethemedQuests_RewardValueTip>
+  <UIRethemedQuests_RewardJoins>Присоединится</UIRethemedQuests_RewardJoins>
 </LanguageData>

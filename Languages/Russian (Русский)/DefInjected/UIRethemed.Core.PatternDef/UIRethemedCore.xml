@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedCore_Honeycomb.label>соты</UIRethemedCore_Honeycomb.label>
+  <UIRethemedCore_Honeycomb.description>Фирменные шестиугольники темы.</UIRethemedCore_Honeycomb.description>
+  <UIRethemedCore_Glow.label>свечение</UIRethemedCore_Glow.label>
+  <UIRethemedCore_Glow.description>Мягкая заливка цветом без линий: от левого края заголовка и от середины слота.</UIRethemedCore_Glow.description>
+  <UIRethemedCore_Lines.label>линии</UIRethemedCore_Lines.label>
+  <UIRethemedCore_Lines.description>Тонкие диагональные линии вверх-вправо.</UIRethemedCore_Lines.description>
+  <UIRethemedCore_Crosshatch.label>перекрёстная штриховка</UIRethemedCore_Crosshatch.label>
+  <UIRethemedCore_Crosshatch.description>Тонкие диагональные линии в обе стороны.</UIRethemedCore_Crosshatch.description>
+  <UIRethemedCore_Grid.label>сетка</UIRethemedCore_Grid.label>
+  <UIRethemedCore_Grid.description>Тонкие квадраты.</UIRethemedCore_Grid.description>
+  <UIRethemedCore_Dots.label>точки</UIRethemedCore_Dots.label>
+  <UIRethemedCore_Dots.description>Мелкие точки в шахматном порядке.</UIRethemedCore_Dots.description>
+  <UIRethemedCore_Stars.label>звёзды</UIRethemedCore_Stars.label>
+  <UIRethemedCore_Stars.description>Рассыпанные четырёхлучевые искры.</UIRethemedCore_Stars.description>
+  <UIRethemedCore_Waves.label>волны</UIRethemedCore_Waves.label>
+  <UIRethemedCore_Waves.description>Катящиеся волны одна за другой.</UIRethemedCore_Waves.description>
+  <UIRethemedCore_Woodgrain.label>древесина</UIRethemedCore_Woodgrain.label>
+  <UIRethemedCore_Woodgrain.description>Текстура дерева поперёк, с сучками.</UIRethemedCore_Woodgrain.description>
+  <UIRethemedCore_Contours.label>изолинии</UIRethemedCore_Contours.label>
+  <UIRethemedCore_Contours.description>Тонкие горизонтали на карте холмов.</UIRethemedCore_Contours.description>
+  <UIRethemedCore_Bamboo.label>бамбук</UIRethemedCore_Bamboo.label>
+  <UIRethemedCore_Bamboo.description>Стебли бамбука поперёк, с несколькими листьями.</UIRethemedCore_Bamboo.description>
+  <UIRethemedCore_Leaves.label>листья</UIRethemedCore_Leaves.label>
+  <UIRethemedCore_Leaves.description>Мелкие рассыпанные листья.</UIRethemedCore_Leaves.description>
+  <UIRethemedCore_Snowflakes.label>снежинки</UIRethemedCore_Snowflakes.label>
+  <UIRethemedCore_Snowflakes.description>Рассыпанные снежинки разного размера.</UIRethemedCore_Snowflakes.description>
+  <UIRethemedCore_CircuitBoard.label>печатная плата</UIRethemedCore_CircuitBoard.label>
+  <UIRethemedCore_CircuitBoard.description>Дорожки с контактными площадками и шиной из трёх линий рядом.</UIRethemedCore_CircuitBoard.description>
+  <UIRethemedCore_Plain.label>без узора</UIRethemedCore_Plain.label>
+  <UIRethemedCore_Plain.description>Совсем без узора. Штриховка над недоступным всё равно видна линиями, так как она имеет значение.</UIRethemedCore_Plain.description>
+</LanguageData>

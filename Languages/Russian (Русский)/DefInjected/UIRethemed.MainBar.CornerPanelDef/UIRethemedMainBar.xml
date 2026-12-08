@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ModernNotifications_Panel.label>Панель Modern Notifications</ModernNotifications_Panel.label>
+  <ModernNotifications_Panel.description>Оставляет правую нижнюю панель Modern Notifications в углу вместе с элементами управления на панели. Скройте строки, которые панель уже показывает (настройки игры, скорость времени, погода, дата), в настройках её правой нижней панели.</ModernNotifications_Panel.description>
+</LanguageData>

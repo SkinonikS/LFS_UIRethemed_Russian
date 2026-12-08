@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedLoadingScreen_ModName>UI Rethemed - Экран загрузки</UIRethemedLoadingScreen_ModName>
+  <UIRethemedLoadingScreen_Part>Экран загрузки</UIRethemedLoadingScreen_Part>
+  <UIRethemedLoadingScreen_WindowPart>Окно загрузки</UIRethemedLoadingScreen_WindowPart>
+  <UIRethemedLoadingScreen_NextTip>Следующий совет</UIRethemedLoadingScreen_NextTip>
+  <UIRethemedLoadingScreen_Settings_On>Показывать фон во время загрузки игры</UIRethemedLoadingScreen_Settings_On>
+  <UIRethemedLoadingScreen_Settings_OnTip>Движущийся фон, пока игра загружается.</UIRethemedLoadingScreen_Settings_OnTip>
+  <UIRethemedLoadingScreen_Settings_Window>Оформить окно загрузки</UIRethemedLoadingScreen_Settings_Window>
+  <UIRethemedLoadingScreen_Settings_WindowTip>Что загружается, совет и ваш контент — в одном окне.</UIRethemedLoadingScreen_Settings_WindowTip>
+  <UIRethemedLoadingScreen_Settings_Official>Игра и DLC</UIRethemedLoadingScreen_Settings_Official>
+  <UIRethemedLoadingScreen_Settings_OfficialTip>Показывать основную игру и ваши DLC.</UIRethemedLoadingScreen_Settings_OfficialTip>
+  <UIRethemedLoadingScreen_Settings_Mods>Моды</UIRethemedLoadingScreen_Settings_Mods>
+  <UIRethemedLoadingScreen_Settings_ModsTip>Показывать ваши моды.</UIRethemedLoadingScreen_Settings_ModsTip>
+  <UIRethemedLoadingScreen_Settings_OtherMods>Эти моды тоже меняют окно загрузки, поэтому их элементы могут не отображаться: {0}.</UIRethemedLoadingScreen_Settings_OtherMods>
+  <UIRethemedLoadingScreen_Settings_FlightCard>Фон</UIRethemedLoadingScreen_Settings_FlightCard>
+  <UIRethemedLoadingScreen_Settings_Background>Фон по умолчанию</UIRethemedLoadingScreen_Settings_Background>
+  <UIRethemedLoadingScreen_Settings_BackgroundTip>Показывается на всех экранах, где выбрано «По умолчанию». «Случайный» выбирает новый при каждой загрузке.</UIRethemedLoadingScreen_Settings_BackgroundTip>
+  <UIRethemedLoadingScreen_Settings_Scenario>Фоны сценариев</UIRethemedLoadingScreen_Settings_Scenario>
+  <UIRethemedLoadingScreen_Settings_ScenarioTip>Сценарий, задающий фон, показывает его на всех экранах, где выбрано «По умолчанию». Если выключено, всегда показывается ваш.</UIRethemedLoadingScreen_Settings_ScenarioTip>
+  <UIRethemedLoadingScreen_Settings_ScreensSummary>Экранов: {0} из {1}</UIRethemedLoadingScreen_Settings_ScreensSummary>
+  <UIRethemedLoadingScreen_Settings_LoadSave>Загрузка сохранений</UIRethemedLoadingScreen_Settings_LoadSave>
+  <UIRethemedLoadingScreen_Settings_LoadSaveTip>Загрузка сохранения из меню или во время игры.</UIRethemedLoadingScreen_Settings_LoadSaveTip>
+  <UIRethemedLoadingScreen_Settings_NewColony>Новая колония</UIRethemedLoadingScreen_Settings_NewColony>
+  <UIRethemedLoadingScreen_Settings_NewColonyTip>Пока создаётся ваша первая карта.</UIRethemedLoadingScreen_Settings_NewColonyTip>
+  <UIRethemedLoadingScreen_Settings_NewMaps>Новые карты</UIRethemedLoadingScreen_Settings_NewMaps>
+  <UIRethemedLoadingScreen_Settings_NewMapsTip>Основание поселения, лагерь или лабиринт во время игры.</UIRethemedLoadingScreen_Settings_NewMapsTip>
+  <UIRethemedLoadingScreen_Settings_NewWorld>Новый мир</UIRethemedLoadingScreen_Settings_NewWorld>
+  <UIRethemedLoadingScreen_Settings_NewWorldTip>Пока генерируется новый мир.</UIRethemedLoadingScreen_Settings_NewWorldTip>
+  <UIRethemedLoadingScreen_Settings_ToMenu>Выход в меню</UIRethemedLoadingScreen_Settings_ToMenu>
+  <UIRethemedLoadingScreen_Settings_ToMenuTip>Возврат в главное меню.</UIRethemedLoadingScreen_Settings_ToMenuTip>
+  <UIRethemedLoadingScreen_Settings_LoadingProgress>Loading Progress в стиле темы</UIRethemedLoadingScreen_Settings_LoadingProgress>
+  <UIRethemedLoadingScreen_Settings_LoadingProgressTip>Показывать Loading Progress внутри этого окна. Если выключено, у него своё окно.</UIRethemedLoadingScreen_Settings_LoadingProgressTip>
+  <UIRethemedLoadingScreen_Settings_Smooth>Плавная загрузка (экспериментально)</UIRethemedLoadingScreen_Settings_Smooth>
+  <UIRethemedLoadingScreen_Settings_SmoothTip>Убирает рывки фона. Загрузка идёт немного дольше.</UIRethemedLoadingScreen_Settings_SmoothTip>
+  <UIRethemedLoadingScreen_Settings_Preview>Предпросмотр</UIRethemedLoadingScreen_Settings_Preview>
+  <UIRethemedLoadingScreen_Settings_PreviewTip>Посмотреть на весь экран.</UIRethemedLoadingScreen_Settings_PreviewTip>
+  <UIRethemedLoadingScreen_PreviewHint>Нажмите или Escape, чтобы прибыть</UIRethemedLoadingScreen_PreviewHint>
+  <UIRethemedLoadingScreen_Settings_TipsCard>Советы</UIRethemedLoadingScreen_Settings_TipsCard>
+  <UIRethemedLoadingScreen_Settings_TipsSummary>Наборов: {0} из {1}</UIRethemedLoadingScreen_Settings_TipsSummary>
+  <UIRethemedLoadingScreen_Settings_TipSetTip>Советов: {0}, из {1}.</UIRethemedLoadingScreen_Settings_TipSetTip>
+  <UIRethemedLoadingScreen_Tips_BaseGame>RimWorld</UIRethemedLoadingScreen_Tips_BaseGame>
+  <UIRethemedLoadingScreen_Background_Random>Случайный</UIRethemedLoadingScreen_Background_Random>
+  <UIRethemedLoadingScreen_Background_RandomNote>Каждую загрузку другой.</UIRethemedLoadingScreen_Background_RandomNote>
+  <UIRethemedLoadingScreen_Background_Off>Выкл.</UIRethemedLoadingScreen_Background_Off>
+  <UIRethemedLoadingScreen_Background_OffNote>Стандартная картинка игры.</UIRethemedLoadingScreen_Background_OffNote>
+  <UIRethemedLoadingScreen_Background_UseDefault>По умолчанию</UIRethemedLoadingScreen_Background_UseDefault>
+  <UIRethemedLoadingScreen_Background_UseDefaultNote>Фон по умолчанию, сейчас — {0}.</UIRethemedLoadingScreen_Background_UseDefaultNote>
+  <UIRethemedLoadingScreen_Background_UseDefaultScenarioNote>Фон сценария, иначе фон по умолчанию, сейчас — {0}.</UIRethemedLoadingScreen_Background_UseDefaultScenarioNote>
+  <UIRethemedLoadingScreen_ScenPart_Summary>Экраны загрузки показывают фон «{0}».</UIRethemedLoadingScreen_ScenPart_Summary>
+</LanguageData>

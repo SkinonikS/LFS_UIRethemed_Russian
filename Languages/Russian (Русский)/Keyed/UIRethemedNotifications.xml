@@ -151,4 +151,95 @@
   <UIRethemedNotifications_Menu_HideTip>Больше никогда не показывать это оповещение ни в одном сохранении. Вернуть его можно в разделе «Скрытые оповещения» настроек мода.</UIRethemedNotifications_Menu_HideTip>
   <UIRethemedNotifications_Snoozed>«{0}» отложено на {1}.</UIRethemedNotifications_Snoozed>
   <UIRethemedNotifications_HiddenForGood>«{0}» скрыто навсегда. Вернуть можно в настройках мода.</UIRethemedNotifications_HiddenForGood>
+
+  <!-- Добавлено 2026-12-08 -->
+  <UIRethemedNotifications_Settings_AutoHide>Скрывать неоткрытые письма через</UIRethemedNotifications_Settings_AutoHide>
+  <UIRethemedNotifications_Settings_AutoHideTip>Неоткрытое письмо само уходит из стопки через столько игрового времени, растворяясь за последний час, как будто вы убрали его правым кликом. Оно остаётся во вкладке «История». На паузе время не идёт. Открытые письма, письма с собственным сроком и письма, которые игра не даёт закрыть, остаются как есть.</UIRethemedNotifications_Settings_AutoHideTip>
+  <UIRethemedNotifications_Settings_AutoHideSummary>Скрывать через {0}</UIRethemedNotifications_Settings_AutoHideSummary>
+  <UIRethemedNotifications_AutoHide_Off>Выкл.</UIRethemedNotifications_AutoHide_Off>
+  <UIRethemedNotifications_AutoHide_Week>1 игровая неделя ({0} дн.)</UIRethemedNotifications_AutoHide_Week>
+  <UIRethemedNotifications_Settings_SectionHeadings>Сворачиваемые заголовки</UIRethemedNotifications_Settings_SectionHeadings>
+  <UIRethemedNotifications_Settings_SectionHeadingsTip>Заголовок над письмами, оповещениями и событиями (игровые условия, напоминания «Скоро срок» и запас еды), у каждого x9 — сколько под ним пунктов. Нажмите на заголовок, чтобы свернуть эту часть до него, и ещё раз, чтобы раскрыть. В свёрнутом виде его значок показывает цвет самого срочного пункта под ним — красный для плохих вестей, — а при наведении они перечисляются. Если, пока он свёрнут, приходит что-то новое, заголовок светится, пока вы не наведёте на него или не раскроете. Свёрнутое остаётся свёрнутым.</UIRethemedNotifications_Settings_SectionHeadingsTip>
+  <UIRethemedNotifications_Settings_HeadingSize>Ширина заголовков</UIRethemedNotifications_Settings_HeadingSize>
+  <UIRethemedNotifications_Settings_HeadingSizeTip>Ширина заголовков над письмами, оповещениями и событиями. При наведении заголовок всегда показывает своё название и содержимое.</UIRethemedNotifications_Settings_HeadingSizeTip>
+  <UIRethemedNotifications_HeadingSize_Dynamic>Динамическая</UIRethemedNotifications_HeadingSize_Dynamic>
+  <UIRethemedNotifications_HeadingSize_DynamicNote>Как ширина писем, оповещений и событий под ним, растёт по самому длинному.</UIRethemedNotifications_HeadingSize_DynamicNote>
+  <UIRethemedNotifications_HeadingSize_Static>Фиксированная</UIRethemedNotifications_HeadingSize_Static>
+  <UIRethemedNotifications_HeadingSize_StaticNote>Только по ширине значка, названия и счётчика. Так по умолчанию.</UIRethemedNotifications_HeadingSize_StaticNote>
+  <UIRethemedNotifications_HeadingSize_Icons>Значки</UIRethemedNotifications_HeadingSize_Icons>
+  <UIRethemedNotifications_HeadingSize_IconsNote>Только значок и счётчик, без названия.</UIRethemedNotifications_HeadingSize_IconsNote>
+  <UIRethemedNotifications_Section_Letters>Письма</UIRethemedNotifications_Section_Letters>
+  <UIRethemedNotifications_Section_Alerts>Оповещения</UIRethemedNotifications_Section_Alerts>
+  <UIRethemedNotifications_Section_Events>События</UIRethemedNotifications_Section_Events>
+  <UIRethemedNotifications_Section_Count>x{0}</UIRethemedNotifications_Section_Count>
+  <UIRethemedNotifications_Section_NewTip>Новых с момента сворачивания: {0}.</UIRethemedNotifications_Section_NewTip>
+  <UIRethemedNotifications_Section_More>и ещё {0}</UIRethemedNotifications_Section_More>
+  <UIRethemedNotifications_Section_FoldTip>Нажмите, чтобы свернуть.</UIRethemedNotifications_Section_FoldTip>
+  <UIRethemedNotifications_Section_UnfoldTip>Нажмите, чтобы показать.</UIRethemedNotifications_Section_UnfoldTip>
+  <UIRethemedNotifications_Section_CloseAll>Закрыть все письма</UIRethemedNotifications_Section_CloseAll>
+  <UIRethemedNotifications_Section_CloseAllTip>Закрывает сразу: {0} — так же, как правый клик закрывает одно. Они остаются во вкладке «История».</UIRethemedNotifications_Section_CloseAllTip>
+  <UIRethemedNotifications_Section_CloseAllKept>Ожидающие ответа остаются: {0}.</UIRethemedNotifications_Section_CloseAllKept>
+  <UIRethemedNotifications_Section_CloseAllNone>Все письма здесь ждут ответа, поэтому так их не закрыть.</UIRethemedNotifications_Section_CloseAllNone>
+  <UIRethemedNotifications_Settings_ConditionLine>Линия под каждым условием</UIRethemedNotifications_Settings_ConditionLine>
+  <UIRethemedNotifications_Settings_ConditionLineTip>Что показывает тонкая линия внизу строки каждого условия. Игра не сообщает, сколько длится событие, поэтому изначально линии нет. «Осталось времени» показывает это, а также вносит дату окончания каждого условия в «Календарь» и в напоминания «Скоро срок»; другие варианты скрывают это и там.</UIRethemedNotifications_Settings_ConditionLineTip>
+  <UIRethemedNotifications_ConditionLine_None>Нет</UIRethemedNotifications_ConditionLine_None>
+  <UIRethemedNotifications_ConditionLine_NoneNote>Без линии, как в игре: неизвестно, продлится ли это день или квадрум.</UIRethemedNotifications_ConditionLine_NoneNote>
+  <UIRethemedNotifications_ConditionLine_TimeLeft>Осталось времени</UIRethemedNotifications_ConditionLine_TimeLeft>
+  <UIRethemedNotifications_ConditionLine_TimeLeftNote>Укорачивается по мере приближения к концу. Также показывает окончание условий в «Календаре».</UIRethemedNotifications_ConditionLine_TimeLeftNote>
+  <UIRethemedNotifications_ConditionLine_SinceStarted>Дней с начала</UIRethemedNotifications_ConditionLine_SinceStarted>
+  <UIRethemedNotifications_ConditionLine_SinceStartedNote>Растёт от значка, чем дольше длится, и заполняется через квадрум. Ничего не выдаёт.</UIRethemedNotifications_ConditionLine_SinceStartedNote>
+  <UIRethemedNotifications_Settings_FoodReadout>Запас еды в днях</UIRethemedNotifications_Settings_FoodReadout>
+  <UIRethemedNotifications_Settings_FoodReadoutTip>Строка среди игровых условий: на сколько дней еды на складе хватит поселенцам, рабам и заключённым на просматриваемой карте. Жёлтая — меньше {0} дн., красная — меньше {1}. Наведите, чтобы увидеть расчёт.</UIRethemedNotifications_Settings_FoodReadoutTip>
+  <UIRethemedNotifications_Settings_FoodReadoutSummary>Запас еды в днях</UIRethemedNotifications_Settings_FoodReadoutSummary>
+  <UIRethemedNotifications_FoodDays>Еды на {0} дн.</UIRethemedNotifications_FoodDays>
+  <UIRethemedNotifications_FoodOneDay>Еды на 1 день</UIRethemedNotifications_FoodOneDay>
+  <UIRethemedNotifications_FoodTitle>Запас еды в днях</UIRethemedNotifications_FoodTitle>
+  <UIRethemedNotifications_FoodTip>На складе {0} питательности съедобной еды, а здесь {1} едоков съедают вместе {2} в день, так что хватит примерно на {3} дн.</UIRethemedNotifications_FoodTip>
+  <UIRethemedNotifications_FoodTipCounted>Еда — то, что учитывает список ресурсов: всё на складах и в других хранилищах, сырая еда считается как есть, а не как блюда из неё. Едоки — поселенцы, рабы и заключённые на этой карте, каждый ест как сейчас, так что гены, черты, болезни и кровати учитываются. Животные не учитываются.</UIRethemedNotifications_FoodTipCounted>
+  <UIRethemedNotifications_FoodTipColours>Жёлтый — меньше {0} дн., красный — меньше {1}.</UIRethemedNotifications_FoodTipColours>
+  <UIRethemedNotifications_Settings_DueSoonCard>Напоминания «Скоро срок»</UIRethemedNotifications_Settings_DueSoonCard>
+  <UIRethemedNotifications_Settings_DueSoonSummary>За {0}</UIRethemedNotifications_Settings_DueSoonSummary>
+  <UIRethemedNotifications_Settings_DueSoonOff>Выкл.</UIRethemedNotifications_Settings_DueSoonOff>
+  <UIRethemedNotifications_Settings_DueSoon>Показывать напоминания «Скоро срок»</UIRethemedNotifications_Settings_DueSoon>
+  <UIRethemedNotifications_Settings_DueSoonTip>Строка среди игровых условий для каждой скорой даты из «Календаря»: истекает предложение задания или срок задания, ритуал, ожидаются роды, заканчивается вдохновение, улетает торговый корабль, исчезает место. Каждая держится, пока время не пройдёт или с ней не разберутся, с линией внизу для оставшегося времени. Наведите — подробности, нажмите — перейти к тому, о чём речь.</UIRethemedNotifications_Settings_DueSoonTip>
+  <UIRethemedNotifications_Settings_DueSoonAheadTip>За сколько игрового времени до даты появляется напоминание. По умолчанию {0}.</UIRethemedNotifications_Settings_DueSoonAheadTip>
+  <UIRethemedNotifications_Settings_DueSoonKinds>Виды дат</UIRethemedNotifications_Settings_DueSoonKinds>
+  <UIRethemedNotifications_Settings_DueSoonKindsHint>Для каких видов дат из «Календаря» есть напоминания. Дни рождения и перезарядки — не сроки, а окончания событий и так показаны отдельными строками, поэтому они по умолчанию выключены.</UIRethemedNotifications_Settings_DueSoonKindsHint>
+  <UIRethemedNotifications_Settings_DueSoonResetKinds>Сбросить виды</UIRethemedNotifications_Settings_DueSoonResetKinds>
+  <UIRethemedNotifications_Settings_DueSoonResetKindsTip>Вернуть виды дат к значениям по умолчанию.</UIRethemedNotifications_Settings_DueSoonResetKindsTip>
+  <UIRethemedNotifications_Settings_DueSoonResetKindsConfirm>Вернуть виды дат с напоминаниями к значениям по умолчанию? Отмеченные и снятые вами галочки будут потеряны.</UIRethemedNotifications_Settings_DueSoonResetKindsConfirm>
+  <UIRethemedNotifications_Settings_DueSoonKindsAtDefault>Они уже по умолчанию.</UIRethemedNotifications_Settings_DueSoonKindsAtDefault>
+  <UIRethemedNotifications_DueSoon_Row>{0} · {1}</UIRethemedNotifications_DueSoon_Row>
+  <UIRethemedNotifications_DueSoon_Due>{0}: срок {1}.</UIRethemedNotifications_DueSoon_Due>
+  <UIRethemedNotifications_DueSoon_More>Ещё скоро: {0}</UIRethemedNotifications_DueSoon_More>
+  <UIRethemedNotifications_DueSoon_MoreTip>Также в ближайшие {0}:</UIRethemedNotifications_DueSoon_MoreTip>
+  <UIRethemedNotifications_DueSoon_MoreClick>Нажмите, чтобы открыть «Календарь».</UIRethemedNotifications_DueSoon_MoreClick>
+  <UIRethemedNotifications_DueSoon_Now>сейчас</UIRethemedNotifications_DueSoon_Now>
+  <UIRethemedNotifications_Settings_RowIcons>Значки в строках</UIRethemedNotifications_Settings_RowIcons>
+  <UIRethemedNotifications_Settings_RowIconsTip>На каком конце узких строк (игровые условия, оповещения, запас еды, напоминания «Скоро срок») стоит значок. Текст выравнивается к значку: по левому краю, если значок слева, по правому — если справа. У карточек писем значок всегда слева.</UIRethemedNotifications_Settings_RowIconsTip>
+  <UIRethemedNotifications_Settings_Order>Порядок</UIRethemedNotifications_Settings_Order>
+  <UIRethemedNotifications_Settings_OrderHint>Сверху вниз на экране. Пока вы его не измените, он зависит от положения: события, письма, затем оповещения — вверху и посередине; оповещения, письма, затем события — внизу.</UIRethemedNotifications_Settings_OrderHint>
+  <UIRethemedNotifications_Settings_ResetOrder>Сбросить порядок</UIRethemedNotifications_Settings_ResetOrder>
+  <UIRethemedNotifications_Settings_ResetOrderTip>Возвращает событиям, письмам и оповещениям порядок по положению. Сначала спрашивает.</UIRethemedNotifications_Settings_ResetOrderTip>
+  <UIRethemedNotifications_Settings_OrderAtDefault>Они уже в порядке по положению.</UIRethemedNotifications_Settings_OrderAtDefault>
+  <UIRethemedNotifications_Settings_ResetOrderConfirm>Вернуть событиям, письмам и оповещениям порядок по положению?</UIRethemedNotifications_Settings_ResetOrderConfirm>
+  <UIRethemedNotifications_Settings_LetterTime>Показывать время прихода писем</UIRethemedNotifications_Settings_LetterTime>
+  <UIRethemedNotifications_Settings_LetterTimeTip>В правом нижнем углу каждого письма показано игровое время его прихода: час, если сегодня, или день и час, если раньше.</UIRethemedNotifications_Settings_LetterTimeTip>
+  <UIRethemedNotifications_Settings_LetterTimeSummary>Время показано</UIRethemedNotifications_Settings_LetterTimeSummary>
+  <UIRethemedNotifications_Settings_CloseAll>Кнопка «Закрыть все»</UIRethemedNotifications_Settings_CloseAll>
+  <UIRethemedNotifications_Settings_CloseAllTip>Крестик на заголовке «Письма», закрывающий все письма сразу, как правый клик закрывает одно. Закрытые письма остаются во вкладке «История», а ожидающие ответа — в стопке. Снимите галочку, чтобы убрать крестик.</UIRethemedNotifications_Settings_CloseAllTip>
+  <UIRethemedNotifications_Settings_CloseAllSummary>Закрыть все</UIRethemedNotifications_Settings_CloseAllSummary>
+  <UIRethemedNotifications_Letter_Hour>{0} ч</UIRethemedNotifications_Letter_Hour>
+  <UIRethemedNotifications_Letter_DayHour>{0} {1}, {2} ч</UIRethemedNotifications_Letter_DayHour>
+  <UIRethemedNotifications_RowIcons_Left>Слева</UIRethemedNotifications_RowIcons_Left>
+  <UIRethemedNotifications_RowIcons_LeftNote>Значки слева, текст по левому краю, где бы ни были строки.</UIRethemedNotifications_RowIcons_LeftNote>
+  <UIRethemedNotifications_RowIcons_Right>Справа</UIRethemedNotifications_RowIcons_Right>
+  <UIRethemedNotifications_RowIcons_RightNote>Значки справа, текст по правому краю, где бы ни были строки. Так по умолчанию.</UIRethemedNotifications_RowIcons_RightNote>
+  <UIRethemedNotifications_Calendar_PawnThing>{0}: {1}</UIRethemedNotifications_Calendar_PawnThing>
+  <UIRethemedNotifications_Settings_DueSoonAheadName>Напоминать заранее</UIRethemedNotifications_Settings_DueSoonAheadName>
+  <UIRethemedNotifications_Settings_SnoozeLengthName>Откладывать оповещения на</UIRethemedNotifications_Settings_SnoozeLengthName>
+  <UIRethemedNotifications_Settings_CalendarTab>Вкладка «Календарь»</UIRethemedNotifications_Settings_CalendarTab>
+  <UIRethemedNotifications_Settings_CalendarOpacity>Непрозрачность фона</UIRethemedNotifications_Settings_CalendarOpacity>
+  <UIRethemedNotifications_Settings_CalendarOpacityTip>Насколько плотны окно, заголовок и панели вкладки «Календарь» — от прозрачных до сплошных. Содержимое (дни, даты, кнопки и текст) остаётся непрозрачным.</UIRethemedNotifications_Settings_CalendarOpacityTip>
+  <UIRethemedNotifications_Calendar_FiltersFoldedTip>Фильтры сужают «Календарь» до {0} дат. Нажмите, чтобы открыть.</UIRethemedNotifications_Calendar_FiltersFoldedTip>
 </LanguageData>

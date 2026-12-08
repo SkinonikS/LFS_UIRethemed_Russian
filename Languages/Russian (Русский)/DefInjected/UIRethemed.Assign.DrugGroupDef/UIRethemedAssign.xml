@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedAssign_Alcohol.label>алкоголь</UIRethemedAssign_Alcohol.label>
+  <UIRethemedAssign_Alcohol.description>Пиво и всё, что вызывает зависимость как алкоголь, например вина и крепкие напитки из модов.</UIRethemedAssign_Alcohol.description>
+  <UIRethemedAssign_Smokes.label>курительное</UIRethemedAssign_Smokes.label>
+  <UIRethemedAssign_Smokes.description>Социальные вещества, которые курят, например косяки дымолиста. Флейк тоже курят, но это тяжёлое вещество.</UIRethemedAssign_Smokes.description>
+  <UIRethemedAssign_SocialDrugs.label>социальные вещества</UIRethemedAssign_SocialDrugs.label>
+  <UIRethemedAssign_SocialDrugs.description>Прочие социальные вещества игры, например псайхитовый чай и амброзия.</UIRethemedAssign_SocialDrugs.description>
+  <UIRethemedAssign_Stimulants.label>стимуляторы</UIRethemedAssign_Stimulants.label>
+  <UIRethemedAssign_Stimulants.description>Вещества, поддерживающие поселенцев в тонусе: го-сок и бодрин.</UIRethemedAssign_Stimulants.description>
+  <UIRethemedAssign_HardDrugs.label>тяжёлые вещества</UIRethemedAssign_HardDrugs.label>
+  <UIRethemedAssign_HardDrugs.description>Прочие тяжёлые вещества игры, например флейк и яйо.</UIRethemedAssign_HardDrugs.description>
+  <UIRethemedAssign_MedicalDrugs.label>медицинские вещества</UIRethemedAssign_MedicalDrugs.label>
+  <UIRethemedAssign_MedicalDrugs.description>Медицинские вещества игры, например пеноксициклин и люцифериум.</UIRethemedAssign_MedicalDrugs.description>
+  <UIRethemedAssign_Serums.label>сыворотки</UIRethemedAssign_Serums.label>
+  <UIRethemedAssign_Serums.description>Сыворотки, каждую принимают один раз ради её эффекта.</UIRethemedAssign_Serums.description>
+  <UIRethemedAssign_OtherDrugs.label>прочие вещества</UIRethemedAssign_OtherDrugs.label>
+  <UIRethemedAssign_OtherDrugs.description>Все вещества, не вошедшие в другие группы.</UIRethemedAssign_OtherDrugs.description>
+</LanguageData>

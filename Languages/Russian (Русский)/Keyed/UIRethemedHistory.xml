@@ -184,4 +184,119 @@
   <UIRethemedHistory_RecordDead>Погиб.</UIRethemedHistory_RecordDead>
   <UIRethemedHistory_Milestones>Вехи</UIRethemedHistory_Milestones>
   <UIRethemedHistory_NoMilestones>Вех пока нет.</UIRethemedHistory_NoMilestones>
+
+  <!-- Добавлено 2026-12-08 -->
+  <UIRethemedHistory_TabPart>Вкладка «История»</UIRethemedHistory_TabPart>
+  <UIRethemedHistory_Settings_Graphs>Графики</UIRethemedHistory_Settings_Graphs>
+  <UIRethemedHistory_Settings_MilestonesShown>Вехи показаны</UIRethemedHistory_Settings_MilestonesShown>
+  <UIRethemedHistory_Settings_MilestonesHidden>Вехи скрыты</UIRethemedHistory_Settings_MilestonesHidden>
+  <UIRethemedHistory_Page_Combat>Бои</UIRethemedHistory_Page_Combat>
+  <UIRethemedHistory_Page_CombatTip>Все угрозы, с которыми столкнулась колония, — ваша колония против нападавших, у каждой отчёт: кто победил, лучший боец, убийства, урон, ранения и потерянное богатство.</UIRethemedHistory_Page_CombatTip>
+  <UIRethemedHistory_FoldedOpen>{0} Нажмите, чтобы раскрыть.</UIRethemedHistory_FoldedOpen>
+  <UIRethemedHistory_IdeoligionsGraph>идеолигии</UIRethemedHistory_IdeoligionsGraph>
+  <UIRethemedHistory_IdeoligionsGraphDesc>Сколько ваших поселенцев, заключённых и рабов следует каждой идеолигии, где бы они ни были, — по линии на каждую, её цветом. Наведите на день, чтобы увидеть разбивку. Считается с момента добавления мода; линия идеолигии начинается, когда её впервые учли.</UIRethemedHistory_IdeoligionsGraphDesc>
+  <UIRethemedHistory_IdeoSplit>Поселенцев: {0}, заключённых: {1}, рабов: {2}</UIRethemedHistory_IdeoSplit>
+  <UIRethemedHistory_RelationsGraph>отношения</UIRethemedHistory_RelationsGraph>
+  <UIRethemedHistory_RelationsGraphDesc>Благосклонность каждой фракции к вашей колонии, от -100 до 100, по линии на каждую, её цветом. Наведите на день, чтобы увидеть, были ли они враждебны, нейтральны или союзны. Скрытые фракции не показаны, как и вечные враги вроде механоидов, чья благосклонность не меняется. Считается с момента добавления мода.</UIRethemedHistory_RelationsGraphDesc>
+  <UIRethemedHistory_WealthFoldedKinds>Показано видов богатства: {0} из {1}.</UIRethemedHistory_WealthFoldedKinds>
+  <UIRethemedHistory_WealthFoldedRaid>С учётом, как его считают налёты.</UIRethemedHistory_WealthFoldedRaid>
+  <UIRethemedHistory_ArchiveFoldedTip>Фильтры сужают архив до {0} записей. Нажмите, чтобы раскрыть.</UIRethemedHistory_ArchiveFoldedTip>
+  <UIRethemedHistory_DayRowTip>{1}. Записей за день: {0}. Нажмите, чтобы свернуть или развернуть.</UIRethemedHistory_DayRowTip>
+  <UIRethemedHistory_NoThreats>Угроз пока не было. Отныне здесь хранится каждый налёт, стая бешеных животных, кластер механоидов, нашествие и любая другая угроза с нападающими — с отчётом о потерях обеих сторон.</UIRethemedHistory_NoThreats>
+  <UIRethemedHistory_Threats>Угрозы</UIRethemedHistory_Threats>
+  <UIRethemedHistory_CombatSearchHint>Поиск...</UIRethemedHistory_CombatSearchHint>
+  <UIRethemedHistory_ThreatsFoldedTip>Поиск сужает угрозы до {0}. Нажмите, чтобы раскрыть.</UIRethemedHistory_ThreatsFoldedTip>
+  <UIRethemedHistory_ThreatRowTip>{0} — {1}.\n\nНажмите, чтобы увидеть отчёт.</UIRethemedHistory_ThreatRowTip>
+  <UIRethemedHistory_AllThreats>Все угрозы</UIRethemedHistory_AllThreats>
+  <UIRethemedHistory_Sum_Threats>Угрозы</UIRethemedHistory_Sum_Threats>
+  <UIRethemedHistory_Sum_ThreatsTip>Угрозы с нападающими с начала записей: налёты, стаи бешеных животных, кластеры механоидов, нашествия и тому подобное.</UIRethemedHistory_Sum_ThreatsTip>
+  <UIRethemedHistory_Sum_Victories>Победы</UIRethemedHistory_Sum_Victories>
+  <UIRethemedHistory_Sum_VictoriesTip>Угрозы, которые колония отбила, выведя из строя больше врагов, чем потеряла сама, включая дорогие победы.</UIRethemedHistory_Sum_VictoriesTip>
+  <UIRethemedHistory_Sum_EnemiesKilled>Убито нападавших</UIRethemedHistory_Sum_EnemiesKilled>
+  <UIRethemedHistory_Sum_EnemiesKilledTip>Нападавшие, убитые во всех этих угрозах — вашими людьми или чем-то ещё.</UIRethemedHistory_Sum_EnemiesKilledTip>
+  <UIRethemedHistory_Sum_ColonistsLost>Потеряно поселенцев</UIRethemedHistory_Sum_ColonistsLost>
+  <UIRethemedHistory_Sum_ColonistsLostTip>Поселенцы и рабы, убитые во время угрозы.</UIRethemedHistory_Sum_ColonistsLostTip>
+  <UIRethemedHistory_Outcome_UnderWay>Идёт</UIRethemedHistory_Outcome_UnderWay>
+  <UIRethemedHistory_Outcome_UnderWayTip>Часть нападающих ещё сражается или ещё в пути.</UIRethemedHistory_Outcome_UnderWayTip>
+  <UIRethemedHistory_Outcome_Victory>Победа</UIRethemedHistory_Outcome_Victory>
+  <UIRethemedHistory_Outcome_VictoryTip>Отбито без потерь: никто из ваших не убит и не похищен.</UIRethemedHistory_Outcome_VictoryTip>
+  <UIRethemedHistory_Outcome_Costly>Дорогая победа</UIRethemedHistory_Outcome_Costly>
+  <UIRethemedHistory_Outcome_CostlyTip>Отбито, но дорогой ценой: кто-то из ваших убит или похищен, хотя врагов убито или схвачено больше.</UIRethemedHistory_Outcome_CostlyTip>
+  <UIRethemedHistory_Outcome_Defeat>Поражение</UIRethemedHistory_Outcome_Defeat>
+  <UIRethemedHistory_Outcome_DefeatTip>Колония потеряла (убитыми или похищенными) столько же своих людей, сколько убила или схватила врагов, или больше.</UIRethemedHistory_Outcome_DefeatTip>
+  <UIRethemedHistory_Vs>против</UIRethemedHistory_Vs>
+  <UIRethemedHistory_Report>Отчёт</UIRethemedHistory_Report>
+  <UIRethemedHistory_ReportOf>{0}, {1}</UIRethemedHistory_ReportOf>
+  <UIRethemedHistory_PickThreat>Выберите угрозу, чтобы увидеть отчёт.</UIRethemedHistory_PickThreat>
+  <UIRethemedHistory_ColonistsThen>Поселенцев на карте: {0}</UIRethemedHistory_ColonistsThen>
+  <UIRethemedHistory_AttackersCame>Нападавших: {0}</UIRethemedHistory_AttackersCame>
+  <UIRethemedHistory_PointsOf>Очков налёта: {0}</UIRethemedHistory_PointsOf>
+  <UIRethemedHistory_DateLasted>{0}, длилось {1}</UIRethemedHistory_DateLasted>
+  <UIRethemedHistory_HeadToHead>Лицом к лицу</UIRethemedHistory_HeadToHead>
+  <UIRethemedHistory_H2H_Fighters>Бойцы</UIRethemedHistory_H2H_Fighters>
+  <UIRethemedHistory_H2H_FightersTip>Ваши поселенцы на карте в момент прихода угрозы против пришедших нападающих.</UIRethemedHistory_H2H_FightersTip>
+  <UIRethemedHistory_H2H_Kills>Убийства</UIRethemedHistory_H2H_Kills>
+  <UIRethemedHistory_H2H_KillsTip>Нападавшие, убитые вашими людьми, против ваших людей, животных и механоидов, убитых за это время.</UIRethemedHistory_H2H_KillsTip>
+  <UIRethemedHistory_H2H_Downs>Недееспособны</UIRethemedHistory_H2H_Downs>
+  <UIRethemedHistory_H2H_DownsTip>Нападавшие, выведенные из строя вашими людьми, против ваших людей, животных и механоидов, выведенных из строя за это время.</UIRethemedHistory_H2H_DownsTip>
+  <UIRethemedHistory_H2H_Damage>Урон</UIRethemedHistory_H2H_Damage>
+  <UIRethemedHistory_H2H_DamageTip>Урон, нанесённый вашими людьми нападавшим, против урона, нанесённого нападавшими вашим людям. Урон постройкам — на карточке «Богатство».</UIRethemedHistory_H2H_DamageTip>
+  <UIRethemedHistory_H2H_Taken>Захвачены</UIRethemedHistory_H2H_Taken>
+  <UIRethemedHistory_H2H_TakenTip>Пойманные вами нападавшие против ваших людей, которых они унесли.</UIRethemedHistory_H2H_TakenTip>
+  <UIRethemedHistory_Mvp>Лучший</UIRethemedHistory_Mvp>
+  <UIRethemedHistory_MvpTitle>Лучший боец</UIRethemedHistory_MvpTitle>
+  <UIRethemedHistory_MvpTip>Кто из ваших сделал больше всего: убийство ценится выше всего, затем выведение из строя, затем нанесённый урон.</UIRethemedHistory_MvpTip>
+  <UIRethemedHistory_NoMvp>Никто из ваших не нанёс удара нападавшим.</UIRethemedHistory_NoMvp>
+  <UIRethemedHistory_Kills>Убийства</UIRethemedHistory_Kills>
+  <UIRethemedHistory_Downs>Выведено из строя</UIRethemedHistory_Downs>
+  <UIRethemedHistory_DamageDealt>Нанесённый урон</UIRethemedHistory_DamageDealt>
+  <UIRethemedHistory_KillsDowns>Убито: {0}, выведено из строя: {1}</UIRethemedHistory_KillsDowns>
+  <UIRethemedHistory_Health>Здоровье</UIRethemedHistory_Health>
+  <UIRethemedHistory_Injuries>Ранения</UIRethemedHistory_Injuries>
+  <UIRethemedHistory_InjuriesTip>Новые раны ваших людей на момент окончания, заживающие или нет.</UIRethemedHistory_InjuriesTip>
+  <UIRethemedHistory_LimbsLost>Потеряно конечностей</UIRethemedHistory_LimbsLost>
+  <UIRethemedHistory_LimbsLostTip>Части тела, которые потеряли ваши люди: отстреленные, отрубленные или ампутированные в течение дня после.</UIRethemedHistory_LimbsLostTip>
+  <UIRethemedHistory_LastingInjuries>Долгие травмы</UIRethemedHistory_LastingInjuries>
+  <UIRethemedHistory_LastingInjuriesTip>Шрамы и другие травмы, которые не заживут сами, и долгие состояния вроде повреждения мозга.</UIRethemedHistory_LastingInjuriesTip>
+  <UIRethemedHistory_MissingPart>Отсутствует: {0}</UIRethemedHistory_MissingPart>
+  <UIRethemedHistory_NoWounds>Ваши люди не получили долгого вреда.</UIRethemedHistory_NoWounds>
+  <UIRethemedHistory_WoundsLater>Проверяется после окончания.</UIRethemedHistory_WoundsLater>
+  <UIRethemedHistory_Wealth>Богатство</UIRethemedHistory_Wealth>
+  <UIRethemedHistory_NotYet>После окончания</UIRethemedHistory_NotYet>
+  <UIRethemedHistory_WealthBefore>До</UIRethemedHistory_WealthBefore>
+  <UIRethemedHistory_WealthBeforeTip>Богатство карты в момент прихода угрозы, как его считает игра.</UIRethemedHistory_WealthBeforeTip>
+  <UIRethemedHistory_WealthAfter>После</UIRethemedHistory_WealthAfter>
+  <UIRethemedHistory_WealthAfterTip>Богатство карты, когда последний нападавший был убит, выведен из строя, схвачен или ушёл.</UIRethemedHistory_WealthAfterTip>
+  <UIRethemedHistory_WealthLost>Потеряно богатства</UIRethemedHistory_WealthLost>
+  <UIRethemedHistory_WealthChange>Изменение богатства</UIRethemedHistory_WealthChange>
+  <UIRethemedHistory_WealthChangeTip>От «до» к «после»: уничтоженное, украденное или потерянное с погибшими за вычетом того, что оставили нападавшие (их оружие и снаряжение учитываются, когда лежат на вашей карте).</UIRethemedHistory_WealthChangeTip>
+  <UIRethemedHistory_BuildingDamage>Урон постройкам</UIRethemedHistory_BuildingDamage>
+  <UIRethemedHistory_BuildingDamageTip>Прочность, потерянная вашими постройками и вещами на этой карте за это время.</UIRethemedHistory_BuildingDamageTip>
+  <UIRethemedHistory_DamageToPeople>Урон вашим людям</UIRethemedHistory_DamageToPeople>
+  <UIRethemedHistory_DamageToPeopleTip>Урон, нанесённый нападавшими вашим поселенцам, рабам, животным и механоидам.</UIRethemedHistory_DamageToPeopleTip>
+  <UIRethemedHistory_TheThreat>Угроза</UIRethemedHistory_TheThreat>
+  <UIRethemedHistory_Incident>Что это было</UIRethemedHistory_Incident>
+  <UIRethemedHistory_Points>Очки налёта</UIRethemedHistory_Points>
+  <UIRethemedHistory_PointsTip>Насколько сильной её сделал рассказчик. Чем больше, тем больше нападающих.</UIRethemedHistory_PointsTip>
+  <UIRethemedHistory_Strategy>Стратегия</UIRethemedHistory_Strategy>
+  <UIRethemedHistory_Arrival>Прибытие</UIRethemedHistory_Arrival>
+  <UIRethemedHistory_Where>Где</UIRethemedHistory_Where>
+  <UIRethemedHistory_Lasted>Длилось</UIRethemedHistory_Lasted>
+  <UIRethemedHistory_Fallen>Ваши павшие ({0})</UIRethemedHistory_Fallen>
+  <UIRethemedHistory_NoneFell>Никто из ваших не убит, не выведен из строя и не похищен.</UIRethemedHistory_NoneFell>
+  <UIRethemedHistory_Loss_Killed>Убит</UIRethemedHistory_Loss_Killed>
+  <UIRethemedHistory_Loss_Downed>Выведен из строя</UIRethemedHistory_Loss_Downed>
+  <UIRethemedHistory_Loss_Kidnapped>Похищен</UIRethemedHistory_Loss_Kidnapped>
+  <UIRethemedHistory_ByWhom>— {0}</UIRethemedHistory_ByWhom>
+  <UIRethemedHistory_LossTip>{0}: {1} ({2}), {3}.</UIRethemedHistory_LossTip>
+  <UIRethemedHistory_NoOne>никем конкретно</UIRethemedHistory_NoOne>
+  <UIRethemedHistory_Attackers>Нападавшие ({0})</UIRethemedHistory_Attackers>
+  <UIRethemedHistory_Fate_Killed>Убит</UIRethemedHistory_Fate_Killed>
+  <UIRethemedHistory_Fate_Captured>Схвачен</UIRethemedHistory_Fate_Captured>
+  <UIRethemedHistory_Fate_Downed>Оставлен недееспособным</UIRethemedHistory_Fate_Downed>
+  <UIRethemedHistory_Fate_Fled>Сбежал</UIRethemedHistory_Fate_Fled>
+  <UIRethemedHistory_Fate_Calmed>Больше не враждебен</UIRethemedHistory_Fate_Calmed>
+  <UIRethemedHistory_Fate_Fighting>Ещё сражается</UIRethemedHistory_Fate_Fighting>
+  <UIRethemedHistory_AttackerTip>{0} ({1}): {2}.</UIRethemedHistory_AttackerTip>
+  <UIRethemedHistory_AttackerByTip>{0} ({1}): {2} — {3}.</UIRethemedHistory_AttackerByTip>
 </LanguageData>

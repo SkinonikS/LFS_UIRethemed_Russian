@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <LoadingProgress_LoadingTime.label>карточка времени загрузки в меню</LoadingProgress_LoadingTime.label>
+  <LoadingProgress_LoadingTime.description>Добавляет под ссылками меню карточку со временем загрузки игры, открывающую окно влияния на запуск Loading Progress, вместо собственной надписи того мода внизу меню. Если выключено, в меню нет ни того, ни другого; надпись мода на титульном экране остаётся со своей настройкой.</LoadingProgress_LoadingTime.description>
+  <ShowModUpdates_ModUpdates.label>кнопка обновлений модов в меню</ShowModUpdates_ModUpdates.label>
+  <ShowModUpdates_ModUpdates.description>Добавляет в меню после «Настроек» кнопку, открывающую список Show Mod Updates с числом обновившихся модов, вместо собственной кнопки того мода под ссылками. Если выключено, в меню нет ни того, ни другого; кнопка мода на титульном экране остаётся.</ShowModUpdates_ModUpdates.description>
+</LanguageData>

@@ -144,4 +144,17 @@
   <UIRethemedFactions_QuestOfferedTip>Предложено, но ещё не принято: {0}.</UIRethemedFactions_QuestOfferedTip>
   <UIRethemedFactions_QuestOngoingTip>Принято и выполняется.</UIRethemedFactions_QuestOngoingTip>
   <UIRethemedFactions_QuestOpenTip>Щёлкните, чтобы открыть его во вкладке «Задания».</UIRethemedFactions_QuestOpenTip>
+
+  <!-- Добавлено 2026-12-08 -->
+  <UIRethemedFactions_Settings_Pulses>Пульсация на линиях графа</UIRethemedFactions_Settings_Pulses>
+  <UIRethemedFactions_Settings_PulsesTip>По каждой линии бежит свет от центра к каждому пузырю. Если выключено, линии простые, цвета своего пузыря, и пульсирует только линия к пузырю под курсором.</UIRethemedFactions_Settings_PulsesTip>
+  <UIRethemedFactions_Settings_PulsesListTip>Линии есть только у пузырей: выключите «Список вместо пузырей», чтобы это изменить.</UIRethemedFactions_Settings_PulsesListTip>
+  <UIRethemedFactions_Settings_WindowCard>Окно</UIRethemedFactions_Settings_WindowCard>
+  <UIRethemedFactions_OpenSettingsTip>Открывает эти настройки на карточке окна, где задаются размер вкладки и ширина столбцов.</UIRethemedFactions_OpenSettingsTip>
+  <UIRethemedFactions_Settings_Size>Размер</UIRethemedFactions_Settings_Size>
+  <UIRethemedFactions_Settings_ResetColumnsTip>Возвращает трём столбцам обычную ширину.</UIRethemedFactions_Settings_ResetColumnsTip>
+  <UIRethemedFactions_Settings_ResetColumnsConfirm>Вернуть столбцам фракций, карты и подробностей обычную ширину? Заданная вами ширина будет потеряна.</UIRethemedFactions_Settings_ResetColumnsConfirm>
+  <UIRethemedFactions_Settings_GraphCard>Карта</UIRethemedFactions_Settings_GraphCard>
+  <UIRethemedFactions_Settings_BubblesShort>Пузыри</UIRethemedFactions_Settings_BubblesShort>
+  <UIRethemedFactions_Settings_ListShort>Список</UIRethemedFactions_Settings_ListShort>
 </LanguageData>

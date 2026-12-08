@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedColonistCard_Settings.label>настройки</UIRethemedColonistCard_Settings.label>
+  <UIRethemedColonistCard_Settings.description>Открыть настройки UI Rethemed - Карточка поселенца.</UIRethemedColonistCard_Settings.description>
+  <UIRethemedColonistCard_EditLayout.label>изменить раскладку этой карточки</UIRethemedColonistCard_EditLayout.label>
+  <UIRethemedColonistCard_EditLayout.description>Открыть страницу настроек «Раскладки карточек» на этом виде карточки, чтобы изменить, что она показывает.</UIRethemedColonistCard_EditLayout.description>
+  <UIRethemedColonistCard_UsefulMarks_Markers.label>метки</UIRethemedColonistCard_UsefulMarks_Markers.label>
+  <UIRethemedColonistCard_UsefulMarks_Markers.description>Выбрать метки Useful Marks для этой пешки.</UIRethemedColonistCard_UsefulMarks_Markers.description>
+</LanguageData>

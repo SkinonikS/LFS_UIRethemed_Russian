@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedAssign_SaveStorageSettings_LoadAsNewTip>Создаёт новую политику и загружает в неё сохранённые настройки.</UIRethemedAssign_SaveStorageSettings_LoadAsNewTip>
+  <UIRethemedAssign_SaveStorageSettings_LoadTip>Заменяет настройки и название этой политики сохранёнными.</UIRethemedAssign_SaveStorageSettings_LoadTip>
+  <UIRethemedAssign_SaveStorageSettings_SaveTip>Сохраняет эту политику в файл. Её можно загрузить в любой игре.</UIRethemedAssign_SaveStorageSettings_SaveTip>
+</LanguageData>

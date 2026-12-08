@@ -111,4 +111,60 @@
   <UIRethemedInspectorTabs_Gear_StockFewer>Держать на одну меньше</UIRethemedInspectorTabs_Gear_StockFewer>
   <UIRethemedInspectorTabs_Gear_StockCopy>Скопировать эти настройки</UIRethemedInspectorTabs_Gear_StockCopy>
   <UIRethemedInspectorTabs_Gear_StockNothingCopied>Скопируйте настройки другого поселенца, чтобы вставить их сюда</UIRethemedInspectorTabs_Gear_StockNothingCopied>
+
+  <!-- Добавлено 2026-12-08 -->
+  <UIRethemedInspectorTabs_Gear_DragOrRightClick>Нажмите или перетащите, чтобы переместить · правый клик — меню</UIRethemedInspectorTabs_Gear_DragOrRightClick>
+  <UIRethemedInspectorTabs_Gear_Drag_Wear>Надеть</UIRethemedInspectorTabs_Gear_Drag_Wear>
+  <UIRethemedInspectorTabs_Gear_Drag_Wield>Экипировать</UIRethemedInspectorTabs_Gear_Drag_Wield>
+  <UIRethemedInspectorTabs_Gear_Drag_Stow>Убрать в инвентарь</UIRethemedInspectorTabs_Gear_Drag_Stow>
+  <UIRethemedInspectorTabs_Gear_Drag_CantHere>Сюда нельзя</UIRethemedInspectorTabs_Gear_Drag_CantHere>
+  <UIRethemedInspectorTabs_Gear_Drag_ClickHint>Нажмите там, куда положить · правый клик — вернуть</UIRethemedInspectorTabs_Gear_Drag_ClickHint>
+  <UIRethemedInspectorTabs_Gear_Drag_LetGoHint>Отпустите там, куда положить · правый клик — вернуть</UIRethemedInspectorTabs_Gear_Drag_LetGoHint>
+  <UIRethemedInspectorTabs_Gear_Drag_Deliver>Доставить: {0}</UIRethemedInspectorTabs_Gear_Drag_Deliver>
+  <UIRethemedInspectorTabs_Gear_Drag_Store>Положить: {0}</UIRethemedInspectorTabs_Gear_Drag_Store>
+  <UIRethemedInspectorTabs_Gear_Drag_PutDown>Положить здесь</UIRethemedInspectorTabs_Gear_Drag_PutDown>
+  <UIRethemedInspectorTabs_Gear_Drag_Cant>Туда нельзя</UIRethemedInspectorTabs_Gear_Drag_Cant>
+  <UIRethemedInspectorTabs_Gear_Drag_CantPutThere>Туда нельзя</UIRethemedInspectorTabs_Gear_Drag_CantPutThere>
+  <UIRethemedInspectorTabs_Gear_Drag_CantWear>{0} не может надеть {1}</UIRethemedInspectorTabs_Gear_Drag_CantWear>
+  <UIRethemedInspectorTabs_Gear_Drag_WouldRemoveLocked>Пришлось бы снять {0}, а это снять нельзя</UIRethemedInspectorTabs_Gear_Drag_WouldRemoveLocked>
+  <UIRethemedInspectorTabs_Gear_Drag_CantSwap>{0} нельзя убрать</UIRethemedInspectorTabs_Gear_Drag_CantSwap>
+  <UIRethemedInspectorTabs_Gear_Drag_NotGear>{0} нельзя надеть или экипировать</UIRethemedInspectorTabs_Gear_Drag_NotGear>
+  <UIRethemedInspectorTabs_Gear_Drag_NoPack>У {0} нет инвентаря</UIRethemedInspectorTabs_Gear_Drag_NoPack>
+  <UIRethemedInspectorTabs_Gear_Drag_OtherMap>{0} не на этой карте</UIRethemedInspectorTabs_Gear_Drag_OtherMap>
+  <UIRethemedInspectorTabs_Gear_Drag_NotNeeded>{0}: не нужно {1}</UIRethemedInspectorTabs_Gear_Drag_NotNeeded>
+  <UIRethemedInspectorTabs_Gear_Drag_NotAllowed>{0}: не принимает {1}</UIRethemedInspectorTabs_Gear_Drag_NotAllowed>
+  <UIRethemedInspectorTabs_Gear_Drag_CantHold>{0}: не вмещает {1}</UIRethemedInspectorTabs_Gear_Drag_CantHold>
+  <UIRethemedInspectorTabs_Gear_Drag_NotSetFor>{0}: не настроено принимать {1}</UIRethemedInspectorTabs_Gear_Drag_NotSetFor>
+  <UIRethemedInspectorTabs_Gear_Drag_HitPointsRange>{0}: принимает только предметы с прочностью от {1} до {2}</UIRethemedInspectorTabs_Gear_Drag_HitPointsRange>
+  <UIRethemedInspectorTabs_Gear_Drag_QualityRange>{0}: принимает только качество от {1} до {2}</UIRethemedInspectorTabs_Gear_Drag_QualityRange>
+  <UIRethemedInspectorTabs_Gear_Drag_SpecialOff>{0}: выключено «{1}»</UIRethemedInspectorTabs_Gear_Drag_SpecialOff>
+  <UIRethemedInspectorTabs_Gear_Drag_AsksFirst>{0}, поэтому сначала будет вопрос</UIRethemedInspectorTabs_Gear_Drag_AsksFirst>
+  <UIRethemedInspectorTabs_Gear_Drag_NoRoom>Нет места для {1} в {0}</UIRethemedInspectorTabs_Gear_Drag_NoRoom>
+  <UIRethemedInspectorTabs_Gear_Card_Resistances>Сопротивления</UIRethemedInspectorTabs_Gear_Card_Resistances>
+  <UIRethemedInspectorTabs_Gear_DropTip>Выпадает из: {0}.</UIRethemedInspectorTabs_Gear_DropTip>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_Hint>Правый клик — вещи, которые можно надеть или изготовить для слота</UIRethemedInspectorTabs_Gear_SlotMenu_Hint>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_WeaponHint>Правый клик — оружие, которое можно экипировать или изготовить</UIRethemedInspectorTabs_Gear_SlotMenu_WeaponHint>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_Open>Другие вещи для слота «{0}»</UIRethemedInspectorTabs_Gear_SlotMenu_Open>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_Wear>Надеть</UIRethemedInspectorTabs_Gear_SlotMenu_Wear>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_Equip>Экипировать</UIRethemedInspectorTabs_Gear_SlotMenu_Equip>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_Make>Изготовить</UIRethemedInspectorTabs_Gear_SlotMenu_Make>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_NoApparel>{0} ничего не может надеть как «{1}»</UIRethemedInspectorTabs_Gear_SlotMenu_NoApparel>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_NoApparelHere>На карте нет ничего, что подойдёт {0} сюда</UIRethemedInspectorTabs_Gear_SlotMenu_NoApparelHere>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_NoWeaponsHere>На карте нет оружия</UIRethemedInspectorTabs_Gear_SlotMenu_NoWeaponsHere>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_ClickToWear>Нажмите, чтобы надеть</UIRethemedInspectorTabs_Gear_SlotMenu_ClickToWear>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_ClickToEquip>Нажмите, чтобы экипировать</UIRethemedInspectorTabs_Gear_SlotMenu_ClickToEquip>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_Gone>{0} больше нет на месте</UIRethemedInspectorTabs_Gear_SlotMenu_Gone>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_NotResearched>Для этого слота ещё ничего не изучено</UIRethemedInspectorTabs_Gear_SlotMenu_NotResearched>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_NoBench>Здесь нет верстака, на котором делают что-то для этого слота</UIRethemedInspectorTabs_Gear_SlotMenu_NoBench>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_NoBills>Нет заказов</UIRethemedInspectorTabs_Gear_SlotMenu_NoBills>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_OneBill>1 заказ</UIRethemedInspectorTabs_Gear_SlotMenu_OneBill>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_Bills>Заказов: {0}</UIRethemedInspectorTabs_Gear_SlotMenu_Bills>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_Full>Заполнено: {0} заказов</UIRethemedInspectorTabs_Gear_SlotMenu_Full>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_NotUsable>Сейчас нельзя использовать</UIRethemedInspectorTabs_Gear_SlotMenu_NotUsable>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_Times>x{0}</UIRethemedInspectorTabs_Gear_SlotMenu_Times>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_MadeAt>Изготавливается: {0}</UIRethemedInspectorTabs_Gear_SlotMenu_MadeAt>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_ClickToMake>Нажмите, чтобы добавить заказ на изготовление</UIRethemedInspectorTabs_Gear_SlotMenu_ClickToMake>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_NoSkill>Пока ни у одного поселенца нет навыка, чтобы это изготовить</UIRethemedInspectorTabs_Gear_SlotMenu_NoSkill>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_BenchFull>{0}: заказов больше не принять</UIRethemedInspectorTabs_Gear_SlotMenu_BenchFull>
+  <UIRethemedInspectorTabs_Gear_SlotMenu_BillAdded>Добавлен заказ на {0}: {1}</UIRethemedInspectorTabs_Gear_SlotMenu_BillAdded>
 </LanguageData>

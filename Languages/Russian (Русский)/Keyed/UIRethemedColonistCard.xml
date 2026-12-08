@@ -52,4 +52,233 @@
   <UIRethemedColonistCard_Settings_Style>Стиль</UIRethemedColonistCard_Settings_Style>
   <UIRethemedColonistCard_Settings_Animations>Анимации</UIRethemedColonistCard_Settings_Animations>
   <UIRethemedColonistCard_Settings_AnimationsTip>Соты в заголовке и слот портрета медленно плывут, подсветка вкладок и полос при наведении плавно появляется и исчезает, жизненный показатель в опасности пульсирует, а при выборе нового объекта под заголовком карточки раскрывается линия. Снимите галочку, чтобы всё было неподвижно.</UIRethemedColonistCard_Settings_AnimationsTip>
+
+  <!-- Добавлено 2026-12-08 -->
+  <UIRethemedColonistCard_Settings_ModMarks>Метки из {0}</UIRethemedColonistCard_Settings_ModMarks>
+  <UIRethemedColonistCard_Settings_ModMarksTip>Показывать метки, которые {0} даёт пешке, по бокам портрета на карточке, после метки виновности.</UIRethemedColonistCard_Settings_ModMarksTip>
+  <UIRethemedColonistCard_Settings_ModClick>Правый клик из {0}</UIRethemedColonistCard_Settings_ModClick>
+  <UIRethemedColonistCard_Settings_ModClickTip>Правый клик по портрету на карточке — {0}.</UIRethemedColonistCard_Settings_ModClickTip>
+  <UIRethemedColonistCard_PortraitClick>Правый клик — {0}.</UIRethemedColonistCard_PortraitClick>
+  <UIRethemedColonistCard_Idle>Бездельничает</UIRethemedColonistCard_Idle>
+  <UIRethemedColonistCard_Page_Layouts>Раскладки карточек</UIRethemedColonistCard_Page_Layouts>
+  <UIRethemedColonistCard_Page_LayoutsTip>Что показывает каждый вид карточки, ряд за рядом.</UIRethemedColonistCard_Page_LayoutsTip>
+  <UIRethemedColonistCard_Page_Tabs>Вкладки</UIRethemedColonistCard_Page_Tabs>
+  <UIRethemedColonistCard_Page_TabsTip>Порядок кнопок вкладок над карточкой ({0}).</UIRethemedColonistCard_Page_TabsTip>
+  <UIRethemedColonistCard_TabOrder_Yours>ваш порядок</UIRethemedColonistCard_TabOrder_Yours>
+  <UIRethemedColonistCard_TabOrder_Games>порядок игры</UIRethemedColonistCard_TabOrder_Games>
+  <UIRethemedColonistCard_TabOrder_Hint>Выберите, что выделено, затем перетаскивайте его вкладки вдоль ряда, чтобы расставить по-своему. Все выделения следуют одному порядку: вкладка, перемещённая здесь, сохраняет место везде, где она есть. Глаз в строке вкладки скрывает её из ряда над карточкой.</UIRethemedColonistCard_TabOrder_Hint>
+  <UIRethemedColonistCard_TabOrder_Width>Ширина</UIRethemedColonistCard_TabOrder_Width>
+  <UIRethemedColonistCard_TabOrder_WidthGame>Как в игре</UIRethemedColonistCard_TabOrder_WidthGame>
+  <UIRethemedColonistCard_TabOrder_WidthGameTip>Каждая вкладка шириной как в игре, сужается, только если не помещается на карточке.</UIRethemedColonistCard_TabOrder_WidthGameTip>
+  <UIRethemedColonistCard_TabOrder_WidthFill>По карточке</UIRethemedColonistCard_TabOrder_WidthFill>
+  <UIRethemedColonistCard_TabOrder_WidthFillTip>Вкладки делят между собой всю ширину карточки, от края до края.</UIRethemedColonistCard_TabOrder_WidthFillTip>
+  <UIRethemedColonistCard_TabOrder_Align>Выравнивание</UIRethemedColonistCard_TabOrder_Align>
+  <UIRethemedColonistCard_TabOrder_AlignLeft>Слева</UIRethemedColonistCard_TabOrder_AlignLeft>
+  <UIRethemedColonistCard_TabOrder_AlignRight>Справа</UIRethemedColonistCard_TabOrder_AlignRight>
+  <UIRethemedColonistCard_TabOrder_PickTip>Вкладки какого выделения показывать и упорядочивать.</UIRethemedColonistCard_TabOrder_PickTip>
+  <UIRethemedColonistCard_TabOrder_SetMore>{0} (и ещё {1})</UIRethemedColonistCard_TabOrder_SetMore>
+  <UIRethemedColonistCard_TabOrder_PreviewCard>Карточка</UIRethemedColonistCard_TabOrder_PreviewCard>
+  <UIRethemedColonistCard_TabOrder_ListHeader>Слева направо ({0})</UIRethemedColonistCard_TabOrder_ListHeader>
+  <UIRethemedColonistCard_TabOrder_FromMod>Из {0}</UIRethemedColonistCard_TabOrder_FromMod>
+  <UIRethemedColonistCard_TabOrder_Reset>Порядок игры</UIRethemedColonistCard_TabOrder_Reset>
+  <UIRethemedColonistCard_TabOrder_ResetTip>Вернуть вкладкам порядок игры.</UIRethemedColonistCard_TabOrder_ResetTip>
+  <UIRethemedColonistCard_TabOrder_ResetNothing>Нечего сбрасывать: вкладки в порядке игры.</UIRethemedColonistCard_TabOrder_ResetNothing>
+  <UIRethemedColonistCard_TabOrder_ResetConfirm>Вернуть кнопкам вкладок порядок игры? Заданный вами порядок будет потерян.</UIRethemedColonistCard_TabOrder_ResetConfirm>
+  <UIRethemedColonistCard_OpenIdeo>Нажмите, чтобы посмотреть эту идеолигию.</UIRethemedColonistCard_OpenIdeo>
+  <UIRethemedColonistCard_Glance_CloseNeeds>Нажмите, чтобы закрыть вкладку «Нужды».</UIRethemedColonistCard_Glance_CloseNeeds>
+  <UIRethemedColonistCard_Glance_CloseBio>Нажмите, чтобы закрыть вкладку «Персона».</UIRethemedColonistCard_Glance_CloseBio>
+  <UIRethemedColonistCard_CloseHealth>Нажмите, чтобы закрыть вкладку «Здоровье».</UIRethemedColonistCard_CloseHealth>
+  <UIRethemedColonistCard_CloseSchedule>Нажмите, чтобы закрыть «Расписание».</UIRethemedColonistCard_CloseSchedule>
+  <UIRethemedColonistCard_CloseFaction>Нажмите, чтобы закрыть вкладку «Фракции».</UIRethemedColonistCard_CloseFaction>
+  <UIRethemedColonistCard_CloseGenes>Нажмите, чтобы закрыть вкладку «Гены».</UIRethemedColonistCard_CloseGenes>
+  <UIRethemedColonistCard_CloseIdeo>Нажмите, чтобы закрыть вкладку «Идеолигии».</UIRethemedColonistCard_CloseIdeo>
+  <UIRethemedColonistCard_PreviewHead>Здесь собственные метки и показатели карточки</UIRethemedColonistCard_PreviewHead>
+  <UIRethemedColonistCard_IdeoCertainty>Уверенность: {0}</UIRethemedColonistCard_IdeoCertainty>
+  <UIRethemedColonistCard_IdeoRole>Роль: {0}</UIRethemedColonistCard_IdeoRole>
+  <UIRethemedColonistCard_Status_GuiltExpires>истекает через {0}</UIRethemedColonistCard_Status_GuiltExpires>
+  <UIRethemedColonistCard_Settings_MedicineButton>Кнопка медикаментов в заголовке</UIRethemedColonistCard_Settings_MedicineButton>
+  <UIRethemedColonistCard_Settings_MedicineButtonTip>Рядом с кнопкой поведения при защите — медикаменты, которыми можно лечить пешку, как во вкладке «Здоровье»: клик выбирает другие или открывает настройки по умолчанию. Снимите галочку, чтобы убрать.</UIRethemedColonistCard_Settings_MedicineButtonTip>
+  <UIRethemedColonistCard_Settings_SelfTendButton>Переключатель самолечения в заголовке</UIRethemedColonistCard_Settings_SelfTendButton>
+  <UIRethemedColonistCard_Settings_SelfTendButtonTip>Рядом с кнопкой поведения при защите — может ли поселенец сам обрабатывать свои раны; горит зелёным, если может, как галочка во вкладке «Здоровье». Снимите галочку, чтобы убрать.</UIRethemedColonistCard_Settings_SelfTendButtonTip>
+  <UIRethemedColonistCard_Settings_FoodButton>Кнопка политики питания в заголовке</UIRethemedColonistCard_Settings_FoodButton>
+  <UIRethemedColonistCard_Settings_ModButtons>Кнопки других модов в заголовке</UIRethemedColonistCard_Settings_ModButtons>
+  <UIRethemedColonistCard_Settings_ModButtonsTip>Кнопки, которые другие моды рисуют рядом с именем выделенного, например Rimdex, переносятся в заголовок вместе с кнопками карточки и рисуются как есть. Снимите галочку, чтобы оставить их там, где их рисуют моды.</UIRethemedColonistCard_Settings_ModButtonsTip>
+  <UIRethemedColonistCard_Settings_FoodButtonTip>Рядом с кнопкой медикаментов — еда, которую пешке можно есть, как во вкладке «Назначения»: клик выбирает другую политику или открывает их редактирование. Снимите галочку, чтобы убрать.</UIRethemedColonistCard_Settings_FoodButtonTip>
+  <UIRethemedColonistCard_Settings_LayoutButton>Кнопка раскладок карточек в заголовке</UIRethemedColonistCard_Settings_LayoutButton>
+  <UIRethemedColonistCard_Settings_LayoutButtonTip>Кнопка рядом с шестерёнкой настроек на карточке с раскладкой (предмет, зона, транспорт...), открывающая страницу настроек «Раскладки карточек» на этом виде карточки, чтобы изменить, что она показывает. Снимите галочку, чтобы скрыть; страница останется в настройках.</UIRethemedColonistCard_Settings_LayoutButtonTip>
+  <UIRethemedColonistCard_Settings_Scale>Масштаб карточки</UIRethemedColonistCard_Settings_Scale>
+  <UIRethemedColonistCard_Settings_ScaleTip>Размер карточки поселенца на карте и карте мира — от 70% до 130%. Всё на ней растёт или уменьшается вместе, так что она выглядит одинаково при любом размере, а её ширина — указанная выше ширина карточки в этом масштабе. Вкладки и их окна над ней двигаются вместе с её верхом. У вида карточки могут быть собственные ширина и высота, заданные в редакторе раскладок рядом с этими настройками.</UIRethemedColonistCard_Settings_ScaleTip>
+  <UIRethemedColonistCard_PartCard>Карточка поселенца</UIRethemedColonistCard_PartCard>
+  <UIRethemedColonistCard_PartTabs>Кнопки вкладок карточки поселенца</UIRethemedColonistCard_PartTabs>
+  <UIRethemedColonistCard_Settings_ActivityHeading>Занятие</UIRethemedColonistCard_Settings_ActivityHeading>
+  <UIRethemedColonistCard_Settings_AnimalActivity>Чем заняты чужие животные</UIRethemedColonistCard_Settings_AnimalActivity>
+  <UIRethemedColonistCard_Settings_AnimalActivityTip>Карточка дикого животного или животного другой фракции показывает, чем оно занято, как у ваших. Игра это скрывает, поэтому снимите галочку, чтобы оставить их строку занятия пустой.</UIRethemedColonistCard_Settings_AnimalActivityTip>
+  <UIRethemedColonistCard_Settings_VisitorActivity>Чем заняты гости и торговцы</UIRethemedColonistCard_Settings_VisitorActivity>
+  <UIRethemedColonistCard_Settings_VisitorActivityTip>Карточка человека из невраждебной фракции (гостя, торговца, союзника, пришедшего на помощь) показывает, чем он занят, как у ваших. У налётчиков это скрыто. Снимите галочку, чтобы оставить их строку занятия пустой, как в игре.</UIRethemedColonistCard_Settings_VisitorActivityTip>
+  <UIRethemedColonistCard_Settings_SkillsHeading>Навыки</UIRethemedColonistCard_Settings_SkillsHeading>
+  <UIRethemedColonistCard_Settings_NeedsHeading>Нужды</UIRethemedColonistCard_Settings_NeedsHeading>
+  <UIRethemedColonistCard_Settings_PortraitsHeading>Другие моды</UIRethemedColonistCard_Settings_PortraitsHeading>
+  <UIRethemedColonistCard_Settings_SkillProgress>Прогресс навыков</UIRethemedColonistCard_Settings_SkillProgress>
+  <UIRethemedColonistCard_Settings_SkillProgressTip>Тонкая полоска внизу полосы каждого навыка показывает, насколько пешка близка к следующему уровню: вся ширина полосы — весь уровень. Если выключено, прогресс слабо виден на конце заливки полосы.</UIRethemedColonistCard_Settings_SkillProgressTip>
+  <UIRethemedColonistCard_Settings_SkillNotches>Деления на полосах навыков</UIRethemedColonistCard_Settings_SkillNotches>
+  <UIRethemedColonistCard_Settings_SkillNotchesTip>Полоса каждого навыка размечена по четвертям за заливкой. Без галочки, как по умолчанию, полосы простые.</UIRethemedColonistCard_Settings_SkillNotchesTip>
+  <UIRethemedColonistCard_Settings_SkillLevelLeft>Уровень навыка слева</UIRethemedColonistCard_Settings_SkillLevelLeft>
+  <UIRethemedColonistCard_Settings_SkillLevelLeftTip>Уровень каждого навыка стоит перед полосой, сразу после названия. Снимите галочку, чтобы поставить его в конец строки, после полосы.</UIRethemedColonistCard_Settings_SkillLevelLeftTip>
+  <UIRethemedColonistCard_Settings_SkillPercent>Прогресс навыков в процентах</UIRethemedColonistCard_Settings_SkillPercent>
+  <UIRethemedColonistCard_Settings_SkillPercentTip>Каждый навык показывает прогресс до следующего уровня процентами вместо полосы. Уровень остаётся в конце строки.</UIRethemedColonistCard_Settings_SkillPercentTip>
+  <UIRethemedColonistCard_Settings_SkillBarHeight>Высота полос навыков</UIRethemedColonistCard_Settings_SkillBarHeight>
+  <UIRethemedColonistCard_Settings_SkillBarHeightTip>Высота полосы каждого навыка как доля строки: от тонкой линии в 10% до 100% — полной высоты строки. Обычно 75%.</UIRethemedColonistCard_Settings_SkillBarHeightTip>
+  <UIRethemedColonistCard_Settings_NeedPercent>Нужды в процентах</UIRethemedColonistCard_Settings_NeedPercent>
+  <UIRethemedColonistCard_Settings_NeedPercentTip>Каждая нужда показывает уровень только процентами по центру, на месте полосы.</UIRethemedColonistCard_Settings_NeedPercentTip>
+  <UIRethemedColonistCard_Settings_NeedNotches>Деления на полосах нужд</UIRethemedColonistCard_Settings_NeedNotches>
+  <UIRethemedColonistCard_Settings_NeedNotchesTip>Полоса каждой нужды размечена по порогам, как во вкладке «Нужды». Снимите галочку для простых полос.</UIRethemedColonistCard_Settings_NeedNotchesTip>
+  <UIRethemedColonistCard_Settings_NeedBarHeight>Высота полос нужд</UIRethemedColonistCard_Settings_NeedBarHeight>
+  <UIRethemedColonistCard_Settings_NeedBarHeightTip>Высота полосы каждой нужды как доля строки: от тонкой линии в 10% до 100% — полной высоты строки. Обычно 75%.</UIRethemedColonistCard_Settings_NeedBarHeightTip>
+  <UIRethemedColonistCard_Settings_NeedsCard>Показываемые нужды</UIRethemedColonistCard_Settings_NeedsCard>
+  <UIRethemedColonistCard_Settings_NeedsHint>Какие нужды перечисляет карточка нужд пешки, сверху вниз. Перетащите нужду на место или двигайте стрелками, а глазом показывайте или скрывайте её. Мелкие, вроде красоты, комфорта и пребывания на улице, по умолчанию скрыты, чтобы карточка показывала важное. Настроения и энергии меха здесь нет — их показывают показатели карточки.</UIRethemedColonistCard_Settings_NeedsHint>
+  <UIRethemedColonistCard_Settings_NeedsDefaults>По умолчанию</UIRethemedColonistCard_Settings_NeedsDefaults>
+  <UIRethemedColonistCard_Settings_NeedsDefaultsTip>Вернуть нуждам порядок игры, каждая показана или скрыта как изначально.</UIRethemedColonistCard_Settings_NeedsDefaultsTip>
+  <UIRethemedColonistCard_Settings_NeedsDefaultsNothing>Нечего сбрасывать: нужды в порядке игры, каждая показана или скрыта как изначально.</UIRethemedColonistCard_Settings_NeedsDefaultsNothing>
+  <UIRethemedColonistCard_Settings_NeedsDefaultsConfirm>Вернуть нуждам порядок игры, каждую показать или скрыть как изначально? Заданные вами порядок и выбор будут потеряны.</UIRethemedColonistCard_Settings_NeedsDefaultsConfirm>
+  <UIRethemedColonistCard_Settings_DrugNeeds>Зависимости</UIRethemedColonistCard_Settings_DrugNeeds>
+  <UIRethemedColonistCard_Settings_DrugNeedsTip>Зависимость пешки от вещества (псайхита, люцифериума, алкоголя и любого другого, в том числе из модов) или от веществ вообще. Все они делят одну эту строку.</UIRethemedColonistCard_Settings_DrugNeedsTip>
+  <UIRethemedColonistCard_Settings_DynamicHeight>Динамическая высота</UIRethemedColonistCard_Settings_DynamicHeight>
+  <UIRethemedColonistCard_Settings_DynamicHeightTip>Карточка предмета, постройки, зоны или животного высотой ровно по содержимому и растёт, вмещая все ряды раскладки, почти до высоты экрана, после чего информация прокручивается. Если выключено, она полной высоты карточки поселенца и растёт, только если раскладке нужно больше. Карточка поселенца с нуждами и навыками всегда вмещает содержимое.</UIRethemedColonistCard_Settings_DynamicHeightTip>
+  <UIRethemedColonistCard_Layouts>Раскладки карточек</UIRethemedColonistCard_Layouts>
+  <UIRethemedColonistCard_LayoutsTip>Карточки растений, зон, складов, оружия, одежды, еды, построек, предметов и карты мира рисуются по раскладкам, заданным здесь. Снимите галочку, чтобы показывать на них информацию игры, как раньше.</UIRethemedColonistCard_LayoutsTip>
+  <UIRethemedColonistCard_KindHide>Показывать на карточках «{0}» информацию игры вместо этой раскладки</UIRethemedColonistCard_KindHide>
+  <UIRethemedColonistCard_KindShow>Использовать эту раскладку на карточках «{0}»</UIRethemedColonistCard_KindShow>
+  <UIRethemedColonistCard_KindPictureOn>Показывать картинку в левом верхнем углу карточек «{0}», как портрет на карточке существа</UIRethemedColonistCard_KindPictureOn>
+  <UIRethemedColonistCard_KindPictureOff>Убрать картинку с карточек «{0}», чтобы ряды шли на всю ширину карточки с самого верха</UIRethemedColonistCard_KindPictureOff>
+  <UIRethemedColonistCard_KindIconsOn>Показывать значки рядом со словами на карточках «{0}»</UIRethemedColonistCard_KindIconsOn>
+  <UIRethemedColonistCard_KindIconsOff>Убрать значки с карточек «{0}», чтобы каждая строка показывала только слова</UIRethemedColonistCard_KindIconsOff>
+  <UIRethemedColonistCard_KindCustomized>Вы изменили эту раскладку. «Сбросить» вернёт исходную.</UIRethemedColonistCard_KindCustomized>
+  <UIRethemedColonistCard_ResetLayout>Сбросить</UIRethemedColonistCard_ResetLayout>
+  <UIRethemedColonistCard_ResetLayoutTip>Вернуть исходную раскладку этого вида.</UIRethemedColonistCard_ResetLayoutTip>
+  <UIRethemedColonistCard_ResetLayoutNothing>Нечего сбрасывать: это исходная раскладка вида.</UIRethemedColonistCard_ResetLayoutNothing>
+  <UIRethemedColonistCard_ResetLayoutConfirm>Вернуть исходную раскладку для карточек «{0}»? Ваши изменения будут потеряны.</UIRethemedColonistCard_ResetLayoutConfirm>
+  <UIRethemedColonistCard_AddRow>Ряд</UIRethemedColonistCard_AddRow>
+  <UIRethemedColonistCard_AddRowTip>Добавить ряд внизу карточки, начиная с выбранного блока.</UIRethemedColonistCard_AddRowTip>
+  <UIRethemedColonistCard_AddSplitter>Разделитель</UIRethemedColonistCard_AddSplitter>
+  <UIRethemedColonistCard_AddSplitterTip>Добавить разделитель внизу карточки: черту поперёк, с заголовком, если его ввести.</UIRethemedColonistCard_AddSplitterTip>
+  <UIRethemedColonistCard_LayoutHint>Ряды идут сверху вниз по карточке, рядом с картинкой, если начинаются рядом с ней. В каждом до шести блоков бок о бок; нажмите на блок, чтобы изменить его, его ширину, переместить или удалить, перетащите в другое место или ряд, а + добавляет блок. Ряды перетаскиваются за ручку. Ряды без содержимого пропускаются. Кнопки ряда задают фон (у каждого блока свой, одна общая панель или нет) и ширины (фиксированные или по левому краю).</UIRethemedColonistCard_LayoutHint>
+  <UIRethemedColonistCard_RowBackgroundOwn>Фон: у каждого блока свой</UIRethemedColonistCard_RowBackgroundOwn>
+  <UIRethemedColonistCard_RowBackgroundShared>Фон: одна общая панель</UIRethemedColonistCard_RowBackgroundShared>
+  <UIRethemedColonistCard_RowBackgroundNone>Фон: нет</UIRethemedColonistCard_RowBackgroundNone>
+  <UIRethemedColonistCard_RowBackgroundTip>Нажимайте, чтобы перебирать: у каждого блока свой фон; блоки ряда на одной общей панели, общей с соседними рядами, у которых она есть; или без фона, прямо на карточке. Между блоками без собственного фона — тонкая линия.</UIRethemedColonistCard_RowBackgroundTip>
+  <UIRethemedColonistCard_RowAlignFixed>Ширины: фиксированные</UIRethemedColonistCard_RowAlignFixed>
+  <UIRethemedColonistCard_RowAlignLeft>Ширины: по левому краю</UIRethemedColonistCard_RowAlignLeft>
+  <UIRethemedColonistCard_RowAlignTip>Нажмите, чтобы переключить. Фиксированные: блоки делят ряд по своим ширинам (1x, 2x, 3x) и выстраиваются с рядами выше и ниже. По левому краю: каждый блок шириной по содержимому, слева, а последний занимает остаток ряда; если не помещаются, делят ряд как фиксированные.</UIRethemedColonistCard_RowAlignTip>
+  <UIRethemedColonistCard_LayoutEmpty>Рядов нет. Добавьте ряд или разделитель выше.</UIRethemedColonistCard_LayoutEmpty>
+  <UIRethemedColonistCard_DragRow>Перетащите, чтобы переместить ряд</UIRethemedColonistCard_DragRow>
+  <UIRethemedColonistCard_RemoveRow>Удалить ряд</UIRethemedColonistCard_RemoveRow>
+  <UIRethemedColonistCard_MoveRowUp>Вверх</UIRethemedColonistCard_MoveRowUp>
+  <UIRethemedColonistCard_MoveRowDown>Вниз</UIRethemedColonistCard_MoveRowDown>
+  <UIRethemedColonistCard_SplitterNoTitle>без заголовка</UIRethemedColonistCard_SplitterNoTitle>
+  <UIRethemedColonistCard_SplitterTip>Заголовок разделителя, посередине черты. Оставьте пустым для простой черты.</UIRethemedColonistCard_SplitterTip>
+  <UIRethemedColonistCard_AddCell>Добавить блок в этот ряд</UIRethemedColonistCard_AddCell>
+  <UIRethemedColonistCard_MissingBlock>Отсутствует: {0}</UIRethemedColonistCard_MissingBlock>
+  <UIRethemedColonistCard_CellTip>Нажмите для настроек. Перетащите, чтобы переместить.</UIRethemedColonistCard_CellTip>
+  <UIRethemedColonistCard_KindWidth>Ширина карточки</UIRethemedColonistCard_KindWidth>
+  <UIRethemedColonistCard_KindWidthFollows>{0} (по «Ширине карточки»)</UIRethemedColonistCard_KindWidthFollows>
+  <UIRethemedColonistCard_KindWidthTip>Ширина карточек «{0}» — от 70% до 130% обычной ширины, независимо от настройки «Ширина карточки» (сейчас {1}). Пока вы её не тронете, они следуют этой настройке. «Масштаб карточки» по-прежнему увеличивает или уменьшает их от этого значения.</UIRethemedColonistCard_KindWidthTip>
+  <UIRethemedColonistCard_KindWidthResetTip>Снова следовать настройке «Ширина карточки» ({0}).</UIRethemedColonistCard_KindWidthResetTip>
+  <UIRethemedColonistCard_KindWidthResetNothing>Нечего сбрасывать: эти карточки следуют настройке «Ширина карточки».</UIRethemedColonistCard_KindWidthResetNothing>
+  <UIRethemedColonistCard_KindWidthResetConfirm>Снова сделать карточки «{0}» шириной по настройке «Ширина карточки» ({1})? Заданная для них ширина будет потеряна.</UIRethemedColonistCard_KindWidthResetConfirm>
+  <UIRethemedColonistCard_KindHeight>Высота карточки</UIRethemedColonistCard_KindHeight>
+  <UIRethemedColonistCard_KindHeightFit>По содержимому</UIRethemedColonistCard_KindHeightFit>
+  <UIRethemedColonistCard_KindHeightTip>Высота карточек «{0}» — от {1} до {2}, до применения «Масштаба карточки». Пока вы её не тронете, они подстраиваются под содержимое, как указано в «Динамической высоте». После настройки они держат эту высоту при любом содержимом: список на них прокручивается, а не поместившиеся ряды обрезаются. Они никогда не занимают больше почти всего экрана.</UIRethemedColonistCard_KindHeightTip>
+  <UIRethemedColonistCard_KindHeightResetTip>Снова подстраиваться под содержимое.</UIRethemedColonistCard_KindHeightResetTip>
+  <UIRethemedColonistCard_KindHeightResetNothing>Нечего сбрасывать: эти карточки подстраиваются под содержимое.</UIRethemedColonistCard_KindHeightResetNothing>
+  <UIRethemedColonistCard_KindHeightResetConfirm>Снова подстраивать карточки «{0}» под содержимое? Заданная для них высота будет потеряна.</UIRethemedColonistCard_KindHeightResetConfirm>
+  <UIRethemedColonistCard_ChangeBlock>Сменить блок...</UIRethemedColonistCard_ChangeBlock>
+  <UIRethemedColonistCard_CellWidth>Ширина: {0}x</UIRethemedColonistCard_CellWidth>
+  <UIRethemedColonistCard_CellBackgroundOff>Выключить его фон</UIRethemedColonistCard_CellBackgroundOff>
+  <UIRethemedColonistCard_CellBackgroundOn>Включить его фон</UIRethemedColonistCard_CellBackgroundOn>
+  <UIRethemedColonistCard_CellBackgroundByRow>Фон: задаётся рядом</UIRethemedColonistCard_CellBackgroundByRow>
+  <UIRethemedColonistCard_CellAlignLeft>Содержимое: слева</UIRethemedColonistCard_CellAlignLeft>
+  <UIRethemedColonistCard_CellAlignCenter>Содержимое: по центру</UIRethemedColonistCard_CellAlignCenter>
+  <UIRethemedColonistCard_CellAlignRight>Содержимое: справа</UIRethemedColonistCard_CellAlignRight>
+  <UIRethemedColonistCard_MoveCellLeft>Влево</UIRethemedColonistCard_MoveCellLeft>
+  <UIRethemedColonistCard_MoveCellRight>Вправо</UIRethemedColonistCard_MoveCellRight>
+  <UIRethemedColonistCard_RemoveCell>Удалить</UIRethemedColonistCard_RemoveCell>
+  <UIRethemedColonistCard_Preview>Предпросмотр</UIRethemedColonistCard_Preview>
+  <UIRethemedColonistCard_PreviewNoGame>Загрузите игру, чтобы увидеть здесь предпросмотр.</UIRethemedColonistCard_PreviewNoGame>
+  <UIRethemedColonistCard_PreviewNone>На текущей карте нет «{0}» для предпросмотра. Выберите такое в игре, чтобы увидеть здесь.</UIRethemedColonistCard_PreviewNone>
+  <UIRethemedColonistCard_PickerTitle>Выберите блок</UIRethemedColonistCard_PickerTitle>
+  <UIRethemedColonistCard_PickerFor>Для карточек «{0}»</UIRethemedColonistCard_PickerFor>
+  <UIRethemedColonistCard_PickerAny>Для любой карточки</UIRethemedColonistCard_PickerAny>
+  <UIRethemedColonistCard_PickerStats>Параметры</UIRethemedColonistCard_PickerStats>
+  <UIRethemedColonistCard_PickerRecords>Записи (как во вкладке «Персона»)</UIRethemedColonistCard_PickerRecords>
+  <UIRethemedColonistCard_PickerStatsOf>Параметры (есть у «{0}»)</UIRethemedColonistCard_PickerStatsOf>
+  <UIRethemedColonistCard_Blk_Mature>Созрело</UIRethemedColonistCard_Blk_Mature>
+  <UIRethemedColonistCard_Blk_Ready>Готово</UIRethemedColonistCard_Blk_Ready>
+  <UIRethemedColonistCard_Blk_InjuriesTip>Ран: {0}, из них ждут обработки: {1}\nШрамов: {2}</UIRethemedColonistCard_Blk_InjuriesTip>
+  <UIRethemedColonistCard_Blk_NotGrowing>Не растёт</UIRethemedColonistCard_Blk_NotGrowing>
+  <UIRethemedColonistCard_Blk_Blighted>Поражено гнилью</UIRethemedColonistCard_Blk_Blighted>
+  <UIRethemedColonistCard_Blk_Dying>Умирает</UIRethemedColonistCard_Blk_Dying>
+  <UIRethemedColonistCard_Blk_Leafless>Без листьев</UIRethemedColonistCard_Blk_Leafless>
+  <UIRethemedColonistCard_Blk_Sowing>Посев</UIRethemedColonistCard_Blk_Sowing>
+  <UIRethemedColonistCard_Blk_NotSowing>Без посева</UIRethemedColonistCard_Blk_NotSowing>
+  <UIRethemedColonistCard_Blk_Cells>Клеток: {0}</UIRethemedColonistCard_Blk_Cells>
+  <UIRethemedColonistCard_Blk_Fishing>Рыбалка</UIRethemedColonistCard_Blk_Fishing>
+  <UIRethemedColonistCard_Blk_FishingOff>Запрещена</UIRethemedColonistCard_Blk_FishingOff>
+  <UIRethemedColonistCard_Blk_Frozen>Замёрзло</UIRethemedColonistCard_Blk_Frozen>
+  <UIRethemedColonistCard_Blk_Paused>Приостановлено</UIRethemedColonistCard_Blk_Paused>
+  <UIRethemedColonistCard_Blk_NoFish>Нет рыбы</UIRethemedColonistCard_Blk_NoFish>
+  <UIRethemedColonistCard_Blk_More>+ещё {0}</UIRethemedColonistCard_Blk_More>
+  <UIRethemedColonistCard_Blk_InfoTextPreview>Здесь информационный текст игры</UIRethemedColonistCard_Blk_InfoTextPreview>
+  <UIRethemedColonistCard_Blk_Off>Выкл.</UIRethemedColonistCard_Blk_Off>
+  <UIRethemedColonistCard_Blk_GridStored>Запасено {0} Вт·д</UIRethemedColonistCard_Blk_GridStored>
+  <UIRethemedColonistCard_Blk_DpsTip>{0} урона x {1} выстр., каждые {2} с от прицеливания до перезарядки. Промахи не учитываются.</UIRethemedColonistCard_Blk_DpsTip>
+  <UIRethemedColonistCard_Blk_TimingTip>Целится {0} с перед выстрелом, затем остывает {1} с.</UIRethemedColonistCard_Blk_TimingTip>
+  <UIRethemedColonistCard_Blk_Touch>Вплотную ({0} клет.)</UIRethemedColonistCard_Blk_Touch>
+  <UIRethemedColonistCard_Blk_Short>Близко ({0} клет.)</UIRethemedColonistCard_Blk_Short>
+  <UIRethemedColonistCard_Blk_Medium>Средне ({0} клет.)</UIRethemedColonistCard_Blk_Medium>
+  <UIRethemedColonistCard_Blk_Long>Далеко ({0} клет.)</UIRethemedColonistCard_Blk_Long>
+  <UIRethemedColonistCard_Blk_RangeTouch>Вплотную</UIRethemedColonistCard_Blk_RangeTouch>
+  <UIRethemedColonistCard_Blk_RangeShort>Близко</UIRethemedColonistCard_Blk_RangeShort>
+  <UIRethemedColonistCard_Blk_RangeMedium>Средне</UIRethemedColonistCard_Blk_RangeMedium>
+  <UIRethemedColonistCard_Blk_RangeLong>Далеко</UIRethemedColonistCard_Blk_RangeLong>
+  <UIRethemedColonistCard_Blk_Tainted>осквернено</UIRethemedColonistCard_Blk_Tainted>
+  <UIRethemedColonistCard_Blk_Rotting>Гниёт</UIRethemedColonistCard_Blk_Rotting>
+  <UIRethemedColonistCard_Blk_NotAddictive>Не вызывает зависимости</UIRethemedColonistCard_Blk_NotAddictive>
+  <UIRethemedColonistCard_Blk_YourFaction>Ваша</UIRethemedColonistCard_Blk_YourFaction>
+  <UIRethemedColonistCard_Blk_NaturalGoodwill>Естественная благосклонность: {0}</UIRethemedColonistCard_Blk_NaturalGoodwill>
+  <UIRethemedColonistCard_Blk_TemperatureRange>За год: от {0} до {1}</UIRethemedColonistCard_Blk_TemperatureRange>
+  <UIRethemedColonistCard_Blk_Tiles>Клеток: {0}</UIRethemedColonistCard_Blk_Tiles>
+  <UIRethemedColonistCard_Blk_SelectFacility>Нажмите, чтобы выбрать. Shift+клик — добавить к выделенному.</UIRethemedColonistCard_Blk_SelectFacility>
+  <UIRethemedColonistCard_Blk_NoBills>Нет заказов</UIRethemedColonistCard_Blk_NoBills>
+  <UIRethemedColonistCard_Blk_Suspended>Приостановлено</UIRethemedColonistCard_Blk_Suspended>
+  <UIRethemedColonistCard_Blk_OpenBills>Нажмите, чтобы открыть вкладку «Заказы».</UIRethemedColonistCard_Blk_OpenBills>
+  <UIRethemedColonistCard_Blk_CloseBills>Нажмите, чтобы закрыть вкладку «Заказы».</UIRethemedColonistCard_Blk_CloseBills>
+  <UIRethemedColonistCard_Blk_NoResearch>Ничего</UIRethemedColonistCard_Blk_NoResearch>
+  <UIRethemedColonistCard_Blk_NoResearchTip>Ничего не исследуется, поэтому стол простаивает. Выберите проект во вкладке «Исследования».</UIRethemedColonistCard_Blk_NoResearchTip>
+  <UIRethemedColonistCard_Blk_ResearchTip>Выполнено {0} из {1} очков исследования</UIRethemedColonistCard_Blk_ResearchTip>
+  <UIRethemedColonistCard_Blk_OpenResearch>Нажмите, чтобы открыть вкладку «Исследования».</UIRethemedColonistCard_Blk_OpenResearch>
+  <UIRethemedColonistCard_Blk_CloseResearch>Нажмите, чтобы закрыть вкладку «Исследования».</UIRethemedColonistCard_Blk_CloseResearch>
+  <UIRethemedColonistCard_Blk_Owner>Владелец</UIRethemedColonistCard_Blk_Owner>
+  <UIRethemedColonistCard_Blk_Owners>Владельцы</UIRethemedColonistCard_Blk_Owners>
+  <UIRethemedColonistCard_Blk_NoOwner>Никто</UIRethemedColonistCard_Blk_NoOwner>
+  <UIRethemedColonistCard_Blk_MedicalBed>Медицинская</UIRethemedColonistCard_Blk_MedicalBed>
+  <UIRethemedColonistCard_Blk_BedForColonists>Поселенцы</UIRethemedColonistCard_Blk_BedForColonists>
+  <UIRethemedColonistCard_Blk_BedForPrisoners>Заключённые</UIRethemedColonistCard_Blk_BedForPrisoners>
+  <UIRethemedColonistCard_Blk_BedForSlaves>Рабы</UIRethemedColonistCard_Blk_BedForSlaves>
+  <UIRethemedColonistCard_Blk_DeterioratingTip>С такой скоростью развалится через {0}.</UIRethemedColonistCard_Blk_DeterioratingTip>
+  <UIRethemedColonistCard_Blk_DrillNothing>Ничего</UIRethemedColonistCard_Blk_DrillNothing>
+  <UIRethemedColonistCard_Blk_DrillLeft>В пределах бура осталось: {0} {1}.</UIRethemedColonistCard_Blk_DrillLeft>
+  <UIRethemedColonistCard_Blk_DrillRock>Ничего ценнее в пределах досягаемости не осталось, поэтому бур добывает {0}, пока работает.</UIRethemedColonistCard_Blk_DrillRock>
+  <UIRethemedColonistCard_Blk_DrillPortion>Каждая порция даёт {0} {1}, умноженное на добычу бурильщика.</UIRethemedColonistCard_Blk_DrillPortion>
+  <UIRethemedColonistCard_Blk_DrillBusy>Сейчас бурится.</UIRethemedColonistCard_Blk_DrillBusy>
+  <UIRethemedColonistCard_Blk_DrillNoPower>Без электричества бурить нельзя.</UIRethemedColonistCard_Blk_DrillNoPower>
+  <UIRethemedColonistCard_Settings_PartsCard>Оформленные части</UIRethemedColonistCard_Settings_PartsCard>
+  <UIRethemedColonistCard_Settings_PartsSummary>{0} из {1}</UIRethemedColonistCard_Settings_PartsSummary>
+  <UIRethemedColonistCard_Settings_PartsHint>Какие части оформлены. Снимите галочку, чтобы использовать стандартную.</UIRethemedColonistCard_Settings_PartsHint>
+  <UIRethemedColonistCard_Settings_CardCard>Размер карточки</UIRethemedColonistCard_Settings_CardCard>
+  <UIRethemedColonistCard_Settings_CardSummary>Ширина {0}, масштаб {1}</UIRethemedColonistCard_Settings_CardSummary>
+  <UIRethemedColonistCard_Settings_PawnsCard>Пешки</UIRethemedColonistCard_Settings_PawnsCard>
+  <UIRethemedColonistCard_PickKindTip>Изменяемый вид карточки. Нажмите, чтобы выбрать другой.</UIRethemedColonistCard_PickKindTip>
+  <UIRethemedColonistCard_KindOff>выкл.</UIRethemedColonistCard_KindOff>
+  <UIRethemedColonistCard_KindGroup>{0}...</UIRethemedColonistCard_KindGroup>
+  <UIRethemedColonistCard_SilverEach>По {0} серебра за штуку, всего {1}.</UIRethemedColonistCard_SilverEach>
 </LanguageData>

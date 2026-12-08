@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedCore_ActivityDowned.label>недееспособен</UIRethemedCore_ActivityDowned.label>
+  <UIRethemedCore_ActivityDanger.label>опасность</UIRethemedCore_ActivityDanger.label>
+  <UIRethemedCore_ActivityWarning.label>предупреждение</UIRethemedCore_ActivityWarning.label>
+  <UIRethemedCore_ActivityDrafted.label>призван</UIRethemedCore_ActivityDrafted.label>
+  <UIRethemedCore_ActivityRest.label>отдых</UIRethemedCore_ActivityRest.label>
+  <UIRethemedCore_ActivityRecovering.label>выздоровление</UIRethemedCore_ActivityRecovering.label>
+  <UIRethemedCore_ActivityRecreation.label>развлечение</UIRethemedCore_ActivityRecreation.label>
+  <UIRethemedCore_ActivityEating.label>еда</UIRethemedCore_ActivityEating.label>
+  <UIRethemedCore_ActivityWork.label>работа</UIRethemedCore_ActivityWork.label>
+  <UIRethemedCore_ActivityIdle.label>безделье</UIRethemedCore_ActivityIdle.label>
+</LanguageData>

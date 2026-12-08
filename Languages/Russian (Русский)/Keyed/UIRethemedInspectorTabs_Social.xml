@@ -21,4 +21,18 @@
   <UIRethemedInspectorTabs_Social_Agrees>Согласуется</UIRethemedInspectorTabs_Social_Agrees>
   <UIRethemedInspectorTabs_Social_Clashes>Противоречит</UIRethemedInspectorTabs_Social_Clashes>
   <UIRethemedInspectorTabs_Social_ChooseRoleDisabled>Роль выбрать нельзя: в идеолигии нет свободных ролей или ритуала смены роли.</UIRethemedInspectorTabs_Social_ChooseRoleDisabled>
+
+  <!-- Добавлено 2026-12-08 -->
+  <UIRethemedInspectorTabs_Social_SortBy>Сортировка</UIRethemedInspectorTabs_Social_SortBy>
+  <UIRethemedInspectorTabs_Social_SortTip>Выберите порядок, в котором перечислены отношения.</UIRethemedInspectorTabs_Social_SortTip>
+  <UIRethemedInspectorTabs_Social_Sort_Relation>Отношение</UIRethemedInspectorTabs_Social_Sort_Relation>
+  <UIRethemedInspectorTabs_Social_Sort_Opinion>Мнение</UIRethemedInspectorTabs_Social_Sort_Opinion>
+  <UIRethemedInspectorTabs_Social_Sort_TheirOpinion>Их мнение</UIRethemedInspectorTabs_Social_Sort_TheirOpinion>
+  <UIRethemedInspectorTabs_Social_Sort_Name>Имя</UIRethemedInspectorTabs_Social_Sort_Name>
+  <UIRethemedInspectorTabs_Social_Stats>Социальные параметры</UIRethemedInspectorTabs_Social_Stats>
+  <UIRethemedInspectorTabs_Social_StatsToggleTip>Показывать сбоку, над недавними взаимодействиями, карточку социальных параметров: социальное влияние, переговоры, торговые цены, арест, подавление, обращение, пси-чувствительность и рыночная стоимость.</UIRethemedInspectorTabs_Social_StatsToggleTip>
+  <UIRethemedInspectorTabs_Social_StatsCard>Параметры</UIRethemedInspectorTabs_Social_StatsCard>
+  <UIRethemedInspectorTabs_Social_StatIncapable>Неспособен</UIRethemedInspectorTabs_Social_StatIncapable>
+  <UIRethemedInspectorTabs_Social_StatIncapableTip>{0} не способен к тому, для чего нужен параметр «{1}», поэтому он к нему не относится.</UIRethemedInspectorTabs_Social_StatIncapableTip>
+  <UIRethemedInspectorTabs_Social_NoStats>Для этой пешки нет социальных параметров.</UIRethemedInspectorTabs_Social_NoStats>
 </LanguageData>

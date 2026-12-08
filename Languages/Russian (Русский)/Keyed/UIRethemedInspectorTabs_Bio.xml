@@ -24,4 +24,16 @@
   <UIRethemedInspectorTabs_Bio_NextLevel>Уровень {0}  ›  {1}</UIRethemedInspectorTabs_Bio_NextLevel>
   <UIRethemedInspectorTabs_Bio_MaxLevel>Уровень {0}  ·  макс.</UIRethemedInspectorTabs_Bio_MaxLevel>
   <UIRethemedInspectorTabs_Bio_NoWork>Не делает: {0}</UIRethemedInspectorTabs_Bio_NoWork>
+
+  <!-- Добавлено 2026-12-08 -->
+  <UIRethemedInspectorTabs_Bio_ClickToChangeTitle>Нажмите, чтобы изменить</UIRethemedInspectorTabs_Bio_ClickToChangeTitle>
+  <UIRethemedInspectorTabs_Bio_Birthday>День рождения</UIRethemedInspectorTabs_Bio_Birthday>
+  <UIRethemedInspectorTabs_Bio_BirthdayIn>День рождения через {0}</UIRethemedInspectorTabs_Bio_BirthdayIn>
+  <UIRethemedInspectorTabs_Bio_BiologicalAge>Биологический возраст</UIRethemedInspectorTabs_Bio_BiologicalAge>
+  <UIRethemedInspectorTabs_Bio_TurningAge>{0}, исполнится {1}</UIRethemedInspectorTabs_Bio_TurningAge>
+  <UIRethemedInspectorTabs_Bio_ChronologicalAge>Хронологический возраст</UIRethemedInspectorTabs_Bio_ChronologicalAge>
+  <UIRethemedInspectorTabs_Bio_Born>Рождение</UIRethemedInspectorTabs_Bio_Born>
+  <UIRethemedInspectorTabs_Bio_BornOn>{0} {1}, {2}</UIRethemedInspectorTabs_Bio_BornOn>
+  <UIRethemedInspectorTabs_Bio_Kill>Убийств: {0}</UIRethemedInspectorTabs_Bio_Kill>
+  <UIRethemedInspectorTabs_Bio_Kills>Убийств: {0}</UIRethemedInspectorTabs_Bio_Kills>
 </LanguageData>

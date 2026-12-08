@@ -18,4 +18,6 @@
   <UIRethemedColonistCard_BrokenDown.label>сломан</UIRethemedColonistCard_BrokenDown.label>
   <UIRethemedColonistCard_NoPower.label>нет питания</UIRethemedColonistCard_NoPower.label>
   <UIRethemedColonistCard_OutOfFuel.label>нет топлива</UIRethemedColonistCard_OutOfFuel.label>
+  <UIRethemedColonistCard_Bleeding.label>кровотечение</UIRethemedColonistCard_Bleeding.label>
+  <UIRethemedColonistCard_Guilty.label>виновен</UIRethemedColonistCard_Guilty.label>
 </LanguageData>

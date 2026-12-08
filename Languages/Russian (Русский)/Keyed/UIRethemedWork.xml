@@ -345,4 +345,325 @@
   <UIRethemedWork_CardBestAt>лучше всего: {0} ({1})</UIRethemedWork_CardBestAt>
 
   <UIRethemedWork_Settings_WorkTabTip>Отображать вкладку «Работа» в стиле темы, с шаблонами, автоназначением, фильтрами и массовым выбором. Если выключено, используется игровая вкладка; приоритеты от 1 до 9 по-прежнему работают через неё.</UIRethemedWork_Settings_WorkTabTip>
+
+  <!-- Добавлено 2026-12-08 -->
+  <UIRethemedWork_PickAll>Выбрать всех ({0})</UIRethemedWork_PickAll>
+  <UIRethemedWork_PickAllTip>Выбрать всех показанных, чтобы изменить их разом.</UIRethemedWork_PickAllTip>
+  <UIRethemedWork_PickTick>Выбрать</UIRethemedWork_PickTick>
+  <UIRethemedWork_PickTickTip>Выбрать, чтобы менять вместе с остальными в «Групповых изменениях» под списком. Shift+клик выбирает диапазон. Проведите вниз по галочкам, чтобы выбрать многих.</UIRethemedWork_PickTickTip>
+  <UIRethemedWork_PickAllTick>Выбрать всех показанных</UIRethemedWork_PickAllTick>
+  <UIRethemedWork_PickAllTickTip>Выбрать всех показанных или никого, если выбраны все.</UIRethemedWork_PickAllTickTip>
+  <UIRethemedWork_BatchChanges>Групповые изменения</UIRethemedWork_BatchChanges>
+  <UIRethemedWork_BatchPicked>Выбрано: {0}</UIRethemedWork_BatchPicked>
+  <UIRethemedWork_BatchNonePicked>Выберите поселенцев, чтобы изменить их вместе</UIRethemedWork_BatchNonePicked>
+  <UIRethemedWork_BatchOpenTip>Нажмите, чтобы свернуть строку ячеек. Кнопки по-прежнему меняют выбранных.</UIRethemedWork_BatchOpenTip>
+  <UIRethemedWork_BatchFoldedTip>Нажмите, чтобы раскрыть строку ячеек, задающих работу для всех выбранных.</UIRethemedWork_BatchFoldedTip>
+  <UIRethemedWork_BatchRow>Задать для всех ({0})</UIRethemedWork_BatchRow>
+  <UIRethemedWork_BatchRowTip>Измените здесь ячейку, как у поселенца, — и эта работа задастся каждому выбранному, кто может её выполнять. Ctrl+Z возвращает обратно.</UIRethemedWork_BatchRowTip>
+  <UIRethemedWork_BatchBoxTitle>{0} для {1} выбранных</UIRethemedWork_BatchBoxTitle>
+  <UIRethemedWork_BatchBoxCant>Не могут: {0}</UIRethemedWork_BatchBoxCant>
+  <UIRethemedWork_BatchBoxNone>Никто из выбранных не может это делать.</UIRethemedWork_BatchBoxNone>
+  <UIRethemedWork_BatchBoxHint>Измените, чтобы задать всем.</UIRethemedWork_BatchBoxHint>
+  <UIRethemedWork_Settings_BatchChanges>Групповые изменения</UIRethemedWork_Settings_BatchChanges>
+  <UIRethemedWork_Settings_BatchChangesTip>Галочка для выбора каждого поселенца в его строке и раздел «Групповые изменения» под списком, чтобы менять выбранных разом: строка ячеек, задающая работу всем, и кнопки, чтобы дать им шаблон, автоназначить или сдвинуть все работы.\n\nЕсли выключено, убираются оба, и в таблице только строки поселенцев.</UIRethemedWork_Settings_BatchChangesTip>
+  <UIRethemedWork_BatchOnTip>Вкл.: выбирайте поселенцев и меняйте их вместе в «Групповых изменениях» под списком. Нажмите, чтобы скрыть галочки и раздел.</UIRethemedWork_BatchOnTip>
+  <UIRethemedWork_BatchOffTip>Выкл.: в таблице только строки поселенцев. Нажмите, чтобы выбирать поселенцев и менять их вместе в разделе «Групповые изменения» под списком.</UIRethemedWork_BatchOffTip>
+  <UIRethemedWork_Undo>Отменить</UIRethemedWork_Undo>
+  <UIRethemedWork_UndoTip>Отменить последнее изменение в этой вкладке (Ctrl+Z).</UIRethemedWork_UndoTip>
+  <UIRethemedWork_UndoNoneTip>Пока нечего отменять. Изменения в этой вкладке можно отменить через Ctrl+Z.</UIRethemedWork_UndoNoneTip>
+  <UIRethemedWork_Undone>Отменено: последнее изменение у {0}.</UIRethemedWork_Undone>
+  <UIRethemedWork_NothingToUndo>Нечего отменять.</UIRethemedWork_NothingToUndo>
+  <UIRethemedWork_GroupSize>({0})</UIRethemedWork_GroupSize>
+  <UIRethemedWork_ByTheHour>По часам: {0}</UIRethemedWork_ByTheHour>
+  <UIRethemedWork_HourControls>Нажмите, чтобы выбрать этот час. Ctrl+клик — добавить или убрать, Shift+клик — диапазон от последнего, или проведите по часам.</UIRethemedWork_HourControls>
+  <UIRethemedWork_Hours>Часы</UIRethemedWork_Hours>
+  <UIRethemedWork_HoursAll>Весь день</UIRethemedWork_HoursAll>
+  <UIRethemedWork_HoursAllNone>Уже выбраны все часы.</UIRethemedWork_HoursAllNone>
+  <UIRethemedWork_HoursAllTip>Выбрать все часы, чтобы изменения задавали весь день.</UIRethemedWork_HoursAllTip>
+  <UIRethemedWork_HoursNow>сейчас, на этой карте</UIRethemedWork_HoursNow>
+  <UIRethemedWork_HoursSetsDay>Изменение здесь задаёт весь день и убирает таймер.</UIRethemedWork_HoursSetsDay>
+  <UIRethemedWork_HoursClockClick>Нажмите на часы, чтобы выбрать эти часы на полосе.</UIRethemedWork_HoursClockClick>
+  <UIRethemedWork_HoursSetsPicked>Изменение здесь задаёт: {0}.</UIRethemedWork_HoursSetsPicked>
+  <UIRethemedWork_HoursTip>Изменения приоритетов сейчас задают: {0}, по часам каждого поселенца. Ячейки показывают первый выбранный час. Часы на ячейке значат, что у этой работы свои часы: нажмите на них, чтобы выбрать их здесь.</UIRethemedWork_HoursTip>
+  <UIRethemedWork_Timed>Приоритеты по часам</UIRethemedWork_Timed>
+  <UIRethemedWork_TimedOffTip>Выкл.: приоритеты одинаковы весь день.\n\nВключите, чтобы выбирать часы на полосе под поселенцами и задавать приоритеты только на них: утром собирать урожай, днём сеять, или одни работы днём, другие ночью.</UIRethemedWork_TimedOffTip>
+  <UIRethemedWork_TimedOnTip>Вкл.: задаваемые приоритеты применяются к часам, выбранным на полосе под поселенцами. Каждый поселенец работает по своим часам всегда, включено это или нет.\n\nВыключите, чтобы видеть и задавать весь день.</UIRethemedWork_TimedOnTip>
+  <UIRethemedWork_RemoveHours>Убрать часы</UIRethemedWork_RemoveHours>
+  <UIRethemedWork_RemoveHoursNote>Сохраняет на весь день приоритет текущего часа</UIRethemedWork_RemoveHoursNote>
+  <UIRethemedWork_RemoveHoursConfirm>Убрать часы у «{0}» для {1}? Каждая работа сохранит на весь день приоритет текущего часа, а заданные часы будут потеряны.</UIRethemedWork_RemoveHoursConfirm>
+  <UIRethemedWork_EveryJob>все работы</UIRethemedWork_EveryJob>
+  <UIRethemedWork_CombineAddNote>Добавить после их шаблонов</UIRethemedWork_CombineAddNote>
+  <UIRethemedWork_CombineNote>У поселенца может быть несколько: каждая работа получает самый ранний приоритет из всех</UIRethemedWork_CombineNote>
+  <UIRethemedWork_CombineSummary>побеждает самый ранний</UIRethemedWork_CombineSummary>
+  <UIRethemedWork_CombineTakeNote>Убрать, оставив остальные</UIRethemedWork_CombineTakeNote>
+  <UIRethemedWork_CombineTemplates>Добавить или убрать шаблоны...</UIRethemedWork_CombineTemplates>
+  <UIRethemedWork_ConfirmAddTemplate>Добавить шаблон «{0}» для {1}? Каждая работа получит самый ранний приоритет из их шаблонов вместе, так что включённая хоть в одном работа будет включена. Изменённое вручную будет потеряно.</UIRethemedWork_ConfirmAddTemplate>
+  <UIRethemedWork_ConfirmTakeTemplate>Убрать шаблон «{0}» у {1}? Их приоритеты вернутся к тому, что дают остальные шаблоны вместе. Если шаблонов не останется, всё останется как есть.</UIRethemedWork_ConfirmTakeTemplate>
+  <UIRethemedWork_TagManyTip>При нескольких шаблонах каждая работа получает самый ранний приоритет из всех. Метка окрашена цветом первого, а список группируется и сортируется по нему.</UIRethemedWork_TagManyTip>
+  <UIRethemedWork_FoldedFiltersActiveTip>Показано {0} из {1} поселенцев. Нажмите, чтобы раскрыть</UIRethemedWork_FoldedFiltersActiveTip>
+  <UIRethemedWork_BelowMinSkillCard>Ниже минимального навыка {0} для работы шаблона: {1} даёт ей {2}, поэтому — {3}.</UIRethemedWork_BelowMinSkillCard>
+  <UIRethemedWork_BelowMinSkill_Last>Последний приоритет</UIRethemedWork_BelowMinSkill_Last>
+  <UIRethemedWork_BelowMinSkill_LastNote>Приоритет {0}: выполняется, когда больше нечего делать</UIRethemedWork_BelowMinSkill_LastNote>
+  <UIRethemedWork_BelowMinSkill_Off>Выкл.</UIRethemedWork_BelowMinSkill_Off>
+  <UIRethemedWork_BelowMinSkill_OffNote>Не выполняется вовсе</UIRethemedWork_BelowMinSkill_OffNote>
+  <UIRethemedWork_Settings_BelowMinSkill>Ниже порога работа</UIRethemedWork_Settings_BelowMinSkill>
+  <UIRethemedWork_Settings_BelowMinSkillTip>Чем становится работа шаблона для поселенца с навыком ниже минимального.</UIRethemedWork_Settings_BelowMinSkillTip>
+  <UIRethemedWork_Settings_MinSkill>Минимальный навык</UIRethemedWork_Settings_MinSkill>
+  <UIRethemedWork_Settings_MinSkillOff>Нет</UIRethemedWork_Settings_MinSkillOff>
+  <UIRethemedWork_Settings_MinSkillTip>Когда выдаётся шаблон (автоназначением, вручную или возвратом поселенца к его шаблону), работа, навык для которой у поселенца ниже этого, получает последний приоритет или ничего, как задано ниже, вместо приоритета шаблона. Работы без навыка, например переноска, выдаются как в шаблоне. Поселенец по-прежнему считается следующим шаблону. Применяется при следующей выдаче шаблонов.</UIRethemedWork_Settings_MinSkillTip>
+  <UIRethemedWork_RowPickedTip>Нажмите, чтобы снять выбор: Ctrl снимает только это, Shift добавляет диапазон. Двойной клик — перейти, правый клик — ещё.</UIRethemedWork_RowPickedTip>
+  <UIRethemedWork_TagRightClick>Правый клик — сменить, создать новый или убрать.</UIRethemedWork_TagRightClick>
+  <UIRethemedWork_TagMenu_Change>Сменить шаблон</UIRethemedWork_TagMenu_Change>
+  <UIRethemedWork_TagMenu_ChangeNote>Дать вместо него другой</UIRethemedWork_TagMenu_ChangeNote>
+  <UIRethemedWork_TagMenu_New>Новый шаблон</UIRethemedWork_TagMenu_New>
+  <UIRethemedWork_TagMenu_Remove>Убрать шаблон</UIRethemedWork_TagMenu_Remove>
+  <UIRethemedWork_TagMenu_RemoveAll>Убрать все шаблоны</UIRethemedWork_TagMenu_RemoveAll>
+  <UIRethemedWork_TagMenu_RemoveOne>Убрать «{0}»</UIRethemedWork_TagMenu_RemoveOne>
+  <UIRethemedWork_TagMenu_RemoveOneNote>Их работы вернутся к тому, что дают остальные</UIRethemedWork_TagMenu_RemoveOneNote>
+  <UIRethemedWork_InfoCardTip>Открыть информацию: {0}.</UIRethemedWork_InfoCardTip>
+  <UIRethemedWork_PasteRowTip>Приоритеты {0} — для {1}.</UIRethemedWork_PasteRowTip>
+  <UIRethemedWork_GroupBy_KindTip>Поселенцы, рабы, гости (включая беженцев) и заключённые — каждые в своей группе.</UIRethemedWork_GroupBy_KindTip>
+  <UIRethemedWork_NoGroup>Без группы</UIRethemedWork_NoGroup>
+  <UIRethemedWork_UnnamedGroup>Безымянная группа</UIRethemedWork_UnnamedGroup>
+  <UIRethemedWork_GroupBySource>Группировать по: {0}</UIRethemedWork_GroupBySource>
+  <UIRethemedWork_GroupsOnTip>{0}\n\nНажмите, чтобы сгруппировать список как раньше.</UIRethemedWork_GroupsOnTip>
+  <UIRethemedWork_GroupsOffTip>{0}\n\nНажмите, чтобы сгруппировать список по ним, каждая группа сворачивается.</UIRethemedWork_GroupsOffTip>
+  <UIRethemedWork_GroupsManyTip>Нажмите, чтобы выбрать, по каким группам группировать список.</UIRethemedWork_GroupsManyTip>
+  <UIRethemedWork_GroupByMenu>Группировать поселенцев по</UIRethemedWork_GroupByMenu>
+  <UIRethemedWork_Kind_Prisoner>Заключённые</UIRethemedWork_Kind_Prisoner>
+  <UIRethemedWork_Kind_PrisonerTip>Ваши заключённые, если мод даёт им работу.</UIRethemedWork_Kind_PrisonerTip>
+  <UIRethemedWork_TemplateFitsTip>Насколько он подходит каждому поселенцу, которого изменят «Групповые изменения», лучшие первыми. Нажмите, чтобы свернуть.</UIRethemedWork_TemplateFitsTip>
+  <UIRethemedWork_TemplateJobsTip>Что он включает, строка на каждый приоритет, самые ранние первыми. Нажмите, чтобы свернуть.</UIRethemedWork_TemplateJobsTip>
+  <UIRethemedWork_Settings_BurningStart>Пылкая страсть</UIRethemedWork_Settings_BurningStart>
+  <UIRethemedWork_Settings_BurningStartTip>С какого приоритета начинается работа нового поселенца, если у него пылкая страсть к её навыку, чтобы он брался за неё раньше. Только для работ, которые игра ему включает. Страсти из модов учитываются по скорости обучения.</UIRethemedWork_Settings_BurningStartTip>
+  <UIRethemedWork_Settings_InterestedStart>Интерес</UIRethemedWork_Settings_InterestedStart>
+  <UIRethemedWork_Settings_InterestedStartTip>С какого приоритета начинается работа нового поселенца, если у него интерес к её навыку. Только для работ, которые игра ему включает. Страсти из модов учитываются по скорости обучения.</UIRethemedWork_Settings_InterestedStartTip>
+  <UIRethemedWork_Settings_MarkSelected>Отмечать выбранных на карте</UIRethemedWork_Settings_MarkSelected>
+  <UIRethemedWork_Settings_MarkSelectedTip>Строки поселенцев, выбранных на карте, подсвечиваются, а список открывается прокрученным к ним.</UIRethemedWork_Settings_MarkSelectedTip>
+  <UIRethemedWork_Settings_MarkDoing>Отмечать текущую работу</UIRethemedWork_Settings_MarkDoing>
+  <UIRethemedWork_Settings_MarkDoingTip>Обводить зелёным ячейку работы, которую поселенец выполняет прямо сейчас, и писать в её карточке, чем он занят, — чтобы видеть, к какой работе относится задача.</UIRethemedWork_Settings_MarkDoingTip>
+  <UIRethemedWork_Settings_BoldHeadings>Жирные названия работ</UIRethemedWork_Settings_BoldHeadings>
+  <UIRethemedWork_Settings_BoldHeadingsTip>Писать название каждой работы в заголовке жирным, чтобы работы выделялись среди своих задач. Названия задач остаются обычными.</UIRethemedWork_Settings_BoldHeadingsTip>
+  <UIRethemedWork_Settings_HideCantDo>Скрывать недоступные работы</UIRethemedWork_Settings_HideCantDo>
+  <UIRethemedWork_Settings_HideCantDoTip>Оставлять ячейку пустой, если поселенец никогда не сможет выполнять работу из-за черты, предыстории или возраста. Наведите, чтобы узнать почему. Если выключено, она показана заштрихованной.</UIRethemedWork_Settings_HideCantDoTip>
+  <UIRethemedWork_DoingNow>Сейчас занят: {0}</UIRethemedWork_DoingNow>
+  <UIRethemedWork_Settings_WheelSteps>Колесо меняет приоритеты</UIRethemedWork_Settings_WheelSteps>
+  <UIRethemedWork_Settings_WheelStepsTip>Крутите колесо мыши над ячейкой приоритета, чтобы его менять: вверх — раньше, до 1, вниз — позже, после последнего — выкл. В остальных местах колесо прокручивает список, а Shift с колесом прокручивает работы вбок.\n\nЕсли выключено, колесо везде прокручивает список, а ячейку меняет Ctrl с колесом.</UIRethemedWork_Settings_WheelStepsTip>
+  <UIRethemedWork_Settings_NumberKeys>Цифры меняют приоритеты</UIRethemedWork_Settings_NumberKeys>
+  <UIRethemedWork_Settings_NumberKeysTip>Нажмите 1–9 с курсором над ячейкой приоритета, чтобы задать его, и 0, Delete или Backspace, чтобы выключить.\n\nЕсли выключено, вкладка не трогает цифры, оставляя их для горячих клавиш игры.</UIRethemedWork_Settings_NumberKeysTip>
+  <UIRethemedWork_DefaultColour>По умолчанию</UIRethemedWork_DefaultColour>
+  <UIRethemedWork_Settings_WindowFitSummary>{0} × по поселенцам</UIRethemedWork_Settings_WindowFitSummary>
+  <UIRethemedWork_Settings_FitToColonists>Высота по числу поселенцев</UIRethemedWork_Settings_FitToColonists>
+  <UIRethemedWork_Settings_FitToColonistsTip>Делает вкладку «Работа» высотой ровно под поселенцев, как в игре. Она стоит на нижней панели, растёт вверх, когда поселенцы прибавляются, и сжимается, когда убывают. Высота выше — максимум, после которого список прокручивается.\n\nПоиск, фильтры и сворачивание групп не меняют её высоту, так что ничего не сдвигается под курсором.</UIRethemedWork_Settings_FitToColonistsTip>
+  <UIRethemedWork_CardJobsTip>Все работы, которые он может выполнять, с навыком и приоритетом. Нажмите, чтобы свернуть или раскрыть.</UIRethemedWork_CardJobsTip>
+  <UIRethemedWork_CardNoJobs>Нет работ, которые он может выполнять.</UIRethemedWork_CardNoJobs>
+  <UIRethemedWork_CardCannot>Не может</UIRethemedWork_CardCannot>
+  <UIRethemedWork_CardCannotTip>Работы, которые он никогда не сможет выполнять. Наведите, чтобы узнать почему. Нажмите, чтобы свернуть или раскрыть.</UIRethemedWork_CardCannotTip>
+  <UIRethemedWork_Help>Справка</UIRethemedWork_Help>
+  <UIRethemedWork_HelpTip>Объяснение всех кликов, клавиш и отметок во вкладке.</UIRethemedWork_HelpTip>
+  <UIRethemedWork_HelpTitle>Справка по вкладке «Работа»</UIRethemedWork_HelpTitle>
+  <UIRethemedWork_Help_PageBoxes>Ячейки</UIRethemedWork_Help_PageBoxes>
+  <UIRethemedWork_Help_PageColonists>Поселенцы</UIRethemedWork_Help_PageColonists>
+  <UIRethemedWork_Help_PageJobs>Работы</UIRethemedWork_Help_PageJobs>
+  <UIRethemedWork_Help_PageTemplates>Шаблоны</UIRethemedWork_Help_PageTemplates>
+  <UIRethemedWork_Help_PageGeneral>Общее</UIRethemedWork_Help_PageGeneral>
+  <UIRethemedWork_Help_Controls>Клики и клавиши</UIRethemedWork_Help_Controls>
+  <UIRethemedWork_Help_Marks>Что вы видите</UIRethemedWork_Help_Marks>
+  <UIRethemedWork_Help_OnRows>В каждой строке</UIRethemedWork_Help_OnRows>
+  <UIRethemedWork_Help_Batch>Групповые изменения</UIRethemedWork_Help_Batch>
+  <UIRethemedWork_Help_Keys>Клавиши</UIRethemedWork_Help_Keys>
+  <UIRethemedWork_Help_Switches>Переключатели</UIRethemedWork_Help_Switches>
+  <UIRethemedWork_Help_Panels>Панели</UIRethemedWork_Help_Panels>
+  <UIRethemedWork_Help_FoldTip>Нажмите, чтобы свернуть или раскрыть.</UIRethemedWork_Help_FoldTip>
+  <UIRethemedWork_Help_Wheel>Колесо</UIRethemedWork_Help_Wheel>
+  <UIRethemedWork_Help_CtrlWheel>Ctrl + колесо</UIRethemedWork_Help_CtrlWheel>
+  <UIRethemedWork_Help_BoxLeft>Левый клик</UIRethemedWork_Help_BoxLeft>
+  <UIRethemedWork_Help_BoxLeftDoes>На шаг раньше. Пустая ячейка начинает с последнего, а 1 выключает.</UIRethemedWork_Help_BoxLeftDoes>
+  <UIRethemedWork_Help_BoxRight>Правый клик</UIRethemedWork_Help_BoxRight>
+  <UIRethemedWork_Help_BoxRightDoes>На шаг позже. Пустая ячейка начинает с 1, а последний выключает.</UIRethemedWork_Help_BoxRightDoes>
+  <UIRethemedWork_Help_BoxNumbers>1–9</UIRethemedWork_Help_BoxNumbers>
+  <UIRethemedWork_Help_BoxNumbersDoes>Задаёт ячейку под курсором. Нужен переключатель «Цифры».</UIRethemedWork_Help_BoxNumbersDoes>
+  <UIRethemedWork_Help_BoxZero>0, Delete или Backspace</UIRethemedWork_Help_BoxZero>
+  <UIRethemedWork_Help_BoxZeroDoes>Выключает ячейку под курсором.</UIRethemedWork_Help_BoxZeroDoes>
+  <UIRethemedWork_Help_BoxWheelDoes>Над ячейкой вверх — раньше, вниз — позже. Останавливается на 1, после последнего — выкл.</UIRethemedWork_Help_BoxWheelDoes>
+  <UIRethemedWork_Help_BoxDrag>Перетаскивание</UIRethemedWork_Help_BoxDrag>
+  <UIRethemedWork_Help_BoxDragDoes>Ставит новый приоритет во все ячейки на пути.</UIRethemedWork_Help_BoxDragDoes>
+  <UIRethemedWork_Help_BoxOnOff>Ручные приоритеты выкл.</UIRethemedWork_Help_BoxOnOff>
+  <UIRethemedWork_Help_BoxOnOffDoes>Любой клик включает или выключает работу.</UIRethemedWork_Help_BoxOnOffDoes>
+  <UIRethemedWork_Help_BoxClock>Клик по часам ячейки</UIRethemedWork_Help_BoxClock>
+  <UIRethemedWork_Help_BoxClockDoes>Выбирает её часы на полосе часов.</UIRethemedWork_Help_BoxClockDoes>
+  <UIRethemedWork_Help_ScrollAcross>Shift + колесо</UIRethemedWork_Help_ScrollAcross>
+  <UIRethemedWork_Help_ScrollAcrossDoes>Прокручивает работы вбок.</UIRethemedWork_Help_ScrollAcrossDoes>
+  <UIRethemedWork_Help_Shade>Оттенок</UIRethemedWork_Help_Shade>
+  <UIRethemedWork_Help_ShadeDoes>Навык в этой работе. Светлее — лучше.</UIRethemedWork_Help_ShadeDoes>
+  <UIRethemedWork_Help_GoldEdge>Золотой край</UIRethemedWork_Help_GoldEdge>
+  <UIRethemedWork_Help_GoldEdgeDoes>Навык 8 или выше. Чем выше, тем больше золота.</UIRethemedWork_Help_GoldEdgeDoes>
+  <UIRethemedWork_Help_RedEdge>Красный край</UIRethemedWork_Help_RedEdge>
+  <UIRethemedWork_Help_RedEdgeDoes>Тело сейчас не позволяет это делать, или работа включена при навыке 2 или ниже.</UIRethemedWork_Help_RedEdgeDoes>
+  <UIRethemedWork_Help_NumberColour>Цвет числа</UIRethemedWork_Help_NumberColour>
+  <UIRethemedWork_Help_NumberColourDoes>Приоритет. Зелёный — 1, затем жёлтый и бежевый, до серого у последнего.</UIRethemedWork_Help_NumberColourDoes>
+  <UIRethemedWork_Help_Flames>Пламя слева вверху</UIRethemedWork_Help_Flames>
+  <UIRethemedWork_Help_FlamesDoes>Страсть к этому.</UIRethemedWork_Help_FlamesDoes>
+  <UIRethemedWork_Help_SkillNumber>Число справа внизу</UIRethemedWork_Help_SkillNumber>
+  <UIRethemedWork_Help_SkillNumberDoes>Уровень навыка: красный при низком, затем жёлтый, зелёный от 8. Нужен переключатель «Уровни навыков».</UIRethemedWork_Help_SkillNumberDoes>
+  <UIRethemedWork_Help_EmptyBox>Пустая ячейка</UIRethemedWork_Help_EmptyBox>
+  <UIRethemedWork_Help_EmptyBoxDoes>Он никогда не сможет это делать. Наведите, чтобы узнать почему.</UIRethemedWork_Help_EmptyBoxDoes>
+  <UIRethemedWork_Help_Hatched>Штриховка</UIRethemedWork_Help_Hatched>
+  <UIRethemedWork_Help_HatchedDoes>Он вообще не может это делать. Наведите, чтобы узнать почему.</UIRethemedWork_Help_HatchedDoes>
+  <UIRethemedWork_Help_RedDot>Красная точка</UIRethemedWork_Help_RedDot>
+  <UIRethemedWork_Help_RedDotDoes>Его идеолигия против этого.</UIRethemedWork_Help_RedDotDoes>
+  <UIRethemedWork_Help_TaskDot>Точка справа вверху</UIRethemedWork_Help_TaskDot>
+  <UIRethemedWork_Help_TaskDotDoes>У некоторых её задач собственный приоритет.</UIRethemedWork_Help_TaskDotDoes>
+  <UIRethemedWork_Help_BoxTimer>Часы слева внизу</UIRethemedWork_Help_BoxTimer>
+  <UIRethemedWork_Help_BoxTimerDoes>Её приоритет меняется в течение дня.</UIRethemedWork_Help_BoxTimerDoes>
+  <UIRethemedWork_Help_Ring>Кольцо вокруг ячейки</UIRethemedWork_Help_Ring>
+  <UIRethemedWork_Help_RingDoes>Чем он занят прямо сейчас.</UIRethemedWork_Help_RingDoes>
+  <UIRethemedWork_Help_RowClick>Клик по строке</UIRethemedWork_Help_RowClick>
+  <UIRethemedWork_Help_RowClickDoes>Выбирает только его. Клик по выбранной строке снимает выделение.</UIRethemedWork_Help_RowClickDoes>
+  <UIRethemedWork_Help_RowCtrl>Ctrl + клик</UIRethemedWork_Help_RowCtrl>
+  <UIRethemedWork_Help_RowCtrlDoes>Добавляет его к выделению или убирает из него.</UIRethemedWork_Help_RowCtrlDoes>
+  <UIRethemedWork_Help_RowShift>Shift + клик</UIRethemedWork_Help_RowShift>
+  <UIRethemedWork_Help_RowShiftDoes>Выбирает всех от последнего нажатого.</UIRethemedWork_Help_RowShiftDoes>
+  <UIRethemedWork_Help_RowDouble>Двойной клик</UIRethemedWork_Help_RowDouble>
+  <UIRethemedWork_Help_RowDoubleDoes>Переходит к нему на карте.</UIRethemedWork_Help_RowDoubleDoes>
+  <UIRethemedWork_Help_RowRight>Правый клик по имени</UIRethemedWork_Help_RowRight>
+  <UIRethemedWork_Help_RowRightDoes>Открывает меню: шаблоны, копирование и вставка, скрытие и прочее.</UIRethemedWork_Help_RowRightDoes>
+  <UIRethemedWork_Help_RowTick>Галочка в начале</UIRethemedWork_Help_RowTick>
+  <UIRethemedWork_Help_RowTickDoes>Выбирает его. Проведите вниз, чтобы выбрать нескольких, или используйте галочку в заголовке, чтобы выбрать всех.</UIRethemedWork_Help_RowTickDoes>
+  <UIRethemedWork_Help_RowTag>Жёлтая метка</UIRethemedWork_Help_RowTag>
+  <UIRethemedWork_Help_RowTagDoes>Изменён вручную после получения шаблона. Нажмите, чтобы вернуть.</UIRethemedWork_Help_RowTagDoes>
+  <UIRethemedWork_Help_RowTagRight>Правый клик по метке шаблона</UIRethemedWork_Help_RowTagRight>
+  <UIRethemedWork_Help_RowTagRightDoes>Сменить шаблон, создать по нему новый или убрать.</UIRethemedWork_Help_RowTagRightDoes>
+  <UIRethemedWork_Help_GroupHeading>Клик по заголовку группы</UIRethemedWork_Help_GroupHeading>
+  <UIRethemedWork_Help_GroupHeadingDoes>Сворачивает или раскрывает её поселенцев. Число у работы задаёт эту работу всем им, а при включённых групповых изменениях её галочка выбирает всех в группе.</UIRethemedWork_Help_GroupHeadingDoes>
+  <UIRethemedWork_Help_IconInfo>Информация</UIRethemedWork_Help_IconInfo>
+  <UIRethemedWork_Help_IconInfoDoes>Открывает информацию игры.</UIRethemedWork_Help_IconInfoDoes>
+  <UIRethemedWork_Help_IconIdeo>Идеолигия</UIRethemedWork_Help_IconIdeo>
+  <UIRethemedWork_Help_IconIdeoDoes>Открывает её во вкладке «Идеолигии».</UIRethemedWork_Help_IconIdeoDoes>
+  <UIRethemedWork_Help_IconXeno>Ксенотип</UIRethemedWork_Help_IconXeno>
+  <UIRethemedWork_Help_IconXenoDoes>Наведите, чтобы увидеть его ксенотип.</UIRethemedWork_Help_IconXenoDoes>
+  <UIRethemedWork_Help_IconCopy>Копировать</UIRethemedWork_Help_IconCopy>
+  <UIRethemedWork_Help_IconCopyDoes>Копирует его приоритеты.</UIRethemedWork_Help_IconCopyDoes>
+  <UIRethemedWork_Help_IconPaste>Вставить</UIRethemedWork_Help_IconPaste>
+  <UIRethemedWork_Help_IconPasteDoes>Вставляет ему скопированные приоритеты.</UIRethemedWork_Help_IconPasteDoes>
+  <UIRethemedWork_Help_IconCard>Карточка поселенца</UIRethemedWork_Help_IconCard>
+  <UIRethemedWork_Help_IconCardDoes>Задаёт все его приоритеты в одном месте.</UIRethemedWork_Help_IconCardDoes>
+  <UIRethemedWork_Help_BatchRow>Его строка ячеек</UIRethemedWork_Help_BatchRow>
+  <UIRethemedWork_Help_BatchRowDoes>Задаёт эту работу всем выбранным.</UIRethemedWork_Help_BatchRowDoes>
+  <UIRethemedWork_Help_BatchHeading>Кнопки в заголовке</UIRethemedWork_Help_BatchHeading>
+  <UIRethemedWork_Help_BatchHeadingDoes>Дать выбранным шаблон, автоназначить или изменить все работы разом.</UIRethemedWork_Help_BatchHeadingDoes>
+  <UIRethemedWork_Help_BatchFold>Клик по заголовку</UIRethemedWork_Help_BatchFold>
+  <UIRethemedWork_Help_BatchFoldDoes>Сворачивает или раскрывает строку ячеек.</UIRethemedWork_Help_BatchFoldDoes>
+  <UIRethemedWork_Help_BatchOwn>Собственные ячейки поселенца</UIRethemedWork_Help_BatchOwn>
+  <UIRethemedWork_Help_BatchOwnDoes>Всегда меняют только этого поселенца.</UIRethemedWork_Help_BatchOwnDoes>
+  <UIRethemedWork_Help_HeadClick>Клик по заголовку</UIRethemedWork_Help_HeadClick>
+  <UIRethemedWork_Help_HeadClickDoes>Сортирует по навыку, лучшие первыми. Ещё клик — в обратном порядке, третий — сброс.</UIRethemedWork_Help_HeadClickDoes>
+  <UIRethemedWork_Help_HeadRight>Правый клик по заголовку</UIRethemedWork_Help_HeadRight>
+  <UIRethemedWork_Help_HeadRightDoes>Открывает меню: задать всем, сортировать по приоритету, таймеры и задачи.</UIRethemedWork_Help_HeadRightDoes>
+  <UIRethemedWork_Help_HeadShift>Shift + клик</UIRethemedWork_Help_HeadShift>
+  <UIRethemedWork_Help_HeadShiftDoes>На шаг раньше для всех выбранных или всех показанных.</UIRethemedWork_Help_HeadShiftDoes>
+  <UIRethemedWork_Help_HeadShiftRight>Shift + правый клик</UIRethemedWork_Help_HeadShiftRight>
+  <UIRethemedWork_Help_HeadShiftRightDoes>На шаг позже для всех выбранных или всех показанных.</UIRethemedWork_Help_HeadShiftRightDoes>
+  <UIRethemedWork_Help_HeadWheelDoes>Над заголовком — на шаг раньше или позже для всех выбранных или всех показанных.</UIRethemedWork_Help_HeadWheelDoes>
+  <UIRethemedWork_Help_HeadCtrl>Ctrl + клик</UIRethemedWork_Help_HeadCtrl>
+  <UIRethemedWork_Help_HeadCtrlDoes>Раскрывает или закрывает её задачи. Нужен переключатель «Задачи».</UIRethemedWork_Help_HeadCtrlDoes>
+  <UIRethemedWork_Help_HeadCaret>Стрелка над заголовком</UIRethemedWork_Help_HeadCaret>
+  <UIRethemedWork_Help_HeadCaretDoes>Раскрывает её задачи. «Развернуть все» и «Свернуть все» — над именами.</UIRethemedWork_Help_HeadCaretDoes>
+  <UIRethemedWork_Help_LineGreen>Зелёная линия</UIRethemedWork_Help_LineGreen>
+  <UIRethemedWork_Help_LineGreenDoes>У кого-то эта работа включена.</UIRethemedWork_Help_LineGreenDoes>
+  <UIRethemedWork_Help_LineRed>Красная линия</UIRethemedWork_Help_LineRed>
+  <UIRethemedWork_Help_LineRedDoes>Ни у кого из способных она не включена.</UIRethemedWork_Help_LineRedDoes>
+  <UIRethemedWork_Help_LineFaint>Бледная линия</UIRethemedWork_Help_LineFaint>
+  <UIRethemedWork_Help_LineFaintDoes>Здесь никто не может это делать.</UIRethemedWork_Help_LineFaintDoes>
+  <UIRethemedWork_Help_HeadTimer>Часы на заголовке</UIRethemedWork_Help_HeadTimer>
+  <UIRethemedWork_Help_HeadTimerDoes>У кого-то для неё заданы часы.</UIRethemedWork_Help_HeadTimerDoes>
+  <UIRethemedWork_Help_Crosshair>Подсвеченные строка и столбец</UIRethemedWork_Help_Crosshair>
+  <UIRethemedWork_Help_CrosshairDoes>Показывают, где курсор.</UIRethemedWork_Help_CrosshairDoes>
+  <UIRethemedWork_Help_TemplateCard>Клик по шаблону</UIRethemedWork_Help_TemplateCard>
+  <UIRethemedWork_Help_TemplateCardDoes>Открывает его в отдельном окне. Ещё клик — закрыть.</UIRethemedWork_Help_TemplateCardDoes>
+  <UIRethemedWork_Help_TemplateButtons>Кнопки его окна</UIRethemedWork_Help_TemplateButtons>
+  <UIRethemedWork_Help_TemplateButtonsDoes>Дать его выбранным, изменить, дублировать, скрыть, сбросить или удалить.</UIRethemedWork_Help_TemplateButtonsDoes>
+  <UIRethemedWork_Help_TemplateGive>Шаблон в групповых изменениях</UIRethemedWork_Help_TemplateGive>
+  <UIRethemedWork_Help_TemplateGiveDoes>Даёт шаблон всем выбранным.</UIRethemedWork_Help_TemplateGiveDoes>
+  <UIRethemedWork_Help_TemplateMany>Добавить или убрать шаблоны...</UIRethemedWork_Help_TemplateMany>
+  <UIRethemedWork_Help_TemplateManyDoes>В меню поселенца. Даёт ему несколько, и каждая работа получает самый ранний приоритет.</UIRethemedWork_Help_TemplateManyDoes>
+  <UIRethemedWork_Help_TemplateAuto>Автоназначение</UIRethemedWork_Help_TemplateAuto>
+  <UIRethemedWork_Help_TemplateAutoDoes>Даёт каждому поселенцу шаблон, лучше всего подходящий его навыкам и страстям.</UIRethemedWork_Help_TemplateAutoDoes>
+  <UIRethemedWork_Help_TemplateFollow>Изменить шаблон</UIRethemedWork_Help_TemplateFollow>
+  <UIRethemedWork_Help_TemplateFollowDoes>Все, кто по-прежнему ему следует, тоже меняются.</UIRethemedWork_Help_TemplateFollowDoes>
+  <UIRethemedWork_Help_Undo>Ctrl + Z</UIRethemedWork_Help_Undo>
+  <UIRethemedWork_Help_UndoDoes>Отменяет последнее изменение. То же делает кнопка отмены у числа поселенцев.</UIRethemedWork_Help_UndoDoes>
+  <UIRethemedWork_Help_Escape>Escape</UIRethemedWork_Help_Escape>
+  <UIRethemedWork_Help_EscapeDoes>Закрывает верхнее окно, затем вкладку.</UIRethemedWork_Help_EscapeDoes>
+  <UIRethemedWork_Help_Search>Клик по поиску</UIRethemedWork_Help_Search>
+  <UIRethemedWork_Help_SearchDoes>Находит поселенцев по имени или шаблону. Пока вы на него не нажали, клавиши идут игре.</UIRethemedWork_Help_SearchDoes>
+  <UIRethemedWork_Help_SwitchManual>Ручные приоритеты</UIRethemedWork_Help_SwitchManual>
+  <UIRethemedWork_Help_SwitchManualDoes>Упорядочивает работу числами, как стандартная галочка игры.</UIRethemedWork_Help_SwitchManualDoes>
+  <UIRethemedWork_Help_SwitchTimed>Приоритеты по часам</UIRethemedWork_Help_SwitchTimed>
+  <UIRethemedWork_Help_SwitchTimedDoes>Показывает полосу часов. Выберите на ней часы — и изменения будут задавать только их.</UIRethemedWork_Help_SwitchTimedDoes>
+  <UIRethemedWork_Help_SwitchTasks>Задачи</UIRethemedWork_Help_SwitchTasks>
+  <UIRethemedWork_Help_SwitchTasksDoes>Позволяет раскрывать работы на задачи, каждую со своим приоритетом.</UIRethemedWork_Help_SwitchTasksDoes>
+  <UIRethemedWork_Help_SwitchSkills>Уровни навыков</UIRethemedWork_Help_SwitchSkills>
+  <UIRethemedWork_Help_SwitchSkillsDoes>Показывает навык каждого поселенца в углу ячейки.</UIRethemedWork_Help_SwitchSkillsDoes>
+  <UIRethemedWork_Help_SwitchNumbers>Цифры</UIRethemedWork_Help_SwitchNumbers>
+  <UIRethemedWork_Help_SwitchNumbersDoes>Позволяет 1–9 задавать ячейку под курсором. Если выключено, клавиши остаются игре.</UIRethemedWork_Help_SwitchNumbersDoes>
+  <UIRethemedWork_Help_SwitchBatch>Групповые изменения</UIRethemedWork_Help_SwitchBatch>
+  <UIRethemedWork_Help_SwitchBatchDoes>Добавляет галочки для выбора поселенцев и строку для их совместного изменения.</UIRethemedWork_Help_SwitchBatchDoes>
+  <UIRethemedWork_Help_SwitchGroups>Группы панели</UIRethemedWork_Help_SwitchGroups>
+  <UIRethemedWork_Help_SwitchGroupsDoes>Группирует список по группам другого мода, например созданным на панели поселенцев Colonist Portrait, и обратно. Есть только при загруженном моде.</UIRethemedWork_Help_SwitchGroupsDoes>
+  <UIRethemedWork_Help_Sort>Кнопка сортировки</UIRethemedWork_Help_Sort>
+  <UIRethemedWork_Help_SortDoes>Сортирует и группирует список.</UIRethemedWork_Help_SortDoes>
+  <UIRethemedWork_Help_Hours>Полоса часов</UIRethemedWork_Help_Hours>
+  <UIRethemedWork_Help_HoursDoes>Клик, Ctrl, Shift или перетаскивание выбирают часы. «Весь день» выбирает все.</UIRethemedWork_Help_HoursDoes>
+  <UIRethemedWork_Help_Fold>Стрелка на боковой панели</UIRethemedWork_Help_Fold>
+  <UIRethemedWork_Help_FoldDoes>Сворачивает фильтры или шаблоны. Нажмите на полоску, чтобы раскрыть снова.</UIRethemedWork_Help_FoldDoes>
+  <UIRethemedWork_Help_Gear>Шестерёнка</UIRethemedWork_Help_Gear>
+  <UIRethemedWork_Help_GearDoes>Открывает настройки вкладки. Цвета — в настройках Ядра.</UIRethemedWork_Help_GearDoes>
+  <UIRethemedWork_Tasks>Задачи</UIRethemedWork_Tasks>
+  <UIRethemedWork_TasksOffTip>Выкл.: каждая работа — один столбец. Включите, чтобы раскрывать работы на задачи (строить, чинить, разбирать...) — каждую со своим приоритетом: строитель, который никогда не разбирает, врач, который лечит, но не оперирует.\n\nЗадачи с собственным приоритетом сохраняют его, пока это выключено, и поселенцы ему следуют.</UIRethemedWork_TasksOffTip>
+  <UIRethemedWork_TasksOnTip>Вкл.: раскрывайте работу на задачи стрелкой над заголовком, «Развернуть все» или Ctrl+кликом по заголовку. Задача следует приоритету своей работы, пока вы не зададите ей свой. Пока работа выключена, выключены и все её задачи.\n\nВыключите, чтобы скрыть полосу и столбцы всех задач. Задачи сохраняют приоритеты, и поселенцы им следуют.</UIRethemedWork_TasksOnTip>
+  <UIRethemedWork_HeadOpen>Ctrl + клик: показать задачи</UIRethemedWork_HeadOpen>
+  <UIRethemedWork_HeadClose>Ctrl + клик: скрыть задачи</UIRethemedWork_HeadClose>
+  <UIRethemedWork_TaskOf>Задача работы «{0}».</UIRethemedWork_TaskOf>
+  <UIRethemedWork_TaskEmergency>Срочная работа ({0}).</UIRethemedWork_TaskEmergency>
+  <UIRethemedWork_TaskJobOff>Выключена, пока выключено «{0}».</UIRethemedWork_TaskJobOff>
+  <UIRethemedWork_TaskFollows>Следует «{0}», у которой {1}.</UIRethemedWork_TaskFollows>
+  <UIRethemedWork_TaskOwn>Собственный приоритет. У «{0}» — {1}.</UIRethemedWork_TaskOwn>
+  <UIRethemedWork_TaskAsJob>как {0}</UIRethemedWork_TaskAsJob>
+  <UIRethemedWork_BoxOwnTasks>С собственным приоритетом: {0}. Ctrl+клик по заголовку покажет её задачи.</UIRethemedWork_BoxOwnTasks>
+  <UIRethemedWork_BoxOwnTasksOff>С собственным приоритетом: {0}. Включите «Задачи» рядом с часами, чтобы их увидеть.</UIRethemedWork_BoxOwnTasksOff>
+  <UIRethemedWork_Menu_Tasks>Задачи</UIRethemedWork_Menu_Tasks>
+  <UIRethemedWork_ShowTasks>Показать её задачи</UIRethemedWork_ShowTasks>
+  <UIRethemedWork_ShowTasksNote>Задач: {0}, у каждой свой приоритет</UIRethemedWork_ShowTasksNote>
+  <UIRethemedWork_HideTasks>Скрыть её задачи</UIRethemedWork_HideTasks>
+  <UIRethemedWork_HideTasksNote>Их приоритеты сохраняются</UIRethemedWork_HideTasksNote>
+  <UIRethemedWork_TaskBack>Вернуть к приоритету «{0}»</UIRethemedWork_TaskBack>
+  <UIRethemedWork_TaskBackNote>Снова выполняется с приоритетом «{0}», весь день</UIRethemedWork_TaskBackNote>
+  <UIRethemedWork_TasksBackNote>Все задачи снова выполняются с приоритетом «{0}», весь день</UIRethemedWork_TasksBackNote>
+  <UIRethemedWork_TaskBackNone>Здесь ни у кого нет для неё собственного приоритета: она выполняется с приоритетом «{0}».</UIRethemedWork_TaskBackNone>
+  <UIRethemedWork_EveryTaskOf>все задачи «{0}»</UIRethemedWork_EveryTaskOf>
+  <UIRethemedWork_SkillLevels>Уровни навыков</UIRethemedWork_SkillLevels>
+  <UIRethemedWork_SkillLevelsOffTip>Выкл.: навык поселенца в работе виден при наведении на ячейку. Нажмите, чтобы показывать его на каждой ячейке числом в правом нижнем углу: красным при 2 и ниже, жёлтым до 5, зелёным выше.</UIRethemedWork_SkillLevelsOffTip>
+  <UIRethemedWork_NumberKeysOnTip>Вкл.: нажмите 1–9 с курсором над ячейкой, чтобы задать её, и 0, Delete или Backspace, чтобы выключить. Нажмите, чтобы оставить цифры горячим клавишам игры.</UIRethemedWork_NumberKeysOnTip>
+  <UIRethemedWork_NumberKeysOffTip>Выкл.: цифры оставлены горячим клавишам игры. Нажмите, чтобы задавать ячейку цифрами 1–9 над ней, а 0, Delete или Backspace — выключать.</UIRethemedWork_NumberKeysOffTip>
+  <UIRethemedWork_SkillLevelsOnTip>Вкл.: ячейка каждой работы показывает навык поселенца в ней числом в правом нижнем углу: красным при 2 и ниже, жёлтым до 5, зелёным выше. Для работы с двумя навыками — среднее, как в игре. Нажмите, чтобы скрыть.</UIRethemedWork_SkillLevelsOnTip>
+  <UIRethemedWork_ExpandAll>Развернуть все</UIRethemedWork_ExpandAll>
+  <UIRethemedWork_ExpandAllTip>Раскрыть все работы на задачи.</UIRethemedWork_ExpandAllTip>
+  <UIRethemedWork_ExpandAllNote>Все работы раскрыты на задачи</UIRethemedWork_ExpandAllNote>
+  <UIRethemedWork_ExpandAllNone>Все работы уже раскрыты.</UIRethemedWork_ExpandAllNone>
+  <UIRethemedWork_CollapseAll>Свернуть все</UIRethemedWork_CollapseAll>
+  <UIRethemedWork_CollapseAllTip>Закрыть все работы, вернув по одному столбцу. Задачи сохраняют приоритеты.</UIRethemedWork_CollapseAllTip>
+  <UIRethemedWork_CollapseAllNote>Все работы — снова по одному столбцу, приоритеты сохраняются</UIRethemedWork_CollapseAllNote>
+  <UIRethemedWork_CollapseAllNone>Ни одна работа не раскрыта.</UIRethemedWork_CollapseAllNone>
+  <UIRethemedWork_StripCount>Задач: {0}</UIRethemedWork_StripCount>
+  <UIRethemedWork_StripOpenTip>Раскрыта на задачи ({0}), каждую со своим приоритетом. Нажмите, чтобы скрыть их, сохранив приоритеты.</UIRethemedWork_StripOpenTip>
+  <UIRethemedWork_StripClosedTip>Нажмите, чтобы показать её задачи ({0}), каждую со своим приоритетом.</UIRethemedWork_StripClosedTip>
+  <UIRethemedWork_Settings_ColumnOutlines>Контуры столбцов</UIRethemedWork_Settings_ColumnOutlines>
+  <UIRethemedWork_Settings_ColumnOutlinesTip>Бледные наклонные линии между заголовками работ, через полосу над ними, чтобы каждое название и его стрелка читались вместе со своим столбцом. Только при наклонных заголовках.</UIRethemedWork_Settings_ColumnOutlinesTip>
+  <UIRethemedWork_Settings_PaddingDown>Отступ сверху и снизу</UIRethemedWork_Settings_PaddingDown>
+  <UIRethemedWork_Settings_PaddingDownTip>Место над и под каждой ячейкой приоритета во вкладке «Работа». Меньше — строки ниже, и до прокрутки помещается больше поселенцев.</UIRethemedWork_Settings_PaddingDownTip>
+  <UIRethemedWork_Settings_PaddingAcross>Отступ слева и справа</UIRethemedWork_Settings_PaddingAcross>
+  <UIRethemedWork_Settings_PaddingAcrossTip>Место по бокам каждой ячейки приоритета во вкладке «Работа». Меньше — столбцы уже, и до прокрутки помещается больше работ.</UIRethemedWork_Settings_PaddingAcrossTip>
+  <UIRethemedWork_Settings_PaddingValue>{0} пкс</UIRethemedWork_Settings_PaddingValue>
+  <UIRethemedWork_ConfirmTaskBack>Вернуть «{0}» к приоритету «{1}» для {2}? Заданные для неё приоритеты и часы будут потеряны.</UIRethemedWork_ConfirmTaskBack>
 </LanguageData>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedSchedule_Standard.label>стандарт</UIRethemedSchedule_Standard.label>
+  <UIRethemedSchedule_Standard.description>Стандартный день игры.</UIRethemedSchedule_Standard.description>
+  <UIRethemedSchedule_DayShift.label>дневная смена</UIRethemedSchedule_DayShift.label>
+  <UIRethemedSchedule_DayShift.description>Работает днём, спит ночью.</UIRethemedSchedule_DayShift.description>
+  <UIRethemedSchedule_NightShift.label>ночная смена</UIRethemedSchedule_NightShift.label>
+  <UIRethemedSchedule_NightShift.description>Работает ночью, спит днём.</UIRethemedSchedule_NightShift.description>
+  <UIRethemedSchedule_Workaholic.label>трудоголик</UIRethemedSchedule_Workaholic.label>
+  <UIRethemedSchedule_Workaholic.description>Долгие рабочие дни. Следите за настроением.</UIRethemedSchedule_Workaholic.description>
+  <UIRethemedSchedule_ChildLearning.label>учёба ребёнка</UIRethemedSchedule_ChildLearning.label>
+  <UIRethemedSchedule_ChildLearning.description>Время, отведённое ребёнку на учёбу.</UIRethemedSchedule_ChildLearning.description>
+  <UIRethemedSchedule_Free.label>свободное время</UIRethemedSchedule_Free.label>
+  <UIRethemedSchedule_Free.description>Без установленных часов.</UIRethemedSchedule_Free.description>
+</LanguageData>

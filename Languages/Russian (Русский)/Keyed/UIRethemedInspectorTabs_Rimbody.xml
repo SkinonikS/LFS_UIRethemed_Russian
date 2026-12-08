@@ -5,4 +5,7 @@
   <UIRethemedInspectorTabs_Rimbody_Exhaustion>Истощение</UIRethemedInspectorTabs_Rimbody_Exhaustion>
   <UIRethemedInspectorTabs_Rimbody_ExhaustionTip>Пешка накапливает истощение во время тренировок. Достигнув 100%, она не сможет тренироваться, пока оно не упадёт ниже 40%.</UIRethemedInspectorTabs_Rimbody_ExhaustionTip>
   <UIRethemedInspectorTabs_Rimbody_Fatigue>Мышечная усталость</UIRethemedInspectorTabs_Rimbody_Fatigue>
+
+  <!-- Добавлено 2026-12-08 -->
+  <UIRethemedInspectorTabs_Rimbody_Button>Rimbody</UIRethemedInspectorTabs_Rimbody_Button>
 </LanguageData>

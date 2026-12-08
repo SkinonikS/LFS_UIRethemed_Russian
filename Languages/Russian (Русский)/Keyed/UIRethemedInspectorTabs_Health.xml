@@ -64,4 +64,81 @@
   <UIRethemedInspectorTabs_Health_Work>Работа</UIRethemedInspectorTabs_Health_Work>
   <UIRethemedInspectorTabs_Health_Skills>Навыки</UIRethemedInspectorTabs_Health_Skills>
   <UIRethemedInspectorTabs_Health_ClickToQueue>Нажмите, чтобы поставить операцию в очередь.</UIRethemedInspectorTabs_Health_ClickToQueue>
+
+  <!-- Добавлено 2026-12-08 -->
+  <UIRethemedInspectorTabs_Health_Compact>Компактные состояния</UIRethemedInspectorTabs_Health_Compact>
+  <UIRethemedInspectorTabs_Health_CompactTip>Название каждой части тела стоит в столбце рядом с её состояниями, без заголовка над ними, поэтому до прокрутки помещается больше.</UIRethemedInspectorTabs_Health_CompactTip>
+  <UIRethemedInspectorTabs_Health_HoverUnfold>Раскрывать при наведении</UIRethemedInspectorTabs_Health_HoverUnfold>
+  <UIRethemedInspectorTabs_Health_HoverUnfoldTip>Свёрнутая часть тела раскрывается, пока на ней курсор, и сворачивается, когда он уходит. Нажмите на её название, чтобы она осталась раскрытой.</UIRethemedInspectorTabs_Health_HoverUnfoldTip>
+  <UIRethemedInspectorTabs_Health_ConditionIcons>Значки состояний</UIRethemedInspectorTabs_Health_ConditionIcons>
+  <UIRethemedInspectorTabs_Health_ConditionIconsTip>Каждое состояние начинается со значка на квадрате цвета его тяжести. Снимите галочку, чтобы список был спокойнее и начинался с названий.</UIRethemedInspectorTabs_Health_ConditionIconsTip>
+  <UIRethemedInspectorTabs_Health_PartHealthBars>Полосы здоровья частей тела</UIRethemedInspectorTabs_Health_PartHealthBars>
+  <UIRethemedInspectorTabs_Health_PartHealthBarsTip>Заголовок каждой части тела в списке состояний показывает её здоровье полосой. Снимите галочку, чтобы убрать полосу; значок части и её карточка всё равно показывают её состояние.</UIRethemedInspectorTabs_Health_PartHealthBarsTip>
+  <UIRethemedInspectorTabs_Health_PartHealthNumbers>Числа здоровья частей тела</UIRethemedInspectorTabs_Health_PartHealthNumbers>
+  <UIRethemedInspectorTabs_Health_PartHealthNumbersTip>Заголовок каждой части тела в списке состояний показывает её здоровье числами, например 14 / 27. Снимите галочку, чтобы убрать их; в карточке части они останутся.</UIRethemedInspectorTabs_Health_PartHealthNumbersTip>
+  <UIRethemedInspectorTabs_Health_FoldAll>Свернуть все части</UIRethemedInspectorTabs_Health_FoldAll>
+  <UIRethemedInspectorTabs_Health_OpenAll>Раскрыть все части</UIRethemedInspectorTabs_Health_OpenAll>
+  <UIRethemedInspectorTabs_Health_ConditionCount>Состояний: {0}</UIRethemedInspectorTabs_Health_ConditionCount>
+  <UIRethemedInspectorTabs_Health_ConditionCountOne>1 состояние</UIRethemedInspectorTabs_Health_ConditionCountOne>
+  <UIRethemedInspectorTabs_Health_Effects>Эффекты</UIRethemedInspectorTabs_Health_Effects>
+  <UIRethemedInspectorTabs_Health_Permanent>навсегда</UIRethemedInspectorTabs_Health_Permanent>
+  <UIRethemedInspectorTabs_Health_MedicineDefaultsTip>Задать медикаменты, которые каждый вид пешек получает по умолчанию.</UIRethemedInspectorTabs_Health_MedicineDefaultsTip>
+  <UIRethemedInspectorTabs_Health_HealedIn>Заживёт через {0}</UIRethemedInspectorTabs_Health_HealedIn>
+  <UIRethemedInspectorTabs_Health_DiesIn>Умрёт через {0}</UIRethemedInspectorTabs_Health_DiesIn>
+  <UIRethemedInspectorTabs_Health_Dying>Умирает</UIRethemedInspectorTabs_Health_Dying>
+  <UIRethemedInspectorTabs_Health_DyingFrom>Умрёт от этого без лечения</UIRethemedInspectorTabs_Health_DyingFrom>
+  <UIRethemedInspectorTabs_Health_HealedOtherwise>Остальные раны заживут через {0}</UIRethemedInspectorTabs_Health_HealedOtherwise>
+  <UIRethemedInspectorTabs_Health_HealsIn>Заживёт через</UIRethemedInspectorTabs_Health_HealsIn>
+  <UIRethemedInspectorTabs_Health_BleedingStops>Кровотечение само остановится через</UIRethemedInspectorTabs_Health_BleedingStops>
+  <UIRethemedInspectorTabs_Health_Recovery>Выздоровление</UIRethemedInspectorTabs_Health_Recovery>
+  <UIRethemedInspectorTabs_Health_RecoveryNote>Игра лечит раны по одной, выбирая случайно, поэтому это ожидаемое время, а не точное.</UIRethemedInspectorTabs_Health_RecoveryNote>
+  <UIRethemedInspectorTabs_Health_StarvingNoHealing>Истощение: раны не заживают</UIRethemedInspectorTabs_Health_StarvingNoHealing>
+  <UIRethemedInspectorTabs_Health_HealingSpeed>Заживление в день</UIRethemedInspectorTabs_Health_HealingSpeed>
+  <UIRethemedInspectorTabs_Health_ToHeal>Урон к заживлению</UIRethemedInspectorTabs_Health_ToHeal>
+  <UIRethemedInspectorTabs_Health_HealBase>Основа</UIRethemedInspectorTabs_Health_HealBase>
+  <UIRethemedInspectorTabs_Health_HealLying>Лёжа</UIRethemedInspectorTabs_Health_HealLying>
+  <UIRethemedInspectorTabs_Health_NotLying>стоя</UIRethemedInspectorTabs_Health_NotLying>
+  <UIRethemedInspectorTabs_Health_HealBed>Кровать</UIRethemedInspectorTabs_Health_HealBed>
+  <UIRethemedInspectorTabs_Health_NoBed>нет</UIRethemedInspectorTabs_Health_NoBed>
+  <UIRethemedInspectorTabs_Health_HealConditions>Состояния</UIRethemedInspectorTabs_Health_HealConditions>
+  <UIRethemedInspectorTabs_Health_HealBodySize>Размер тела</UIRethemedInspectorTabs_Health_HealBodySize>
+  <UIRethemedInspectorTabs_Health_HealNatural>Естественное заживление</UIRethemedInspectorTabs_Health_HealNatural>
+  <UIRethemedInspectorTabs_Health_NothingTended>ничего не обработано</UIRethemedInspectorTabs_Health_NothingTended>
+  <UIRethemedInspectorTabs_Health_HealRegeneration>Регенерация</UIRethemedInspectorTabs_Health_HealRegeneration>
+  <UIRethemedInspectorTabs_Health_TendNeeded>Нужное качество лечения</UIRethemedInspectorTabs_Health_TendNeeded>
+  <UIRethemedInspectorTabs_Health_TendNotEnough>никакого лечения не хватит</UIRethemedInspectorTabs_Health_TendNotEnough>
+  <UIRethemedInspectorTabs_Health_Replaces>заменяет: {0}</UIRethemedInspectorTabs_Health_Replaces>
+  <UIRethemedInspectorTabs_Health_ClashGone>«{0}» сначала забирает эту часть тела</UIRethemedInspectorTabs_Health_ClashGone>
+  <UIRethemedInspectorTabs_Health_ClashSame>«{0}» уже ставит сюда часть</UIRethemedInspectorTabs_Health_ClashSame>
+  <UIRethemedInspectorTabs_Health_ClashBillTip>Перетащите эту операцию выше той, с которой она конфликтует, или удалите одну из них.</UIRethemedInspectorTabs_Health_ClashBillTip>
+  <UIRethemedInspectorTabs_Health_ClashOptionTip>Её всё равно можно поставить в очередь, но к её очереди предыдущая операция уже изменит эту часть тела.</UIRethemedInspectorTabs_Health_ClashOptionTip>
+  <UIRethemedInspectorTabs_Health_Kills>Это убьёт: {0}</UIRethemedInspectorTabs_Health_Kills>
+  <UIRethemedInspectorTabs_Health_DiesHere>Здесь умрёт: операции ниже не будут выполнены</UIRethemedInspectorTabs_Health_DiesHere>
+  <UIRethemedInspectorTabs_Health_DiesHereTip>Операция выше убивает пациента, поэтому ничего из поставленного после неё не случится.</UIRethemedInspectorTabs_Health_DiesHereTip>
+  <UIRethemedInspectorTabs_Health_DragToReorder>Перетащите, чтобы переместить эту операцию.</UIRethemedInspectorTabs_Health_DragToReorder>
+  <UIRethemedInspectorTabs_Health_BackToQueue>Назад к операциям в очереди.</UIRethemedInspectorTabs_Health_BackToQueue>
+  <UIRethemedInspectorTabs_Health_SearchOperations>Поиск операций</UIRethemedInspectorTabs_Health_SearchOperations>
+  <UIRethemedInspectorTabs_Health_Found>Найдено: {0}</UIRethemedInspectorTabs_Health_Found>
+  <UIRethemedInspectorTabs_Health_NoOperationsFound>Нет подходящих операций.</UIRethemedInspectorTabs_Health_NoOperationsFound>
+  <UIRethemedInspectorTabs_Health_FilterPart>Часть тела</UIRethemedInspectorTabs_Health_FilterPart>
+  <UIRethemedInspectorTabs_Health_FilterPartTip>Показывать только операции на отмеченных здесь частях тела, сколько угодно.</UIRethemedInspectorTabs_Health_FilterPartTip>
+  <UIRethemedInspectorTabs_Health_AllParts>Все части тела</UIRethemedInspectorTabs_Health_AllParts>
+  <UIRethemedInspectorTabs_Health_FilterMod>Мод</UIRethemedInspectorTabs_Health_FilterMod>
+  <UIRethemedInspectorTabs_Health_FilterModTip>Показывать только операции из одного мода или DLC.</UIRethemedInspectorTabs_Health_FilterModTip>
+  <UIRethemedInspectorTabs_Health_AllMods>Все моды</UIRethemedInspectorTabs_Health_AllMods>
+  <UIRethemedInspectorTabs_Health_SuccessChance>Шанс успеха</UIRethemedInspectorTabs_Health_SuccessChance>
+  <UIRethemedInspectorTabs_Health_NoSurgeon>Никто в колонии не может провести эту операцию</UIRethemedInspectorTabs_Health_NoSurgeon>
+  <UIRethemedInspectorTabs_Health_OddsSurgeon>Хирург: {0}</UIRethemedInspectorTabs_Health_OddsSurgeon>
+  <UIRethemedInspectorTabs_Health_OddsBed>Кровать и комната: {0}</UIRethemedInspectorTabs_Health_OddsBed>
+  <UIRethemedInspectorTabs_Health_OddsMedicine>Медикаменты</UIRethemedInspectorTabs_Health_OddsMedicine>
+  <UIRethemedInspectorTabs_Health_OddsRecipe>Сложность</UIRethemedInspectorTabs_Health_OddsRecipe>
+  <UIRethemedInspectorTabs_Health_OddsLimit>Не более</UIRethemedInspectorTabs_Health_OddsLimit>
+  <UIRethemedInspectorTabs_Health_OddsOther>Прочее</UIRethemedInspectorTabs_Health_OddsOther>
+  <UIRethemedInspectorTabs_Health_OddsNoBedNote>Пока не в кровати: кровать, чистота и освещение её комнаты будут учтены, когда операция начнётся, как и использованные медикаменты.</UIRethemedInspectorTabs_Health_OddsNoBedNote>
+  <UIRethemedInspectorTabs_Health_DeathOnFail>Смерть при неудаче</UIRethemedInspectorTabs_Health_DeathOnFail>
+  <UIRethemedInspectorTabs_Health_DeathOverall>Шанс смерти</UIRethemedInspectorTabs_Health_DeathOverall>
+  <UIRethemedInspectorTabs_Health_OtherSurgeons>Другие хирурги</UIRethemedInspectorTabs_Health_OtherSurgeons>
+  <UIRethemedInspectorTabs_Health_PawnValue>Рыночная стоимость: {0}</UIRethemedInspectorTabs_Health_PawnValue>
+  <UIRethemedInspectorTabs_Health_PartValue>От части</UIRethemedInspectorTabs_Health_PartValue>
+  <UIRethemedInspectorTabs_Health_PawnValueNote>Собственная цена части. Влияние операции на здоровье и способности тоже меняет цену.</UIRethemedInspectorTabs_Health_PawnValueNote>
 </LanguageData>

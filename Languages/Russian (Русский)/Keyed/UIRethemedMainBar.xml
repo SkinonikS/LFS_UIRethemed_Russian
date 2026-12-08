@@ -228,4 +228,22 @@
   <UIRethemedMainBar_Settings_SearchFocusTip>Карточка кнопки «Поиск» при открытии перехватывает клавиатуру, так что можно сразу ввести, что ищете, и нажать Enter, чтобы открыть первое совпадение. Пока она открыта, клавиши камеры и горячие клавиши идут в поиск; снимите галочку, чтобы сначала щёлкать по полю поиска.</UIRethemedMainBar_Settings_SearchFocusTip>
   <UIRethemedMainBar_PlaySettings>Слои и настройки</UIRethemedMainBar_PlaySettings>
   <UIRethemedMainBar_PlaySettingsTip>Зоны, красота, крыши, плодородие, автоматическая домашняя зона, автоматическое восстановление, поиск по карте и многое другое.</UIRethemedMainBar_PlaySettingsTip>
+
+  <!-- Добавлено 2026-12-08 -->
+  <UIRethemedMainBar_ButtonFailed>{0} (из {1}) выдал ошибку при открытии и остался закрыт. Это ошибка того мода, а не панели; подробности в журнале. Ошибка: {2}</UIRethemedMainBar_ButtonFailed>
+  <UIRethemedMainBar_Settings_Alignment>Выравнивание</UIRethemedMainBar_Settings_Alignment>
+  <UIRethemedMainBar_Settings_AlignmentTip>Где располагаются кнопки на панели. Стандартно: кнопки слева (сверху на боковой панели), а показатели, управление и меню — на другом конце. По центру: всё вместе посередине панели, каждый её ряд выровнен по центру отдельно. При включённом «Заполнять панель» кнопки и так доходят до показателей, поэтому оба варианта выглядят одинаково.</UIRethemedMainBar_Settings_AlignmentTip>
+  <UIRethemedMainBar_Alignment_Vanilla>Стандартно</UIRethemedMainBar_Alignment_Vanilla>
+  <UIRethemedMainBar_Alignment_Centred>По центру</UIRethemedMainBar_Alignment_Centred>
+  <UIRethemedMainBar_Settings_GroupsOnHover>Открывать группы при наведении</UIRethemedMainBar_Settings_GroupsOnHover>
+  <UIRethemedMainBar_Settings_GroupsOnHoverTip>Кнопки группы выезжают, как только курсор задерживается на группе, и прячутся, когда он с них уходит. Нажмите на группу, чтобы они остались открытыми.</UIRethemedMainBar_Settings_GroupsOnHoverTip>
+  <UIRethemedMainBar_Settings_Pixels>{0} пкс</UIRethemedMainBar_Settings_Pixels>
+  <UIRethemedMainBar_Settings_HoverToEdges>Наведение до краёв панели</UIRethemedMainBar_Settings_HoverToEdges>
+  <UIRethemedMainBar_Settings_HoverToEdgesTip>Кнопки и показатели панели подсвечиваются и принимают клики при курсоре в любом месте панели — над отступами до её краёв и до края экрана, как без отступов, — а не только на самих кнопках. Удобно, чтобы просто увести мышь к низу экрана.</UIRethemedMainBar_Settings_HoverToEdgesTip>
+  <UIRethemedMainBar_Settings_CornerPanelTip>Пока галочка стоит, угол занимает панель того мода вместо того, что оставляет там этот мод: элементы управления, выставленные здесь на «Стандартно», отдаются его панели, а угол этого мода возвращается, когда та панель выключена в собственных настройках.</UIRethemedMainBar_Settings_CornerPanelTip>
+  <UIRethemedMainBar_Settings_MenuModOptions>Кнопка настроек модов в меню</UIRethemedMainBar_Settings_MenuModOptions>
+  <UIRethemedMainBar_Settings_MenuModOptionsTip>Добавляет в меню после «Настроек» кнопку, которая открывает настройки игры сразу на настройках модов.</UIRethemedMainBar_Settings_MenuModOptionsTip>
+  <UIRethemedMainBar_Menu_ModUpdates>Обновления модов</UIRethemedMainBar_Menu_ModUpdates>
+  <UIRethemedMainBar_Menu_ModUpdatesCount>Обновления модов ({0})</UIRethemedMainBar_Menu_ModUpdatesCount>
+  <UIRethemedMainBar_Menu_ModUpdatesChecking>Обновления модов пока нельзя показать: Show Mod Updates ещё проверяет или ему не с чем сравнить — нет более раннего сохранения.</UIRethemedMainBar_Menu_ModUpdatesChecking>
 </LanguageData>

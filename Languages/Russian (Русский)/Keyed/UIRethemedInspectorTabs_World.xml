@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedInspectorTabs_Terrain_Land>Местность</UIRethemedInspectorTabs_Terrain_Land>
+  <UIRethemedInspectorTabs_Terrain_Climate>Климат</UIRethemedInspectorTabs_Terrain_Climate>
+  <UIRethemedInspectorTabs_Terrain_Pollution>Загрязнение</UIRethemedInspectorTabs_Terrain_Pollution>
+  <UIRethemedInspectorTabs_Terrain_Other>Прочее</UIRethemedInspectorTabs_Terrain_Other>
+  <UIRethemedInspectorTabs_Planet_World>Мир</UIRethemedInspectorTabs_Planet_World>
+  <UIRethemedInspectorTabs_World_OtherMods>Другие моды</UIRethemedInspectorTabs_World_OtherMods>
+</LanguageData>

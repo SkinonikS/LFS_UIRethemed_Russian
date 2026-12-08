@@ -25,4 +25,7 @@
   <UIRethemedInspectorTabs_Needs_FromPrecept>От принципа</UIRethemedInspectorTabs_Needs_FromPrecept>
   <UIRethemedInspectorTabs_Needs_Positive>Положительные</UIRethemedInspectorTabs_Needs_Positive>
   <UIRethemedInspectorTabs_Needs_Negative>Отрицательные</UIRethemedInspectorTabs_Needs_Negative>
+
+  <!-- Добавлено 2026-12-08 -->
+  <UIRethemedInspectorTabs_Needs_Major>Основные нужды</UIRethemedInspectorTabs_Needs_Major>
 </LanguageData>

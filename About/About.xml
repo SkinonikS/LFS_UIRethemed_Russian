@@ -2,7 +2,7 @@
 <ModMetaData>
     <name>[LFS] UI Rethemed - Русский перевод</name>
     <author>Vadim SkinonikS.#</author>
-    <description>Полный русский перевод всех модулей серии [LFS] UI Rethemed от Lazy Friday Studio: Core, Main Bar, Inspector Tabs, Colonist Card, Notifications, Wildlife, History, Factions, Quests, Architect, Animals, Ideology, Work, Relationships, Info Card, Schedule, Colonist Portrait, Loading Screen, Assign.
+    <description>Полный русский перевод всех модулей серии [LFS] UI Rethemed от Lazy Friday Studio: Core, Main Bar, Inspector Tabs, Colonist Card, Notifications, Wildlife, History, Factions, Quests, Architect, Animals, Ideology, Work, Relationships, Info Card, Schedule, Colonist Portrait, Loading Screen, Assign, Saves, Plants, Research.
 
 Перевод выполнен с помощью ИИ, поэтому возможны неточности.
 
@@ -33,5 +33,8 @@
         <li>LazyFridayStudio.UIRethemed.ColonistPortrait</li>
         <li>LazyFridayStudio.UIRethemed.LoadingScreen</li>
         <li>LazyFridayStudio.UIRethemed.Assign</li>
+        <li>LazyFridayStudio.UIRethemed.Saves</li>
+        <li>LazyFridayStudio.UIRethemed.Plants</li>
+        <li>LazyFridayStudio.UIRethemed.Research</li>
     </loadAfter>
 </ModMetaData>

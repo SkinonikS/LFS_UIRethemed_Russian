@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedSaves_ModName>UI Rethemed - Сохранения</UIRethemedSaves_ModName>
+  <UIRethemedSaves_WindowPart>Окна сохранения и загрузки</UIRethemedSaves_WindowPart>
+  <UIRethemedSaves_MismatchPart>Окно несовпадения модов</UIRethemedSaves_MismatchPart>
+  <UIRethemedSaves_MessagesPart>Окна сообщений, которые они открывают</UIRethemedSaves_MessagesPart>
+  <UIRethemedSaves_CopyTitle>Из RimSaves</UIRethemedSaves_CopyTitle>
+  <UIRethemedSaves_CopyText>В папке RimSaves есть изображения и заметки к сохранениям: {0}. Скопировать их в папку этого мода, чтобы сохранения их не потеряли?\n\nДальше этот мод ведёт свои, а папка RimSaves остаётся как есть. Здесь это спрашивается один раз. Спросить снова можно в настройках мода.</UIRethemedSaves_CopyText>
+  <UIRethemedSaves_CopyYes>Скопировать</UIRethemedSaves_CopyYes>
+  <UIRethemedSaves_CopyNo>Не копировать</UIRethemedSaves_CopyNo>
+  <UIRethemedSaves_Copying>Копирование изображений и заметок RimSaves</UIRethemedSaves_Copying>
+  <UIRethemedSaves_Copied>Из RimSaves скопированы изображения и заметки к сохранениям: {0}.</UIRethemedSaves_Copied>
+  <UIRethemedSaves_CopiedSome>Из RimSaves скопированы изображения и заметки к сохранениям: {0}. Не удалось скопировать файлов: {1}. Причина — в логе.</UIRethemedSaves_CopiedSome>
+  <UIRethemedSaves_SaveTitle>Сохранить игру</UIRethemedSaves_SaveTitle>
+  <UIRethemedSaves_LoadTitle>Загрузить игру</UIRethemedSaves_LoadTitle>
+  <UIRethemedSaves_SearchHint>Поиск сохранений</UIRethemedSaves_SearchHint>
+  <UIRethemedSaves_Found>Найдено: {0}</UIRethemedSaves_Found>
+  <UIRethemedSaves_SortBy>Сортировка</UIRethemedSaves_SortBy>
+  <UIRethemedSaves_SortTip>В каком порядке идут сохранения. Клик по заголовку над списком тоже сортирует.</UIRethemedSaves_SortTip>
+  <UIRethemedSaves_SortName>Название</UIRethemedSaves_SortName>
+  <UIRethemedSaves_SortDate>Дата</UIRethemedSaves_SortDate>
+  <UIRethemedSaves_SortSize>Размер</UIRethemedSaves_SortSize>
+  <UIRethemedSaves_Folders>Категории</UIRethemedSaves_Folders>
+  <UIRethemedSaves_FolderButtonTip>Открытая категория. Новые сохранения попадают в неё. Нажмите, чтобы открыть другую либо создать, переименовать или удалить категорию.</UIRethemedSaves_FolderButtonTip>
+  <UIRethemedSaves_DefaultFolder>По умолчанию</UIRethemedSaves_DefaultFolder>
+  <UIRethemedSaves_DefaultStays>Категория «По умолчанию» есть всегда. Её нельзя переименовать или удалить.</UIRethemedSaves_DefaultStays>
+  <UIRethemedSaves_NewFolder>Новая категория</UIRethemedSaves_NewFolder>
+  <UIRethemedSaves_NewFolderTip>Создать категорию, чтобы держать сохранения колонии отдельно от остальных. Новые сохранения попадают в открытую категорию.</UIRethemedSaves_NewFolderTip>
+  <UIRethemedSaves_RenameFolder>Переименовать категорию</UIRethemedSaves_RenameFolder>
+  <UIRethemedSaves_DeleteFolder>Удалить категорию</UIRethemedSaves_DeleteFolder>
+  <UIRethemedSaves_DeleteFolderTip>Удалить эту категорию и все сохранения в ней. Сначала спрашивает.</UIRethemedSaves_DeleteFolderTip>
+  <UIRethemedSaves_ConfirmDeleteFolder>Удалить категорию «{0}» и сохранения в ней ({1})? Это нельзя отменить.</UIRethemedSaves_ConfirmDeleteFolder>
+  <UIRethemedSaves_Saves>Сохранения</UIRethemedSaves_Saves>
+  <UIRethemedSaves_SaveCount>Сохранений: {0}</UIRethemedSaves_SaveCount>
+  <UIRethemedSaves_NoSaves>В этой категории пока нет сохранений.</UIRethemedSaves_NoSaves>
+  <UIRethemedSaves_NoneFound>Подходящих сохранений не найдено.</UIRethemedSaves_NoneFound>
+  <UIRethemedSaves_PickAll>Выбрать все показанные сохранения</UIRethemedSaves_PickAll>
+  <UIRethemedSaves_PickNone>Снять выбор со всех</UIRethemedSaves_PickNone>
+  <UIRethemedSaves_PickTip>Выбрать это сохранение, чтобы переместить или удалить его вместе с другими</UIRethemedSaves_PickTip>
+  <UIRethemedSaves_SaveMenu>Ещё</UIRethemedSaves_SaveMenu>
+  <UIRethemedSaves_ListKeysTip>Стрелки вверх и вниз выбирают сохранение выше или ниже. При загрузке Enter загружает выбранное сохранение. Delete удаляет его, сначала спросив.</UIRethemedSaves_ListKeysTip>
+  <UIRethemedSaves_SaveMenuTip>Переименовать, скопировать или переместить это сохранение либо вернуть резервную копию. То же — по правому клику по строке. При загрузке двойной клик по строке загружает его.</UIRethemedSaves_SaveMenuTip>
+  <UIRethemedSaves_OneAutosave>1 автосохранение</UIRethemedSaves_OneAutosave>
+  <UIRethemedSaves_Autosaves>Автосохранений: {0}</UIRethemedSaves_Autosaves>
+  <UIRethemedSaves_AutosavesOpenTip>Автосохранения этой колонии. Нажмите, чтобы раскрыть.</UIRethemedSaves_AutosavesOpenTip>
+  <UIRethemedSaves_AutosavesCloseTip>Автосохранения этой колонии. Нажмите, чтобы свернуть.</UIRethemedSaves_AutosavesCloseTip>
+  <UIRethemedSaves_RenameSave>Переименовать сохранение</UIRethemedSaves_RenameSave>
+  <UIRethemedSaves_CopySave>Копировать сохранение</UIRethemedSaves_CopySave>
+  <UIRethemedSaves_MoveTo>Переместить в</UIRethemedSaves_MoveTo>
+  <UIRethemedSaves_NoOtherFolder>Других категорий пока нет. Создайте её кнопкой «Новая категория».</UIRethemedSaves_NoOtherFolder>
+  <UIRethemedSaves_DeleteSave>Удалить сохранение</UIRethemedSaves_DeleteSave>
+  <UIRethemedSaves_PickedCount>Выбрано: {0}</UIRethemedSaves_PickedCount>
+  <UIRethemedSaves_ClearPicks>Снять</UIRethemedSaves_ClearPicks>
+  <UIRethemedSaves_ClearPicksTip>Снять выбор со всех сохранений.</UIRethemedSaves_ClearPicksTip>
+  <UIRethemedSaves_DeletePicked>Удалить</UIRethemedSaves_DeletePicked>
+  <UIRethemedSaves_DeletePickedTip>Удалить все выбранные сохранения. Сначала спрашивает.</UIRethemedSaves_DeletePickedTip>
+  <UIRethemedSaves_ConfirmDeletePicked>Удалить выбранные сохранения ({0})? Это нельзя отменить.</UIRethemedSaves_ConfirmDeletePicked>
+  <UIRethemedSaves_MovePickedTip>Переместить все выбранные сохранения в другую категорию.</UIRethemedSaves_MovePickedTip>
+  <UIRethemedSaves_Moved>Перемещено сохранений: {0}, в категорию «{1}».</UIRethemedSaves_Moved>
+  <UIRethemedSaves_MovedRenamed>Там уже было сохранение с названием, как у «{0}», поэтому к названию добавлен номер.</UIRethemedSaves_MovedRenamed>
+  <UIRethemedSaves_Backups>Резервные копии</UIRethemedSaves_Backups>
+  <UIRethemedSaves_BackupsTip>Вернуть это сохранение таким, каким оно было до перезаписи. Оно появится новым сохранением рядом с этим.</UIRethemedSaves_BackupsTip>
+  <UIRethemedSaves_NoBackups>Резервных копий пока нет. Копия остаётся каждый раз, когда это сохранение перезаписывают из окна сохранения.</UIRethemedSaves_NoBackups>
+  <UIRethemedSaves_RestoreTip>Вернуть как новое сохранение в той же категории.</UIRethemedSaves_RestoreTip>
+  <UIRethemedSaves_Restored>Возвращено под названием «{0}».</UIRethemedSaves_Restored>
+  <UIRethemedSaves_BackupName>{0} копия {1}</UIRethemedSaves_BackupName>
+  <UIRethemedSaves_PickASave>Выберите сохранение, чтобы увидеть его колонию.</UIRethemedSaves_PickASave>
+  <UIRethemedSaves_NoColonists>О поселенцах этого сохранения пока нет записей. Они появятся здесь после следующей загрузки или сохранения.</UIRethemedSaves_NoColonists>
+  <UIRethemedSaves_NoStagePicture>У этого сохранения пока нет превью. Оно появится после следующей загрузки или сохранения.</UIRethemedSaves_NoStagePicture>
+  <UIRethemedSaves_MoreColonists>+ещё {0}</UIRethemedSaves_MoreColonists>
+  <UIRethemedSaves_Ideo>Идеолигия</UIRethemedSaves_Ideo>
+  <UIRethemedSaves_Details>Подробности</UIRethemedSaves_Details>
+  <UIRethemedSaves_PickForDetails>Выберите сохранение, чтобы увидеть подробности.</UIRethemedSaves_PickForDetails>
+  <UIRethemedSaves_NoPicture>Нет превью</UIRethemedSaves_NoPicture>
+  <UIRethemedSaves_NoPictureTip>Небольшой снимок экрана делается при сохранении или загрузке игры. Загрузите это сохранение один раз, и он появится.</UIRethemedSaves_NoPictureTip>
+  <UIRethemedSaves_SeePicture>Показать превью</UIRethemedSaves_SeePicture>
+  <UIRethemedSaves_SeePictureTip>Нажмите, чтобы увеличить.</UIRethemedSaves_SeePictureTip>
+  <UIRethemedSaves_SaveCard>Сохранение</UIRethemedSaves_SaveCard>
+  <UIRethemedSaves_Folder>Категория</UIRethemedSaves_Folder>
+  <UIRethemedSaves_Saved>Сохранено</UIRethemedSaves_Saved>
+  <UIRethemedSaves_Version>Версия</UIRethemedSaves_Version>
+  <UIRethemedSaves_Size>Размер</UIRethemedSaves_Size>
+  <UIRethemedSaves_NoNotes>Больше об этом сохранении пока ничего не известно. Его колония, рассказчик и последние события запишутся при следующем сохранении или загрузке.</UIRethemedSaves_NoNotes>
+  <UIRethemedSaves_ColonyCard>Колония</UIRethemedSaves_ColonyCard>
+  <UIRethemedSaves_Faction>Фракция</UIRethemedSaves_Faction>
+  <UIRethemedSaves_Colonists>Поселенцы</UIRethemedSaves_Colonists>
+  <UIRethemedSaves_Colonies>Колонии</UIRethemedSaves_Colonies>
+  <UIRethemedSaves_Wealth>Богатство</UIRethemedSaves_Wealth>
+  <UIRethemedSaves_GameDate>Дата</UIRethemedSaves_GameDate>
+  <UIRethemedSaves_PlayTime>Время в игре</UIRethemedSaves_PlayTime>
+  <UIRethemedSaves_GameCard>Игра</UIRethemedSaves_GameCard>
+  <UIRethemedSaves_Storyteller>Рассказчик</UIRethemedSaves_Storyteller>
+  <UIRethemedSaves_Difficulty>Сложность</UIRethemedSaves_Difficulty>
+  <UIRethemedSaves_Scenario>Сценарий</UIRethemedSaves_Scenario>
+  <UIRethemedSaves_Seed>Сид</UIRethemedSaves_Seed>
+  <UIRethemedSaves_Mods>Моды</UIRethemedSaves_Mods>
+  <UIRethemedSaves_ModsSame>Как сейчас</UIRethemedSaves_ModsSame>
+  <UIRethemedSaves_ModsSameRow>Те же моды, что сейчас</UIRethemedSaves_ModsSameRow>
+  <UIRethemedSaves_ModsSameTip>Это сохранение сделано с теми же модами и в том же порядке, что сейчас, поэтому загрузится без вопросов о модах.</UIRethemedSaves_ModsSameTip>
+  <UIRethemedSaves_MovedChipTip>Есть и в сохранении, и сейчас, но на другом месте в порядке загрузки. Большинству модов порядок не важен, но некоторые должны загружаться до или после других.</UIRethemedSaves_MovedChipTip>
+  <UIRethemedSaves_ModMissingTip>Сохранение сделано с этим модом, но сейчас он не загружен. То, что он добавлял в игру, может пропасть при загрузке сохранения.</UIRethemedSaves_ModMissingTip>
+  <UIRethemedSaves_ModAddedTip>Сейчас этот мод загружен, но сохранение сделано без него. Большинство модов можно добавлять в начатую игру, но не все.</UIRethemedSaves_ModAddedTip>
+  <UIRethemedSaves_MoreMods>+ещё {0}</UIRethemedSaves_MoreMods>
+  <UIRethemedSaves_HistoryCount>Сохранений: {0}</UIRethemedSaves_HistoryCount>
+  <UIRethemedSaves_HistoryPlace>{0} из {1}</UIRethemedSaves_HistoryPlace>
+  <UIRethemedSaves_HistoryPickTip>Нажмите, чтобы выбрать это сохранение.</UIRethemedSaves_HistoryPickTip>
+  <UIRethemedSaves_EventsCard>Последние события</UIRethemedSaves_EventsCard>
+  <UIRethemedSaves_ShowFiles>Показать файлы</UIRethemedSaves_ShowFiles>
+  <UIRethemedSaves_ShowFilesTip>Открыть папку сохранений игры на компьютере. Файл сохранения в категории называется так: название категории, затем #§#, затем его собственное название.</UIRethemedSaves_ShowFilesTip>
+  <UIRethemedSaves_NameHint>Название</UIRethemedSaves_NameHint>
+  <UIRethemedSaves_PickToLoad>Выберите сохранение для загрузки.</UIRethemedSaves_PickToLoad>
+  <UIRethemedSaves_CountNote>Сохранений: {0}, {1}</UIRethemedSaves_CountNote>
+  <UIRethemedSaves_PickedNote>Выбрано: {0}, {1}</UIRethemedSaves_PickedNote>
+  <UIRethemedSaves_NeedFolderName>Категории нужно название.</UIRethemedSaves_NeedFolderName>
+  <UIRethemedSaves_FolderNameLong>Максимальная длина названия категории — {0} симв.</UIRethemedSaves_FolderNameLong>
+  <UIRethemedSaves_FolderExists>Категория «{0}» уже существует.</UIRethemedSaves_FolderExists>
+  <UIRethemedSaves_SaveNameLong>Максимальная длина названия сохранения — {0} симв.</UIRethemedSaves_SaveNameLong>
+  <UIRethemedSaves_SaveExists>В этой категории уже есть сохранение «{0}».</UIRethemedSaves_SaveExists>
+  <UIRethemedSaves_NameBadLetters>В названии есть символы, недопустимые в имени файла.</UIRethemedSaves_NameBadLetters>
+  <UIRethemedSaves_Problem>Не удалось выполнить это на диске. Причина — в логе.</UIRethemedSaves_Problem>
+  <UIRethemedSaves_CantSaveNow>Сейчас игру нельзя сохранить.</UIRethemedSaves_CantSaveNow>
+  <UIRethemedSaves_SaveAndQuitFailed>Не удалось сохранить игру, поэтому выход отменён. Причина — в логе.</UIRethemedSaves_SaveAndQuitFailed>
+  <UIRethemedSaves_SaveAndQuitTip>Сохраняет под введённым названием, затем выходит.</UIRethemedSaves_SaveAndQuitTip>
+  <UIRethemedSaves_NoQuicksave>В этой категории нет быстрого сохранения для загрузки.</UIRethemedSaves_NoQuicksave>
+  <UIRethemedSaves_NoQuickloadCommitment>Быстрая загрузка недоступна в режиме с одним сохранением.</UIRethemedSaves_NoQuickloadCommitment>
+  <UIRethemedSaves_MovedMods>Перемещённые моды</UIRethemedSaves_MovedMods>
+  <UIRethemedSaves_UnchangedMods>Моды без изменений</UIRethemedSaves_UnchangedMods>
+  <UIRethemedSaves_AddedColumnTip>Работают сейчас, но сохранение сделано без них. Большинство модов можно добавлять в начатую игру, но не все.</UIRethemedSaves_AddedColumnTip>
+  <UIRethemedSaves_MissingColumnTip>Сохранение сделано с ними, но сейчас они не работают. То, что они добавляли в игру, может пропасть при загрузке сохранения.</UIRethemedSaves_MissingColumnTip>
+  <UIRethemedSaves_MovedColumnTip>Есть и в сохранении, и сейчас, но на другом месте в порядке загрузки. Подсказка каждого говорит, где он был. Большинству модов порядок не важен, но некоторые должны загружаться до или после других.</UIRethemedSaves_MovedColumnTip>
+  <UIRethemedSaves_UnchangedColumnTip>Есть и в сохранении, и сейчас, в том же порядке.</UIRethemedSaves_UnchangedColumnTip>
+  <UIRethemedSaves_ModMovedTip>Этот мод стоит в порядке загрузки не там, где при сохранении.</UIRethemedSaves_ModMovedTip>
+  <UIRethemedSaves_MovedWas>В сохранении был на месте {0}, после «{1}».</UIRethemedSaves_MovedWas>
+  <UIRethemedSaves_MovedWasFirst>В сохранении был первым.</UIRethemedSaves_MovedWasFirst>
+  <UIRethemedSaves_MovedNow>Сейчас на месте {0}, после «{1}».</UIRethemedSaves_MovedNow>
+  <UIRethemedSaves_MovedNowFirst>Сейчас первый.</UIRethemedSaves_MovedNowFirst>
+  <UIRethemedSaves_ModInstalled>Он установлен, но выключен. «{0}» включит его снова.</UIRethemedSaves_ModInstalled>
+  <UIRethemedSaves_ModNotInstalled>Он не установлен, поэтому включить его можно будет только после установки.</UIRethemedSaves_ModNotInstalled>
+  <UIRethemedSaves_GoBackTip>Закрыть это и не загружать сохранение. То же делает Escape.</UIRethemedSaves_GoBackTip>
+  <UIRethemedSaves_SaveModListTip>Сохранить работающие сейчас моды списком, чтобы потом загрузить его в игровом менеджере модов.</UIRethemedSaves_SaveModListTip>
+  <UIRethemedSaves_LoadSaveModsTip>Включить моды сохранения в его порядке и перезапустить с ними игру. Сначала спрашивает.</UIRethemedSaves_LoadSaveModsTip>
+  <UIRethemedSaves_LoadAnywayTip>Загрузить сохранение с модами, работающими сейчас. То же делает Enter.</UIRethemedSaves_LoadAnywayTip>
+  <UIRethemedSaves_Settings_On>Вкл.</UIRethemedSaves_Settings_On>
+  <UIRethemedSaves_Settings_Off>Выкл.</UIRethemedSaves_Settings_Off>
+  <UIRethemedSaves_Settings_Windows>Оформленные окна сохранений</UIRethemedSaves_Settings_Windows>
+  <UIRethemedSaves_Settings_WindowsTip>Рисует игровые окна сохранения и загрузки в стиле темы, с категориями, поиском и подробностями. Если выключено, остаются игровые окна, а категории, быстрые сохранения и изображения продолжают работать.</UIRethemedSaves_Settings_WindowsTip>
+  <UIRethemedSaves_Settings_OtherMods>Эти моды тоже меняют окна сохранения и загрузки, поэтому добавленное ими может не показываться в оформленных окнах. {0}</UIRethemedSaves_Settings_OtherMods>
+  <UIRethemedSaves_Settings_Mismatch>Оформленное несовпадение модов</UIRethemedSaves_Settings_Mismatch>
+  <UIRethemedSaves_Settings_MismatchTip>Рисует в стиле темы окно, которое игра показывает перед загрузкой сохранения с другими модами; перемещённые моды идут отдельным столбцом. Если выключено, остаётся игровое окно.</UIRethemedSaves_Settings_MismatchTip>
+  <UIRethemedSaves_Settings_MismatchOtherMods>Эти моды тоже меняют окно несовпадения модов, поэтому добавленное ими может не показываться в оформленном окне. {0}</UIRethemedSaves_Settings_MismatchOtherMods>
+  <UIRethemedSaves_Settings_WindowCard>Окно</UIRethemedSaves_Settings_WindowCard>
+  <UIRethemedSaves_Settings_WindowHint>Что показывают окна сохранения и загрузки.</UIRethemedSaves_Settings_WindowHint>
+  <UIRethemedSaves_Settings_Details>Подробности сохранения</UIRethemedSaves_Settings_Details>
+  <UIRethemedSaves_Settings_DetailsTip>Показывает справа подробности выбранного сохранения, а над ними — превью, пока на сцене его поселенцы. Если выключено, это место занимает сцена.</UIRethemedSaves_Settings_DetailsTip>
+  <UIRethemedSaves_Settings_Pictures>Превью сохранений</UIRethemedSaves_Settings_Pictures>
+  <UIRethemedSaves_Settings_PicturesTip>При каждом сохранении или загрузке делает небольшой квадратный снимок экрана, около 35 КБ, чтобы показывать его с сохранением. Окна на снимок не попадают.</UIRethemedSaves_Settings_PicturesTip>
+  <UIRethemedSaves_Settings_StageColonists>Поселенцы на сцене</UIRethemedSaves_Settings_StageColonists>
+  <UIRethemedSaves_Settings_StageColonistsTip>Показывает посередине окна поселенцев сохранения такими, какими игра рисовала их в момент сохранения, — с лицами, телами и одеждой из ваших модов. Их изображения, несколько сотен КБ на сохранение, хранятся рядом с сохранениями, а не в них. Если выключено, посередине показывается превью.</UIRethemedSaves_Settings_StageColonistsTip>
+  <UIRethemedSaves_Settings_Idle>Живые поселенцы</UIRethemedSaves_Settings_Idle>
+  <UIRethemedSaves_Settings_IdleTip>Поселенцы посередине окна дышат и иногда оглядываются. Они неподвижны, пока анимация выключена в UI Rethemed - Ядро.</UIRethemedSaves_Settings_IdleTip>
+  <UIRethemedSaves_Settings_FoldAutosaves>Сворачивать автосохранения</UIRethemedSaves_Settings_FoldAutosaves>
+  <UIRethemedSaves_Settings_FoldAutosavesTip>Показывает автосохранения под сохранением их колонии. Они свёрнуты, пока вы их не раскроете.</UIRethemedSaves_Settings_FoldAutosavesTip>
+  <UIRethemedSaves_Settings_FocusSearch>Сразу печатать в поиске</UIRethemedSaves_Settings_FocusSearch>
+  <UIRethemedSaves_Settings_FocusSearchTip>Окно загрузки открывается с курсором в поле поиска.</UIRethemedSaves_Settings_FocusSearchTip>
+  <UIRethemedSaves_Settings_UniqueSaves>Новые названия сохранений</UIRethemedSaves_Settings_UniqueSaves>
+  <UIRethemedSaves_Settings_UniqueSavesTip>Окно сохранения предлагает название, которого ещё нет, поэтому старое сохранение никогда не заменяется. Если выключено, как в игре, предлагается сохранение этой колонии, и оно перезаписывается.</UIRethemedSaves_Settings_UniqueSavesTip>
+  <UIRethemedSaves_Settings_AutosavesCard>Автосохранения</UIRethemedSaves_Settings_AutosavesCard>
+  <UIRethemedSaves_Settings_AutosavesHint>Частота и число автосохранений задаются в настройках самой игры. Автосохранения попадают в открытую категорию.</UIRethemedSaves_Settings_AutosavesHint>
+  <UIRethemedSaves_Settings_NoAutosaves>Без автосохранений</UIRethemedSaves_Settings_NoAutosaves>
+  <UIRethemedSaves_Settings_NoAutosavesTip>Выключает автосохранения игры. Быстрые сохранения и сохранения по событиям по-прежнему делаются.</UIRethemedSaves_Settings_NoAutosavesTip>
+  <UIRethemedSaves_Settings_BackupsCard>Резервные копии</UIRethemedSaves_Settings_BackupsCard>
+  <UIRethemedSaves_Settings_BackupsHint>При перезаписи из окна сохранения старое сохранение остаётся копией, которую можно вернуть через меню сохранения. Быстрые, автоматические и событийные сохранения сменяют друг друга намеренно, поэтому их копии не хранятся.</UIRethemedSaves_Settings_BackupsHint>
+  <UIRethemedSaves_Settings_Backups>Хранить резервные копии</UIRethemedSaves_Settings_Backups>
+  <UIRethemedSaves_Settings_BackupsTip>Перед перезаписью сохранения оставлять его копию с превью и заметками. Меню сохранения возвращает копию как новое сохранение.</UIRethemedSaves_Settings_BackupsTip>
+  <UIRethemedSaves_Settings_BackupsKept>Сколько хранить копий</UIRethemedSaves_Settings_BackupsKept>
+  <UIRethemedSaves_Settings_BackupsKeptTip>Сколько резервных копий хранится у каждого сохранения. Сверх этого удаляется самая старая. При удалении сохранения удаляются и его копии.</UIRethemedSaves_Settings_BackupsKeptTip>
+  <UIRethemedSaves_Settings_RimSavesCard>RimSaves</UIRethemedSaves_Settings_RimSavesCard>
+  <UIRethemedSaves_Settings_RimSavesCount>Сохранений для копирования: {0}</UIRethemedSaves_Settings_RimSavesCount>
+  <UIRethemedSaves_Settings_RimSavesHint>В папке RimSaves ещё есть превью и заметки, которые этот мод не скопировал. Они появятся только после копирования.</UIRethemedSaves_Settings_RimSavesHint>
+  <UIRethemedSaves_Settings_CopyRimSaves>Скопировать из RimSaves</UIRethemedSaves_Settings_CopyRimSaves>
+  <UIRethemedSaves_Settings_CopyRimSavesTip>Снова спрашивает, копировать ли превью и заметки RimSaves в папку этого мода.</UIRethemedSaves_Settings_CopyRimSavesTip>
+  <UIRethemedSaves_Settings_QuicksavesCard>Быстрые сохранения</UIRethemedSaves_Settings_QuicksavesCard>
+  <UIRethemedSaves_Settings_QuicksavesHint>Одна клавиша сразу сохраняет, другая загружает самое новое быстрое сохранение в открытой категории.</UIRethemedSaves_Settings_QuicksavesHint>
+  <UIRethemedSaves_Settings_Keys>Клавиши быстрого сохранения</UIRethemedSaves_Settings_Keys>
+  <UIRethemedSaves_Settings_KeysTip>Первая клавиша — быстрое сохранение, вторая — быстрая загрузка.</UIRethemedSaves_Settings_KeysTip>
+  <UIRethemedSaves_Settings_KeysHomeEnd>Ctrl+Home и Ctrl+End</UIRethemedSaves_Settings_KeysHomeEnd>
+  <UIRethemedSaves_Settings_KeysF5F9>F5 и F9</UIRethemedSaves_Settings_KeysF5F9>
+  <UIRethemedSaves_Settings_KeysOff>Выкл.</UIRethemedSaves_Settings_KeysOff>
+  <UIRethemedSaves_Settings_Messages>Сообщение о сохранении</UIRethemedSaves_Settings_Messages>
+  <UIRethemedSaves_Settings_MessagesTip>Сообщать вверху экрана о быстром сохранении, как при сохранении из окна.</UIRethemedSaves_Settings_MessagesTip>
+  <UIRethemedSaves_Settings_Slots>Слоты быстрых сохранений</UIRethemedSaves_Settings_Slots>
+  <UIRethemedSaves_Settings_SlotsTip>Быстрые сохранения чередуются в нескольких слотах — Quicksave1, Quicksave2 и так далее, — поэтому хранятся несколько последних. Если выключено, каждое заменяет предыдущее.</UIRethemedSaves_Settings_SlotsTip>
+  <UIRethemedSaves_Settings_SlotCount>Слоты</UIRethemedSaves_Settings_SlotCount>
+  <UIRethemedSaves_Settings_SlotCountTip>Сколько быстрых сохранений хранится, прежде чем самое старое будет заменено.</UIRethemedSaves_Settings_SlotCountTip>
+  <UIRethemedSaves_Settings_UniqueQuicksaves>Хранить все быстрые сохранения</UIRethemedSaves_Settings_UniqueQuicksaves>
+  <UIRethemedSaves_Settings_UniqueQuicksavesTip>Каждое быстрое сохранение получает своё название, и ни одно не заменяется. Сохранения по событиям хранятся так же.</UIRethemedSaves_Settings_UniqueQuicksavesTip>
+  <UIRethemedSaves_Settings_SaveAndQuit>Сохранить и выйти</UIRethemedSaves_Settings_SaveAndQuit>
+  <UIRethemedSaves_Settings_SaveAndQuitTip>Кнопка рядом с «Сохранить», которая сохраняет и выходит. UI Rethemed - Главная панель может добавить такие и в меню игры.</UIRethemedSaves_Settings_SaveAndQuitTip>
+  <UIRethemedSaves_Settings_QuitToDesktop>На рабочий стол</UIRethemedSaves_Settings_QuitToDesktop>
+  <UIRethemedSaves_Settings_QuitToMainMenu>В главное меню</UIRethemedSaves_Settings_QuitToMainMenu>
+  <UIRethemedSaves_Settings_EventsCard>Сохранения по событиям</UIRethemedSaves_Settings_EventsCard>
+  <UIRethemedSaves_Settings_EventsHint>Быстрое сохранение в момент прихода письма о важном событии, чтобы было сохранение прямо перед ним.</UIRethemedSaves_Settings_EventsHint>
+  <UIRethemedSaves_Settings_BadEvents>Плохие события</UIRethemedSaves_Settings_BadEvents>
+  <UIRethemedSaves_Settings_BadEventsTip>Сохранять, когда приходит письмо о плохом событии, для каждого отмеченного в «Сохраняемых плохих событиях». Такие сохранения называются BadEvent.</UIRethemedSaves_Settings_BadEventsTip>
+  <UIRethemedSaves_Settings_BadKept>Хранить плохих</UIRethemedSaves_Settings_BadKept>
+  <UIRethemedSaves_Settings_GoodEvents>Хорошие события</UIRethemedSaves_Settings_GoodEvents>
+  <UIRethemedSaves_Settings_GoodEventsTip>Сохранять, когда приходит письмо о хорошем событии, для каждого отмеченного в «Сохраняемых хороших событиях». Такие сохранения называются GoodEvent.</UIRethemedSaves_Settings_GoodEventsTip>
+  <UIRethemedSaves_Settings_GoodKept>Хранить хороших</UIRethemedSaves_Settings_GoodKept>
+  <UIRethemedSaves_Settings_KeptTip>Сколько таких сохранений хранится в каждой категории. Сверх этого удаляется самое старое.</UIRethemedSaves_Settings_KeptTip>
+  <UIRethemedSaves_Settings_KeepAll>Все</UIRethemedSaves_Settings_KeepAll>
+  <UIRethemedSaves_Settings_EventNames>Называть по письму</UIRethemedSaves_Settings_EventNames>
+  <UIRethemedSaves_Settings_EventNamesTip>Добавлять заголовок письма к названию сохранения, чтобы было видно, от какого оно события.</UIRethemedSaves_Settings_EventNamesTip>
+  <UIRethemedSaves_Settings_EventGap>Минимальный промежуток</UIRethemedSaves_Settings_EventGap>
+  <UIRethemedSaves_Settings_EventGapTip>Наименьшее число секунд между двумя сохранениями по событиям одного рода, чтобы пачка писем дала одно сохранение.</UIRethemedSaves_Settings_EventGapTip>
+  <UIRethemedSaves_Settings_Seconds>{0} сек.</UIRethemedSaves_Settings_Seconds>
+  <UIRethemedSaves_Settings_BadListCard>Сохраняемые плохие события</UIRethemedSaves_Settings_BadListCard>
+  <UIRethemedSaves_Settings_BadListHint>Отметьте плохие события, при которых делается сохранение, или сразу целую группу. События других модов тоже здесь, некоторые — после того, как впервые произойдут.</UIRethemedSaves_Settings_BadListHint>
+  <UIRethemedSaves_Settings_BadListName>плохие события</UIRethemedSaves_Settings_BadListName>
+  <UIRethemedSaves_Settings_GoodListCard>Сохраняемые хорошие события</UIRethemedSaves_Settings_GoodListCard>
+  <UIRethemedSaves_Settings_GoodListHint>Отметьте хорошие события, при которых делается сохранение, или сразу целую группу. События других модов тоже здесь, некоторые — после того, как впервые произойдут.</UIRethemedSaves_Settings_GoodListHint>
+  <UIRethemedSaves_Settings_GoodListName>хорошие события</UIRethemedSaves_Settings_GoodListName>
+  <UIRethemedSaves_Settings_IncidentFrom>Происшествие, источник: {0}.</UIRethemedSaves_Settings_IncidentFrom>
+  <UIRethemedSaves_Settings_InteractionFrom>Взаимодействие, источник: {0}.</UIRethemedSaves_Settings_InteractionFrom>
+  <UIRethemedSaves_Settings_ModGroup>События из «{0}», не вошедшие в другие группы.</UIRethemedSaves_Settings_ModGroup>
+</LanguageData>

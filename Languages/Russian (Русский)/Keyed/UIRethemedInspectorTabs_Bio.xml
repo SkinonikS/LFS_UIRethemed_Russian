@@ -23,9 +23,6 @@
   <UIRethemedInspectorTabs_Bio_RowLevel>Уровень {0}</UIRethemedInspectorTabs_Bio_RowLevel>
   <UIRethemedInspectorTabs_Bio_NextLevel>Уровень {0}  ›  {1}</UIRethemedInspectorTabs_Bio_NextLevel>
   <UIRethemedInspectorTabs_Bio_MaxLevel>Уровень {0}  ·  макс.</UIRethemedInspectorTabs_Bio_MaxLevel>
-  <UIRethemedInspectorTabs_Bio_NoWork>Не делает: {0}</UIRethemedInspectorTabs_Bio_NoWork>
-
-  <!-- Добавлено 2026-12-08 -->
   <UIRethemedInspectorTabs_Bio_ClickToChangeTitle>Нажмите, чтобы изменить</UIRethemedInspectorTabs_Bio_ClickToChangeTitle>
   <UIRethemedInspectorTabs_Bio_Birthday>День рождения</UIRethemedInspectorTabs_Bio_Birthday>
   <UIRethemedInspectorTabs_Bio_BirthdayIn>День рождения через {0}</UIRethemedInspectorTabs_Bio_BirthdayIn>
@@ -36,4 +33,6 @@
   <UIRethemedInspectorTabs_Bio_BornOn>{0} {1}, {2}</UIRethemedInspectorTabs_Bio_BornOn>
   <UIRethemedInspectorTabs_Bio_Kill>Убийств: {0}</UIRethemedInspectorTabs_Bio_Kill>
   <UIRethemedInspectorTabs_Bio_Kills>Убийств: {0}</UIRethemedInspectorTabs_Bio_Kills>
+  <UIRethemedInspectorTabs_Bio_FoldSkills>Свернуть все поднавыки</UIRethemedInspectorTabs_Bio_FoldSkills>
+  <UIRethemedInspectorTabs_Bio_OpenSkills>Раскрыть все поднавыки</UIRethemedInspectorTabs_Bio_OpenSkills>
 </LanguageData>

@@ -1,20 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <UIRethemedHistory_ModName>UI Rethemed - История</UIRethemedHistory_ModName>
-  <UIRethemedHistory_OpenSettings>Настройки</UIRethemedHistory_OpenSettings>
-  <UIRethemedHistory_TabFailed>UI Rethemed - История: ошибка при отрисовке вкладки «История», поэтому до перезапуска игры показывается стандартная вкладка. Проблема: {0}</UIRethemedHistory_TabFailed>
-
-  <UIRethemedHistory_Settings_Parts>Части</UIRethemedHistory_Settings_Parts>
   <UIRethemedHistory_Settings_HistoryTab>Вкладка «История»</UIRethemedHistory_Settings_HistoryTab>
   <UIRethemedHistory_Settings_HistoryTabTip>Заменяет вкладку «История» большим оформленным окном: графики с масштабированием, разбивка того, где находится ваше богатство, архив с фильтрами и предпросмотром, статистика с залом славы и вехами колонии. Снимите галочку, чтобы вернуть стандартное окно.</UIRethemedHistory_Settings_HistoryTabTip>
   <UIRethemedHistory_Settings_GraphEvents>Вехи на графиках</UIRethemedHistory_Settings_GraphEvents>
   <UIRethemedHistory_Settings_GraphEventsTip>Отмечает вехи колонии (первый набег, смерть поселенца, запуск корабля, ...) маленькими флажками внизу графиков. Наведите на флажок, чтобы узнать, что случилось.</UIRethemedHistory_Settings_GraphEventsTip>
-  <UIRethemedHistory_Settings_Style>Стиль</UIRethemedHistory_Settings_Style>
-  <UIRethemedHistory_Settings_Animations>Анимации</UIRethemedHistory_Settings_Animations>
-  <UIRethemedHistory_Settings_AnimationsTip>Подсветка при наведении плавно появляется и исчезает, при открытии вкладки по заголовку пробегает акцентная линия, а узоры из шестиугольников медленно плывут. Снимите галочку, чтобы всё было неподвижно.</UIRethemedHistory_Settings_AnimationsTip>
-  <UIRethemedHistory_Settings_SettingsGear>Шестерёнка настроек в заголовках</UIRethemedHistory_Settings_SettingsGear>
-  <UIRethemedHistory_Settings_SettingsGearTip>Показывать рядом с кнопкой закрытия шестерёнку, открывающую эти настройки.</UIRethemedHistory_Settings_SettingsGearTip>
-
   <UIRethemedHistory_Title>История</UIRethemedHistory_Title>
   <UIRethemedHistory_Page_Graphs>Графики</UIRethemedHistory_Page_Graphs>
   <UIRethemedHistory_Page_GraphsTip>Как со временем менялись богатство, население и настроение колонии, а также любые графики из модов.</UIRethemedHistory_Page_GraphsTip>
@@ -34,14 +24,12 @@
   <UIRethemedHistory_Sum_ColonistsTip>Живые свободные поселенцы на всех картах и в пути.</UIRethemedHistory_Sum_ColonistsTip>
   <UIRethemedHistory_Sum_Days>Дней выживания</UIRethemedHistory_Sum_Days>
   <UIRethemedHistory_Sum_DaysTip>Дней с прибытия колонии.</UIRethemedHistory_Sum_DaysTip>
-
   <UIRethemedHistory_Silver>{0} серебра</UIRethemedHistory_Silver>
   <UIRethemedHistory_SearchFound>Найдено: {0}</UIRethemedHistory_SearchFound>
   <UIRethemedHistory_NothingFound>Ничего не найдено.</UIRethemedHistory_NothingFound>
   <UIRethemedHistory_Filters>Фильтры</UIRethemedHistory_Filters>
   <UIRethemedHistory_Reset>Сбросить</UIRethemedHistory_Reset>
   <UIRethemedHistory_ResetTip>Очистить поиск и все фильтры.</UIRethemedHistory_ResetTip>
-
   <UIRethemedHistory_Graphs>Графики</UIRethemedHistory_Graphs>
   <UIRethemedHistory_NoGraphs>Игра ещё не записала ни одного графика.</UIRethemedHistory_NoGraphs>
   <UIRethemedHistory_GraphRowTip>Щёлкните, чтобы показать этот график.</UIRethemedHistory_GraphRowTip>
@@ -63,7 +51,6 @@
   <UIRethemedHistory_Col_Low>Минимум</UIRethemedHistory_Col_Low>
   <UIRethemedHistory_Col_High>Максимум</UIRethemedHistory_Col_High>
   <UIRethemedHistory_Col_Change>Изменение</UIRethemedHistory_Col_Change>
-
   <UIRethemedHistory_NoHomeMap>Нет домашней карты, богатство которой можно посчитать.</UIRethemedHistory_NoHomeMap>
   <UIRethemedHistory_PickMapTip>Показать богатство этой карты.</UIRethemedHistory_PickMapTip>
   <UIRethemedHistory_TotalWealth>Богатство на этой карте</UIRethemedHistory_TotalWealth>
@@ -132,7 +119,6 @@
   <UIRethemedHistory_Group_Animals>Животные</UIRethemedHistory_Group_Animals>
   <UIRethemedHistory_Group_Mechs>Механоиды</UIRethemedHistory_Group_Mechs>
   <UIRethemedHistory_Group_OtherCreatures>Прочие существа</UIRethemedHistory_Group_OtherCreatures>
-
   <UIRethemedHistory_Show>Показывать</UIRethemedHistory_Show>
   <UIRethemedHistory_Letters>Письма</UIRethemedHistory_Letters>
   <UIRethemedHistory_LettersTip>Письма, приходившие в правой части экрана: набеги, гости, задания, смерти и тому подобное.</UIRethemedHistory_LettersTip>
@@ -167,7 +153,6 @@
   <UIRethemedHistory_JumpTo>Посмотреть</UIRethemedHistory_JumpTo>
   <UIRethemedHistory_JumpToTip>Перейти к тому, о чём это, и выделить. ПКМ в списке делает то же самое.</UIRethemedHistory_JumpToTip>
   <UIRethemedHistory_CantJumpTip>Того, о чём это, больше нет.</UIRethemedHistory_CantJumpTip>
-
   <UIRethemedHistory_Card_Colony>Колония</UIRethemedHistory_Card_Colony>
   <UIRethemedHistory_Card_Wealth>Богатство на этой карте</UIRethemedHistory_Card_Wealth>
   <UIRethemedHistory_Card_Threats>Угрозы</UIRethemedHistory_Card_Threats>
@@ -184,8 +169,6 @@
   <UIRethemedHistory_RecordDead>Погиб.</UIRethemedHistory_RecordDead>
   <UIRethemedHistory_Milestones>Вехи</UIRethemedHistory_Milestones>
   <UIRethemedHistory_NoMilestones>Вех пока нет.</UIRethemedHistory_NoMilestones>
-
-  <!-- Добавлено 2026-12-08 -->
   <UIRethemedHistory_TabPart>Вкладка «История»</UIRethemedHistory_TabPart>
   <UIRethemedHistory_Settings_Graphs>Графики</UIRethemedHistory_Settings_Graphs>
   <UIRethemedHistory_Settings_MilestonesShown>Вехи показаны</UIRethemedHistory_Settings_MilestonesShown>
@@ -299,4 +282,50 @@
   <UIRethemedHistory_Fate_Fighting>Ещё сражается</UIRethemedHistory_Fate_Fighting>
   <UIRethemedHistory_AttackerTip>{0} ({1}): {2}.</UIRethemedHistory_AttackerTip>
   <UIRethemedHistory_AttackerByTip>{0} ({1}): {2} — {3}.</UIRethemedHistory_AttackerByTip>
+  <UIRethemedHistory_Page_Work>Работа</UIRethemedHistory_Page_Work>
+  <UIRethemedHistory_Page_WorkTip>Как каждый поселенец проводит время, час за часом: работа, сон, отдых, еда и безделье — за день, неделю, квадрум или год.</UIRethemedHistory_Page_WorkTip>
+  <UIRethemedHistory_Work_Colonists>Поселенцы</UIRethemedHistory_Work_Colonists>
+  <UIRethemedHistory_Work_NoColonists>Поселенцев нет.</UIRethemedHistory_Work_NoColonists>
+  <UIRethemedHistory_Work_Range_Today>Сегодня</UIRethemedHistory_Work_Range_Today>
+  <UIRethemedHistory_Work_Range_TodayTip>Один день, час за часом.</UIRethemedHistory_Work_Range_TodayTip>
+  <UIRethemedHistory_Work_Range_Week>Неделя</UIRethemedHistory_Work_Range_Week>
+  <UIRethemedHistory_Work_Range_WeekTip>Пять дней, треть квадрума, как их делит календарь. По полосе на каждый день.</UIRethemedHistory_Work_Range_WeekTip>
+  <UIRethemedHistory_Work_Range_Quadrum>Квадрум</UIRethemedHistory_Work_Range_Quadrum>
+  <UIRethemedHistory_Work_Range_QuadrumTip>Пятнадцать дней квадрума, по полосе на каждый.</UIRethemedHistory_Work_Range_QuadrumTip>
+  <UIRethemedHistory_Work_Range_Year>Год</UIRethemedHistory_Work_Range_Year>
+  <UIRethemedHistory_Work_Range_YearTip>Шестьдесят дней года, по полосе на каждый.</UIRethemedHistory_Work_Range_YearTip>
+  <UIRethemedHistory_Work_Range_AllTime>Всё время</UIRethemedHistory_Work_Range_AllTime>
+  <UIRethemedHistory_Work_Range_AllTimeTip>Все часы, записанные с тех пор, как мод впервые увидел поселенца, в сумме. Часы по дням хранятся год.</UIRethemedHistory_Work_Range_AllTimeTip>
+  <UIRethemedHistory_Work_Today>Сегодня</UIRethemedHistory_Work_Today>
+  <UIRethemedHistory_Work_Yesterday>Вчера</UIRethemedHistory_Work_Yesterday>
+  <UIRethemedHistory_Work_WeekOf>Неделя {0}, {1} {2}</UIRethemedHistory_Work_WeekOf>
+  <UIRethemedHistory_Work_QuadrumOf>{0} {1}</UIRethemedHistory_Work_QuadrumOf>
+  <UIRethemedHistory_Work_Since>С {0}</UIRethemedHistory_Work_Since>
+  <UIRethemedHistory_Work_DayLabel>{0} {1}</UIRethemedHistory_Work_DayLabel>
+  <UIRethemedHistory_Work_Note>{0}, записано: {1}</UIRethemedHistory_Work_Note>
+  <UIRethemedHistory_Work_Earlier>Раньше</UIRethemedHistory_Work_Earlier>
+  <UIRethemedHistory_Work_NothingEarlier>До этого ничего не записано.</UIRethemedHistory_Work_NothingEarlier>
+  <UIRethemedHistory_Work_Later>Позже</UIRethemedHistory_Work_Later>
+  <UIRethemedHistory_Work_BackToNow>Вернуться к сейчас</UIRethemedHistory_Work_BackToNow>
+  <UIRethemedHistory_Work_HourTip>{0} — бо́льшую часть часа.</UIRethemedHistory_Work_HourTip>
+  <UIRethemedHistory_Work_ToCome>Ещё впереди.</UIRethemedHistory_Work_ToCome>
+  <UIRethemedHistory_Work_NothingKept>Ничего не записано.</UIRethemedHistory_Work_NothingKept>
+  <UIRethemedHistory_Work_TimeSpent>Затраченное время</UIRethemedHistory_Work_TimeSpent>
+  <UIRethemedHistory_Work_Recorded>записано</UIRethemedHistory_Work_Recorded>
+  <UIRethemedHistory_Work_TotalTip>Записано: {0}. Дорога к работе считается её частью.</UIRethemedHistory_Work_TotalTip>
+  <UIRethemedHistory_Work_PartTip>{0}, {1} записанного времени.</UIRethemedHistory_Work_PartTip>
+  <UIRethemedHistory_Work_PerDay>Около {0} в день.</UIRethemedHistory_Work_PerDay>
+  <UIRethemedHistory_Work_NothingYet>Пока ничего не записано. С этого момента занятия отмечаются десять раз в час.</UIRethemedHistory_Work_NothingYet>
+  <UIRethemedHistory_Work_NothingHere>За это время ничего не записано.</UIRethemedHistory_Work_NothingHere>
+  <UIRethemedHistory_Work_ClickToOpen>Нажмите, чтобы открыть этот день.</UIRethemedHistory_Work_ClickToOpen>
+  <UIRethemedHistory_Work_Activities>Занятия</UIRethemedHistory_Work_Activities>
+  <UIRethemedHistory_Work_ActivityTip>{0}, {1} времени за «{2}».</UIRethemedHistory_Work_ActivityTip>
+  <UIRethemedHistory_Work_Sleeping>Сон</UIRethemedHistory_Work_Sleeping>
+  <UIRethemedHistory_Work_SleepingRough>Сон на земле</UIRethemedHistory_Work_SleepingRough>
+  <UIRethemedHistory_Work_Skills>Навыки в деле</UIRethemedHistory_Work_Skills>
+  <UIRethemedHistory_Work_NoSkills>Опыт не получен.</UIRethemedHistory_Work_NoSkills>
+  <UIRethemedHistory_Work_Xp>+{0} опыта</UIRethemedHistory_Work_Xp>
+  <UIRethemedHistory_Work_SkillTip>Получено опыта: {0}. Сейчас уровень {1}.</UIRethemedHistory_Work_SkillTip>
+  <UIRethemedHistory_Work_LevelGained>Получен уровень.</UIRethemedHistory_Work_LevelGained>
+  <UIRethemedHistory_Work_LevelsGained>Получено уровней: {0}.</UIRethemedHistory_Work_LevelsGained>
 </LanguageData>

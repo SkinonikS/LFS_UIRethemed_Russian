@@ -64,8 +64,6 @@
   <UIRethemedInspectorTabs_Health_Work>Работа</UIRethemedInspectorTabs_Health_Work>
   <UIRethemedInspectorTabs_Health_Skills>Навыки</UIRethemedInspectorTabs_Health_Skills>
   <UIRethemedInspectorTabs_Health_ClickToQueue>Нажмите, чтобы поставить операцию в очередь.</UIRethemedInspectorTabs_Health_ClickToQueue>
-
-  <!-- Добавлено 2026-12-08 -->
   <UIRethemedInspectorTabs_Health_Compact>Компактные состояния</UIRethemedInspectorTabs_Health_Compact>
   <UIRethemedInspectorTabs_Health_CompactTip>Название каждой части тела стоит в столбце рядом с её состояниями, без заголовка над ними, поэтому до прокрутки помещается больше.</UIRethemedInspectorTabs_Health_CompactTip>
   <UIRethemedInspectorTabs_Health_HoverUnfold>Раскрывать при наведении</UIRethemedInspectorTabs_Health_HoverUnfold>
@@ -78,8 +76,6 @@
   <UIRethemedInspectorTabs_Health_PartHealthNumbersTip>Заголовок каждой части тела в списке состояний показывает её здоровье числами, например 14 / 27. Снимите галочку, чтобы убрать их; в карточке части они останутся.</UIRethemedInspectorTabs_Health_PartHealthNumbersTip>
   <UIRethemedInspectorTabs_Health_FoldAll>Свернуть все части</UIRethemedInspectorTabs_Health_FoldAll>
   <UIRethemedInspectorTabs_Health_OpenAll>Раскрыть все части</UIRethemedInspectorTabs_Health_OpenAll>
-  <UIRethemedInspectorTabs_Health_ConditionCount>Состояний: {0}</UIRethemedInspectorTabs_Health_ConditionCount>
-  <UIRethemedInspectorTabs_Health_ConditionCountOne>1 состояние</UIRethemedInspectorTabs_Health_ConditionCountOne>
   <UIRethemedInspectorTabs_Health_Effects>Эффекты</UIRethemedInspectorTabs_Health_Effects>
   <UIRethemedInspectorTabs_Health_Permanent>навсегда</UIRethemedInspectorTabs_Health_Permanent>
   <UIRethemedInspectorTabs_Health_MedicineDefaultsTip>Задать медикаменты, которые каждый вид пешек получает по умолчанию.</UIRethemedInspectorTabs_Health_MedicineDefaultsTip>
@@ -141,4 +137,14 @@
   <UIRethemedInspectorTabs_Health_PawnValue>Рыночная стоимость: {0}</UIRethemedInspectorTabs_Health_PawnValue>
   <UIRethemedInspectorTabs_Health_PartValue>От части</UIRethemedInspectorTabs_Health_PartValue>
   <UIRethemedInspectorTabs_Health_PawnValueNote>Собственная цена части. Влияние операции на здоровье и способности тоже меняет цену.</UIRethemedInspectorTabs_Health_PawnValueNote>
+  <UIRethemedInspectorTabs_Health_PartIcons>Значки частей тела</UIRethemedInspectorTabs_Health_PartIcons>
+  <UIRethemedInspectorTabs_Health_PartIconsTip>Каждая часть тела начинается со значка на квадрате цвета её здоровья. Снимите галочку, чтобы части начинались с названий.</UIRethemedInspectorTabs_Health_PartIconsTip>
+  <UIRethemedInspectorTabs_Health_GroupScars>Группировать шрамы</UIRethemedInspectorTabs_Health_GroupScars>
+  <UIRethemedInspectorTabs_Health_GroupScarsTip>Старые шрамы части тела занимают одну строку, а все они перечислены на её карточке. У новых ран остаются свои строки.</UIRethemedInspectorTabs_Health_GroupScarsTip>
+  <UIRethemedInspectorTabs_Health_Scars>Шрамы</UIRethemedInspectorTabs_Health_Scars>
+  <UIRethemedInspectorTabs_Health_WarningsOnTop>Предупреждения сверху</UIRethemedInspectorTabs_Health_WarningsOnTop>
+  <UIRethemedInspectorTabs_Health_WarningsOnTopTip>Красные полосы кровотечения и других смертельных состояний стоят над состояниями. Снимите галочку, чтобы они были под ними.</UIRethemedInspectorTabs_Health_WarningsOnTopTip>
+  <UIRethemedInspectorTabs_Health_DeathWarnings>Предупреждения о смерти</UIRethemedInspectorTabs_Health_DeathWarnings>
+  <UIRethemedInspectorTabs_Health_DeathWarningsHint>Для каждого состояния показывается красная полоса, пока оно ведёт к смерти, если ничего не изменится.</UIRethemedInspectorTabs_Health_DeathWarningsHint>
+  <UIRethemedInspectorTabs_Health_RisingAssumption>Если продолжит расти так же быстро, как в последнее время.</UIRethemedInspectorTabs_Health_RisingAssumption>
 </LanguageData>

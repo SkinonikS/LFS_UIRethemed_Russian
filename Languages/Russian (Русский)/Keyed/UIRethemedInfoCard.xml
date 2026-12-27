@@ -340,4 +340,6 @@
   <UIRethemedInfoCard_Settings_SectionsTip>Вкладка слева от карточки: все категории её параметров с количеством, чтобы показать одну. Стрелка сворачивает её в полоску. Настройки размера карточки оставляют для неё место.</UIRethemedInfoCard_Settings_SectionsTip>
   <UIRethemedInfoCard_Settings_Recent>Недавние рядом с карточкой</UIRethemedInfoCard_Settings_Recent>
   <UIRethemedInfoCard_Settings_RecentTip>Вкладка справа от карточки: последние 32 открытые в этой игре карточки, чтобы открыть снова. Стрелка сворачивает её в полоску. Настройки размера карточки оставляют для неё место.</UIRethemedInfoCard_Settings_RecentTip>
+  <UIRethemedInfoCard_Settings_CompactTabs>Компактные боковые вкладки</UIRethemedInfoCard_Settings_CompactTabs>
+  <UIRethemedInfoCard_Settings_CompactTabsTip>Вкладки по бокам карточки короче самой карточки.\n\nЕсли выключено, они идут на всю её высоту под заголовком.</UIRethemedInfoCard_Settings_CompactTabsTip>
 </LanguageData>

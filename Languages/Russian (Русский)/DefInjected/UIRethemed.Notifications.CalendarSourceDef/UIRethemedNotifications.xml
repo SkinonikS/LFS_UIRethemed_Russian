@@ -18,4 +18,8 @@
   <UIRethemedNotifications_Places.description>Места на карте мира, у которых истекает время: исчезающие объекты и последствия посещения, например набеги по вашему следу.</UIRethemedNotifications_Places.description>
   <UIRethemedNotifications_Cooldowns.label>перезарядка</UIRethemedNotifications_Cooldowns.label>
   <UIRethemedNotifications_Cooldowns.description>Когда королевские разрешения и гравикорабль снова можно использовать.</UIRethemedNotifications_Cooldowns.description>
+  <UIRethemedNotifications_AnimalBirths.label>рождение животных</UIRethemedNotifications_AnimalBirths.label>
+  <UIRethemedNotifications_AnimalBirths.description>Когда родятся детёныши ваших животных. Срок сдвигается в зависимости от того, насколько сыта мать.</UIRethemedNotifications_AnimalBirths.description>
+  <UIRethemedPlants_Harvests.label>урожай</UIRethemedPlants_Harvests.label>
+  <UIRethemedPlants_Harvests.description>Когда можно будет собирать урожай в каждой зоне выращивания и комнате с гидропоникой.</UIRethemedPlants_Harvests.description>
 </LanguageData>

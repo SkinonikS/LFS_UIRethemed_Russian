@@ -565,4 +565,14 @@
   <UIRethemedColonistPortrait_Settings_ResetLayoutTip>Возвращает раскладку к исходной.</UIRethemedColonistPortrait_Settings_ResetLayoutTip>
   <UIRethemedColonistPortrait_Settings_LayoutAtDefault>Нечего сбрасывать.</UIRethemedColonistPortrait_Settings_LayoutAtDefault>
   <UIRethemedColonistPortrait_Settings_ResetLayoutConfirm>Сбросить раскладку?</UIRethemedColonistPortrait_Settings_ResetLayoutConfirm>
+  <UIRethemedColonistPortrait_Tip_EmptyMap_Click>Здесь нет никого с панели. Нажмите, чтобы перейти туда. Правый клик — прочее.</UIRethemedColonistPortrait_Tip_EmptyMap_Click>
+  <UIRethemedColonistPortrait_Tip_EmptyMap_Here>Здесь нет никого с панели. Правый клик — прочее.</UIRethemedColonistPortrait_Tip_EmptyMap_Here>
+  <UIRethemedColonistPortrait_NameIcon>Значок на портретах</UIRethemedColonistPortrait_NameIcon>
+  <UIRethemedColonistPortrait_NameIconOff>Значок на портретах: выкл.</UIRethemedColonistPortrait_NameIconOff>
+  <UIRethemedColonistPortrait_NameIconTip>Показывает значок этой группы над портретами её поселенцев. Если выключено, остаётся только её квадрат.</UIRethemedColonistPortrait_NameIconTip>
+  <UIRethemedColonistPortrait_NameIconNeedsSetting>Требуются включённые «Значки групп» в настройках панели.</UIRethemedColonistPortrait_NameIconNeedsSetting>
+  <UIRethemedColonistPortrait_Settings_RowAlign>Выравнивание ряда</UIRethemedColonistPortrait_Settings_RowAlign>
+  <UIRethemedColonistPortrait_Settings_RowAlignTip>Где стоят портреты в неполном ряду.</UIRethemedColonistPortrait_Settings_RowAlignTip>
+  <UIRethemedColonistPortrait_Settings_GroupNameIcons>Значки групп</UIRethemedColonistPortrait_Settings_GroupNameIcons>
+  <UIRethemedColonistPortrait_Settings_GroupNameIconsTip>Показывает значок группы без рамки над портретами её поселенцев. У каждой группы его можно скрыть через её меню по правому клику.</UIRethemedColonistPortrait_Settings_GroupNameIconsTip>
 </LanguageData>

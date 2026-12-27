@@ -12,7 +12,6 @@
   <UIRethemedInspectorTabs_Gear_OutOf>{0} / {1}</UIRethemedInspectorTabs_Gear_OutOf>
   <UIRethemedInspectorTabs_Gear_ClickForOptions>Нажмите для действий</UIRethemedInspectorTabs_Gear_ClickForOptions>
   <UIRethemedInspectorTabs_Gear_RightClickForOptions>Правый клик для действий</UIRethemedInspectorTabs_Gear_RightClickForOptions>
-
   <UIRethemedInspectorTabs_Gear_Card_AlsoCovers>Также занимает слот «{0}»</UIRethemedInspectorTabs_Gear_Card_AlsoCovers>
   <UIRethemedInspectorTabs_Gear_Card_Protection>Защита</UIRethemedInspectorTabs_Gear_Card_Protection>
   <UIRethemedInspectorTabs_Gear_Card_WornOn>Носится на</UIRethemedInspectorTabs_Gear_Card_WornOn>
@@ -60,7 +59,6 @@
   <UIRethemedInspectorTabs_Gear_Card_LoadedAmmo>Заряжено</UIRethemedInspectorTabs_Gear_Card_LoadedAmmo>
   <UIRethemedInspectorTabs_Gear_Card_Magazine>Магазин</UIRethemedInspectorTabs_Gear_Card_Magazine>
   <UIRethemedInspectorTabs_Gear_Card_SpareAmmo>Запасные патроны</UIRethemedInspectorTabs_Gear_Card_SpareAmmo>
-
   <UIRethemedInspectorTabs_Gear_Status_Locked>Закреплено</UIRethemedInspectorTabs_Gear_Status_Locked>
   <UIRethemedInspectorTabs_Gear_Status_Lodger>Снаряжение задания</UIRethemedInspectorTabs_Gear_Status_Lodger>
   <UIRethemedInspectorTabs_Gear_Status_Forced>Принудительно</UIRethemedInspectorTabs_Gear_Status_Forced>
@@ -111,8 +109,6 @@
   <UIRethemedInspectorTabs_Gear_StockFewer>Держать на одну меньше</UIRethemedInspectorTabs_Gear_StockFewer>
   <UIRethemedInspectorTabs_Gear_StockCopy>Скопировать эти настройки</UIRethemedInspectorTabs_Gear_StockCopy>
   <UIRethemedInspectorTabs_Gear_StockNothingCopied>Скопируйте настройки другого поселенца, чтобы вставить их сюда</UIRethemedInspectorTabs_Gear_StockNothingCopied>
-
-  <!-- Добавлено 2026-12-08 -->
   <UIRethemedInspectorTabs_Gear_DragOrRightClick>Нажмите или перетащите, чтобы переместить · правый клик — меню</UIRethemedInspectorTabs_Gear_DragOrRightClick>
   <UIRethemedInspectorTabs_Gear_Drag_Wear>Надеть</UIRethemedInspectorTabs_Gear_Drag_Wear>
   <UIRethemedInspectorTabs_Gear_Drag_Wield>Экипировать</UIRethemedInspectorTabs_Gear_Drag_Wield>
@@ -167,4 +163,6 @@
   <UIRethemedInspectorTabs_Gear_SlotMenu_NoSkill>Пока ни у одного поселенца нет навыка, чтобы это изготовить</UIRethemedInspectorTabs_Gear_SlotMenu_NoSkill>
   <UIRethemedInspectorTabs_Gear_SlotMenu_BenchFull>{0}: заказов больше не принять</UIRethemedInspectorTabs_Gear_SlotMenu_BenchFull>
   <UIRethemedInspectorTabs_Gear_SlotMenu_BillAdded>Добавлен заказ на {0}: {1}</UIRethemedInspectorTabs_Gear_SlotMenu_BillAdded>
+  <UIRethemedInspectorTabs_Gear_StripItem>Снять это</UIRethemedInspectorTabs_Gear_StripItem>
+  <UIRethemedInspectorTabs_Gear_StripItemCancel>Не снимать это</UIRethemedInspectorTabs_Gear_StripItemCancel>
 </LanguageData>

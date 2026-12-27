@@ -25,13 +25,13 @@
   <UIRethemedCore_NewAreaTip>Добавить пустую зону, готовую к рисованию на карте.</UIRethemedCore_NewAreaTip>
   <UIRethemedCore_NoAreas>Зон пока нет. Создайте зону кнопкой «Новая зона».</UIRethemedCore_NoAreas>
   <UIRethemedCore_OpenSettings>Настройки</UIRethemedCore_OpenSettings>
-  <UIRethemedCore_PartFailed>В «{0}» произошла ошибка; до перезапуска игры используется стандартный интерфейс: {1}</UIRethemedCore_PartFailed>
+  <UIRethemedCore_PartFailed>В «{0}» произошла ошибка, и вернулся стандартный интерфейс игры. Перезагрузите эту часть в настройках UI Rethemed - Ядро: {1}</UIRethemedCore_PartFailed>
   <UIRethemedCore_Pin>Закрепить</UIRethemedCore_Pin>
   <UIRethemedCore_PinTip>Закреплённые остаются вверху списка.</UIRethemedCore_PinTip>
   <UIRethemedCore_ResetView>Сбросить вид</UIRethemedCore_ResetView>
   <UIRethemedCore_ResetViewTip>Вернуть к исходному виду, вписав в панель.</UIRethemedCore_ResetViewTip>
   <UIRethemedCore_Settings_Animations>Анимации</UIRethemedCore_Settings_Animations>
-  <UIRethemedCore_Settings_AnimationsTip>Затухание при наведении, движение сот и линия в заголовке — во всех модах UI Rethemed, построенных на этом.</UIRethemedCore_Settings_AnimationsTip>
+  <UIRethemedCore_Settings_AnimationsTip>Затухание при наведении, появление и исчезновение окон, движение узора и линия в заголовке — во всех модах UI Rethemed, построенных на этом. Если выключено, всё неподвижно и появляется сразу. Как движется узор, задаётся в разделе «Узор».</UIRethemedCore_Settings_AnimationsTip>
   <UIRethemedCore_Settings_CentreColumnTip>Какую часть ширины окна занимает столбец «{0}». Столбцы по бокам от него сжимаются или растягиваются на одинаковую величину, чтобы компенсировать разницу.</UIRethemedCore_Settings_CentreColumnTip>
   <UIRethemedCore_Settings_Column>{0}: {1}</UIRethemedCore_Settings_Column>
   <UIRethemedCore_Settings_Columns>Ширина столбцов</UIRethemedCore_Settings_Columns>
@@ -136,7 +136,7 @@
   <UIRethemedCore_ResetPulseSpeedNone>Пульсация уже обычной скорости.</UIRethemedCore_ResetPulseSpeedNone>
   <UIRethemedCore_ResetPulseSpeedConfirm>Вернуть пульсации обычную скорость?</UIRethemedCore_ResetPulseSpeedConfirm>
   <UIRethemedCore_Settings_Colours>Цвета</UIRethemedCore_Settings_Colours>
-  <UIRethemedCore_Settings_ColoursHint>Начните с набора, затем перевыберите любой цвет. Текст на акценте следует за ним.</UIRethemedCore_Settings_ColoursHint>
+  <UIRethemedCore_Settings_ColoursHint>Любой цвет можно выбрать заново. Набор слева задаёт все сразу. Текст на акценте следует за ним.</UIRethemedCore_Settings_ColoursHint>
   <UIRethemedCore_Settings_OnlyOnCore>Это меняет все моды UI Rethemed, построенные на Ядре. Моды серии, ещё не перешедшие на него, сохраняют собственный вид темы, пока не перейдут.</UIRethemedCore_Settings_OnlyOnCore>
   <UIRethemedCore_Settings_Overridden>{0} пока показывает собственный вид. Выбранное здесь сохранится и появится, когда он перестанет.</UIRethemedCore_Settings_Overridden>
   <UIRethemedCore_Settings_OverriddenSomeone>Другой мод пока показывает собственный вид. Выбранное здесь сохранится и появится, когда он перестанет.</UIRethemedCore_Settings_OverriddenSomeone>
@@ -178,7 +178,6 @@
   <UIRethemedCore_Settings_BackgroundScale>Размер</UIRethemedCore_Settings_BackgroundScale>
   <UIRethemedCore_Settings_BackgroundScaleTip>Насколько крупно рисуется узор на фонах — от половины обычного размера до двойного.</UIRethemedCore_Settings_BackgroundScaleTip>
   <UIRethemedCore_Settings_Preset>Набор</UIRethemedCore_Settings_Preset>
-  <UIRethemedCore_Settings_PresetTip>Набор цветов для начала. Заменяет цвета ниже, которые потом можно перевыбрать по одному.</UIRethemedCore_Settings_PresetTip>
   <UIRethemedCore_Settings_ModButtons>Кнопки других модов в окнах настроек</UIRethemedCore_Settings_ModButtons>
   <UIRethemedCore_Settings_ModButtonsTip>Кнопки, которые другие моды рисуют в оформленном окне настроек, например Export and Import Mod Settings, переносятся к кнопке закрытия и рисуются как есть. Снимите галочку, чтобы оставить их там, где их рисуют моды.</UIRethemedCore_Settings_ModButtonsTip>
   <UIRethemedCore_Settings_TwoColumnsTip>Как ширина окна делится между «{0}» и «{1}». Вместе всегда 100%.</UIRethemedCore_Settings_TwoColumnsTip>
@@ -340,4 +339,78 @@
   <UIRethemedCore_Settings_EffectsAllTip>Показывать эффекты ниже везде, где их размещают моды. Если выключено, ни один не рисуется.</UIRethemedCore_Settings_EffectsAllTip>
   <UIRethemedCore_Settings_EffectTip>{0}\n\nПри выключенных анимациях неподвижен. Если выключен, не рисуется вовсе.</UIRethemedCore_Settings_EffectTip>
   <UIRethemedCore_Settings_EffectBroken>{0}\n\nПроизошла ошибка, поэтому эффект выключен до перезапуска игры.</UIRethemedCore_Settings_EffectBroken>
+  <UIRethemedCore_FilterEmpty>Здесь нечего разрешить.</UIRethemedCore_FilterEmpty>
+  <UIRethemedCore_FilterNoMatch>Ничего не найдено.</UIRethemedCore_FilterNoMatch>
+  <UIRethemedCore_FilterNarrowedEmpty>Ничего не подходит под выбранные фильтры.</UIRethemedCore_FilterNarrowedEmpty>
+  <UIRethemedCore_FilterClearAllTip>Ничего не разрешать.</UIRethemedCore_FilterClearAllTip>
+  <UIRethemedCore_FilterAllowAllTip>Разрешить всё перечисленное.</UIRethemedCore_FilterAllowAllTip>
+  <UIRethemedCore_FilterHitPoints>Прочность</UIRethemedCore_FilterHitPoints>
+  <UIRethemedCore_FilterHitPointsTip>Только вещи с таким остатком прочности.</UIRethemedCore_FilterHitPointsTip>
+  <UIRethemedCore_FilterQualityTip>Только вещи этих уровней качества.</UIRethemedCore_FilterQualityTip>
+  <UIRethemedCore_FilterMentalBreak>Шанс нервного срыва</UIRethemedCore_FilterMentalBreak>
+  <UIRethemedCore_FilterMentalBreakTip>Только книги с таким шансом нервного срыва.</UIRethemedCore_FilterMentalBreakTip>
+  <UIRethemedCore_FilterRange>от {0} до {1}</UIRethemedCore_FilterRange>
+  <UIRethemedCore_FilterOnMap>В колонии есть: {0}.</UIRethemedCore_FilterOnMap>
+  <UIRethemedCore_FilterOnly>Только: {0}</UIRethemedCore_FilterOnly>
+  <UIRethemedCore_FilterShowAll>Показать всё</UIRethemedCore_FilterShowAll>
+  <UIRethemedCore_FilterShowAllTip>Снова показывает весь список.</UIRethemedCore_FilterShowAllTip>
+  <UIRethemedCore_FilterConditions>Параметры разрешений</UIRethemedCore_FilterConditions>
+  <UIRethemedCore_FilterConditionsTip>Признаки для всего списка, например гнилое или горючее. Левый клик сворачивает их. Галочка задаёт все сразу.</UIRethemedCore_FilterConditionsTip>
+  <UIRethemedCore_FilterConditionsOn>Включено {0} из {1}</UIRethemedCore_FilterConditionsOn>
+  <UIRethemedCore_PresetLookConfirm>Использовать набор «{0}»? Ваши собственные цвета, узор и углы будут заменены.</UIRethemedCore_PresetLookConfirm>
+  <UIRethemedCore_PresetPattern>Использует узор «{0}».</UIRethemedCore_PresetPattern>
+  <UIRethemedCore_PresetSquare>Прямые углы.</UIRethemedCore_PresetSquare>
+  <UIRethemedCore_Settings_ModStart>Исходный вид</UIRethemedCore_Settings_ModStart>
+  <UIRethemedCore_Settings_ModStartTip>Выглядит ли этот мод как все остальные или в цветах, с которыми он поставляется. Выбранный ниже цвет ложится поверх любого варианта.</UIRethemedCore_Settings_ModStartTip>
+  <UIRethemedCore_Settings_Reveals>Появление окон</UIRethemedCore_Settings_Reveals>
+  <UIRethemedCore_Settings_RevealsTip>Окна при открытии плавно поднимаются и проявляются, а за ними — их содержимое. Если выключено, они появляются сразу, как игровые.</UIRethemedCore_Settings_RevealsTip>
+  <UIRethemedCore_Settings_RevealsOut>Исчезновение окон</UIRethemedCore_Settings_RevealsOut>
+  <UIRethemedCore_Settings_RevealsOutTip>Окна при закрытии плавно опускаются и растворяются. Если выключено, они закрываются сразу, как игровые.</UIRethemedCore_Settings_RevealsOutTip>
+  <UIRethemedCore_Settings_SquareCorners>Прямые углы</UIRethemedCore_Settings_SquareCorners>
+  <UIRethemedCore_Settings_SquareCornersTip>Рисует окна, панели и кнопки во всех модах UI Rethemed, построенных на этом, с прямыми углами — ближе к виду самой игры. Круглое остаётся круглым.</UIRethemedCore_Settings_SquareCornersTip>
+  <UIRethemedCore_Settings_PresetsHint>Каждый задаёт цвета, узор и углы всех модов сразу. Потом любой из них можно изменить.</UIRethemedCore_Settings_PresetsHint>
+  <UIRethemedCore_FactionYours>Ваша фракция</UIRethemedCore_FactionYours>
+  <UIRethemedCore_Settings_StyleSummaryTabs>{0}, вкладки {1}</UIRethemedCore_Settings_StyleSummaryTabs>
+  <UIRethemedCore_Settings_TabOpacity>Непрозрачность вкладок (экспериментально)</UIRethemedCore_Settings_TabOpacity>
+  <UIRethemedCore_Settings_TabOpacityTip>Насколько плотны вкладки всех модов UI Rethemed, включая панель осмотра и её вкладки. Их содержимое остаётся непрозрачным. Это экспериментальная функция, работа над ней ещё идёт.</UIRethemedCore_Settings_TabOpacityTip>
+  <UIRethemedCore_ShareLookHint>Ваш вид в виде набора: цвета, узор и углы — чтобы передать кому-нибудь или вложить в мод.</UIRethemedCore_ShareLookHint>
+  <UIRethemedCore_CopyLookTip>Копирует ваш вид как набор в виде текста. Другой человек вставит его здесь кнопкой «Вставить». Если сохранить текст файлом в папке Defs мода, набор появится в списке у всех.</UIRethemedCore_CopyLookTip>
+  <UIRethemedCore_CopyLookDone>Набор скопирован. Отправьте его кому-нибудь или вставьте в файл в папке Defs мода.</UIRethemedCore_CopyLookDone>
+  <UIRethemedCore_PasteLookTip>Ставит скопированный набор на место вашего вида. Сначала спрашивает, если ваш собственный вид будет потерян.</UIRethemedCore_PasteLookTip>
+  <UIRethemedCore_PasteLookConfirm>Использовать скопированный набор «{0}»? Ваши собственные цвета, узор и углы будут заменены.</UIRethemedCore_PasteLookConfirm>
+  <UIRethemedCore_SaveLookTip>Сохраняет ваш вид файлом набора в {0}. Уже существующие там файлы не перезаписываются.</UIRethemedCore_SaveLookTip>
+  <UIRethemedCore_TabPageBack>Предыдущие вкладки</UIRethemedCore_TabPageBack>
+  <UIRethemedCore_TabPageNext>Следующие вкладки</UIRethemedCore_TabPageNext>
+  <UIRethemedCore_TabPages>Страницы вкладок</UIRethemedCore_TabPages>
+  <UIRethemedCore_TabPagesTip>Страница {0} из {1}. Колесо мыши над вкладками тоже листает страницы.</UIRethemedCore_TabPagesTip>
+  <UIRethemedCore_Settings_BarLooks>Живые полосы</UIRethemedCore_Settings_BarLooks>
+  <UIRethemedCore_Settings_BarLooksTip>Некоторые полосы движутся по-своему: например, гексагональное поле щита, мана псифокуса или жар нагрева. Они неподвижны, пока анимация выключена.</UIRethemedCore_Settings_BarLooksTip>
+  <UIRethemedCore_Settings_BarLooksNoEffects>«Показывать эффекты» выключено в настройках Ядра, поэтому полосы не показывают свой вид.</UIRethemedCore_Settings_BarLooksNoEffects>
+  <UIRethemedCore_FileListSaved>Сохранено</UIRethemedCore_FileListSaved>
+  <UIRethemedCore_FileListNone>Пока ничего не сохранено.</UIRethemedCore_FileListNone>
+  <UIRethemedCore_FileListNoneFound>Ничего не найдено.</UIRethemedCore_FileListNoneFound>
+  <UIRethemedCore_FileListVersion>Версия игры</UIRethemedCore_FileListVersion>
+  <UIRethemedCore_FileListNameHint>Название</UIRethemedCore_FileListNameHint>
+  <UIRethemedCore_FileListPickToLoad>Выберите, что загрузить.</UIRethemedCore_FileListPickToLoad>
+  <UIRethemedCore_RichBold>Жирный</UIRethemedCore_RichBold>
+  <UIRethemedCore_RichBoldTip>Делает выделенные слова или слово у курсора жирными. То же делает Ctrl B.</UIRethemedCore_RichBoldTip>
+  <UIRethemedCore_RichItalic>Курсив</UIRethemedCore_RichItalic>
+  <UIRethemedCore_RichItalicTip>Наклоняет выделенные слова или слово у курсора. То же делает Ctrl I.</UIRethemedCore_RichItalicTip>
+  <UIRethemedCore_RichColour>Цвет</UIRethemedCore_RichColour>
+  <UIRethemedCore_RichColourTip>Окрашивает выделенные слова или слово у курсора.</UIRethemedCore_RichColourTip>
+  <UIRethemedCore_RichClear>Убрать оформление</UIRethemedCore_RichClear>
+  <UIRethemedCore_RichClearTip>Убирает жирность, курсив и цвет с выделенных слов или слова у курсора.</UIRethemedCore_RichClearTip>
+  <UIRethemedCore_RichPreview>Предпросмотр</UIRethemedCore_RichPreview>
+  <UIRethemedCore_RichPreviewTip>Показывает под полем, как будет выглядеть текст.</UIRethemedCore_RichPreviewTip>
+  <UIRethemedCore_RichNames>Имена</UIRethemedCore_RichNames>
+  <UIRethemedCore_RichNamesTip>Цвет, которым игра выделяет имена.</UIRethemedCore_RichNamesTip>
+  <UIRethemedCore_RichGreen>Зелёный</UIRethemedCore_RichGreen>
+  <UIRethemedCore_RichYellow>Жёлтый</UIRethemedCore_RichYellow>
+  <UIRethemedCore_RichRed>Красный</UIRethemedCore_RichRed>
+  <UIRethemedCore_RichBlue>Синий</UIRethemedCore_RichBlue>
+  <UIRethemedCore_RichWhite>Белый</UIRethemedCore_RichWhite>
+  <UIRethemedCore_RichGray>Серый</UIRethemedCore_RichGray>
+  <UIRethemedCore_RichCustom>Свой</UIRethemedCore_RichCustom>
+  <UIRethemedCore_RichCustomTip>Выбрать любой цвет.</UIRethemedCore_RichCustomTip>
+  <UIRethemedCore_RichText>Текст</UIRethemedCore_RichText>
 </LanguageData>

@@ -2,4 +2,6 @@
 <LanguageData>
   <UIRethemedInspectorTabs_StripGear.label>снимать вещи</UIRethemedInspectorTabs_StripGear.label>
   <UIRethemedInspectorTabs_StripGear.verb>раздеть</UIRethemedInspectorTabs_StripGear.verb>
+
+  <UIRethemedInspectorTabs_StripGear.gerund>раздевание</UIRethemedInspectorTabs_StripGear.gerund>
 </LanguageData>

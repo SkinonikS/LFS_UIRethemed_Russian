@@ -1,3 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
+  <UIRethemedSaves_SaveAndQuitToMainMenu.label>сохранить и выйти в меню</UIRethemedSaves_SaveAndQuitToMainMenu.label>
+  <UIRethemedSaves_SaveAndQuitToMainMenu.description>Кнопка «Сохранить и выйти в главное меню» рядом с кнопками выхода. Перезаписывает сохранение этой колонии, оставляя резервную копию, и выходит.</UIRethemedSaves_SaveAndQuitToMainMenu.description>
+  <UIRethemedSaves_SaveAndQuitToOS.label>сохранить и выйти из игры</UIRethemedSaves_SaveAndQuitToOS.label>
+  <UIRethemedSaves_SaveAndQuitToOS.description>Кнопка «Сохранить и выйти из игры» рядом с кнопками выхода. Перезаписывает сохранение этой колонии, оставляя резервную копию, и закрывает игру.</UIRethemedSaves_SaveAndQuitToOS.description>
 </LanguageData>

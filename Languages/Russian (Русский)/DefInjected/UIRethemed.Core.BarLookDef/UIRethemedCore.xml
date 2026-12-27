@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedCore_HexField.label>гексагональное поле</UIRethemedCore_HexField.label>
+  <UIRethemedCore_HexField.description>Соты, дышащие поверх полосы, с пробегающим по ней мерцанием.</UIRethemedCore_HexField.description>
+  <UIRethemedCore_Mana.label>мана</UIRethemedCore_Mana.label>
+  <UIRethemedCore_Mana.description>Туман, клубящийся поверх полосы, с поднимающимися сквозь него искорками.</UIRethemedCore_Mana.description>
+  <UIRethemedCore_Heat.label>жар</UIRethemedCore_Heat.label>
+  <UIRethemedCore_Heat.description>Сияние, поднимающееся и мерцающее поверх полосы, горячее у переднего края, с угольками.</UIRethemedCore_Heat.description>
+  <UIRethemedCore_Fuel.label>топливо</UIRethemedCore_Fuel.label>
+  <UIRethemedCore_Fuel.description>Жидкость, текущая вдоль полосы, с бликами на поверхности и поднимающимися пузырьками.</UIRethemedCore_Fuel.description>
+</LanguageData>

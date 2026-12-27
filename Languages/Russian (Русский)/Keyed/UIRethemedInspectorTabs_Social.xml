@@ -21,8 +21,6 @@
   <UIRethemedInspectorTabs_Social_Agrees>Согласуется</UIRethemedInspectorTabs_Social_Agrees>
   <UIRethemedInspectorTabs_Social_Clashes>Противоречит</UIRethemedInspectorTabs_Social_Clashes>
   <UIRethemedInspectorTabs_Social_ChooseRoleDisabled>Роль выбрать нельзя: в идеолигии нет свободных ролей или ритуала смены роли.</UIRethemedInspectorTabs_Social_ChooseRoleDisabled>
-
-  <!-- Добавлено 2026-12-08 -->
   <UIRethemedInspectorTabs_Social_SortBy>Сортировка</UIRethemedInspectorTabs_Social_SortBy>
   <UIRethemedInspectorTabs_Social_SortTip>Выберите порядок, в котором перечислены отношения.</UIRethemedInspectorTabs_Social_SortTip>
   <UIRethemedInspectorTabs_Social_Sort_Relation>Отношение</UIRethemedInspectorTabs_Social_Sort_Relation>

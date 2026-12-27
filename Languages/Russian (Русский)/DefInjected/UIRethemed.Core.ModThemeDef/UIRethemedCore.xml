@@ -37,4 +37,1192 @@
   <UIRethemedLoadingScreen_Theme.description>Фоны загрузки и окно загрузки.</UIRethemedLoadingScreen_Theme.description>
   <UIRethemedAssign_Theme.label>назначения</UIRethemedAssign_Theme.label>
   <UIRethemedAssign_Theme.description>Вкладка «Назначения» и окна политик: заголовки, политики поселенцев, лечение, реакции и носимое, а также цвета их значений.</UIRethemedAssign_Theme.description>
+  <UIRethemedInspectorTabs_Theme.patterns.0.label>заголовок</UIRethemedInspectorTabs_Theme.patterns.0.label>
+  <UIRethemedInspectorTabs_Theme.patterns.0.description>Узор на заголовке каждой вкладки, затухающий слева направо, в акцентном цвете заголовка.</UIRethemedInspectorTabs_Theme.patterns.0.description>
+  <UIRethemedInspectorTabs_Theme.patterns.1.label>слот портрета</UIRethemedInspectorTabs_Theme.patterns.1.label>
+  <UIRethemedInspectorTabs_Theme.patterns.1.description>Узор за портретом пешки во вкладках «Персона» и «Заключённый» и за манекеном во вкладке «Вещи».</UIRethemedInspectorTabs_Theme.patterns.1.description>
+  <UIRethemedInspectorTabs_Theme.patterns.2.label>слоты предметов</UIRethemedInspectorTabs_Theme.patterns.2.label>
+  <UIRethemedInspectorTabs_Theme.patterns.2.description>Узор за содержимым цветных слотов: снаряжение по качеству во вкладке «Вещи», сравниваемые предметы и операции во вкладке «Здоровье».</UIRethemedInspectorTabs_Theme.patterns.2.description>
+  <UIRethemedMainBar_Theme.patterns.0.label>выбранная кнопка</UIRethemedMainBar_Theme.patterns.0.label>
+  <UIRethemedMainBar_Theme.patterns.0.description>Узор на выбранной кнопке (открытой вкладке) — на панели и в группах.</UIRethemedMainBar_Theme.patterns.0.description>
+  <UIRethemedMainBar_Theme.patterns.1.label>меню</UIRethemedMainBar_Theme.patterns.1.label>
+  <UIRethemedMainBar_Theme.patterns.1.description>Узор на заголовке меню.</UIRethemedMainBar_Theme.patterns.1.description>
+  <UIRethemedNotifications_Theme.patterns.0.label>письма</UIRethemedNotifications_Theme.patterns.0.label>
+  <UIRethemedNotifications_Theme.patterns.0.description>Узор за карточкой каждого письма, в цвете новости, затухающий слева направо. Изначально его нет.</UIRethemedNotifications_Theme.patterns.0.description>
+  <UIRethemedNotifications_Theme.patterns.1.label>заголовок «Календаря»</UIRethemedNotifications_Theme.patterns.1.label>
+  <UIRethemedNotifications_Theme.patterns.1.description>Узор на заголовке «Календаря».</UIRethemedNotifications_Theme.patterns.1.description>
+  <UIRethemedNotifications_Theme.patterns.2.label>прошедшие дни «Календаря»</UIRethemedNotifications_Theme.patterns.2.label>
+  <UIRethemedNotifications_Theme.patterns.2.description>Узор на прошедших днях «Календаря», которые нельзя выбрать.</UIRethemedNotifications_Theme.patterns.2.description>
+  <UIRethemedColonistCard_Theme.patterns.0.label>заголовок</UIRethemedColonistCard_Theme.patterns.0.label>
+  <UIRethemedColonistCard_Theme.patterns.0.description>Узор на заголовке карточки, затухающий слева направо, в акцентном цвете заголовка.</UIRethemedColonistCard_Theme.patterns.0.description>
+  <UIRethemedColonistCard_Theme.patterns.1.label>слот портрета</UIRethemedColonistCard_Theme.patterns.1.label>
+  <UIRethemedColonistCard_Theme.patterns.1.description>Узор за портретом или значком в слоте карточки, в цвете отношения выбранного к вам.</UIRethemedColonistCard_Theme.patterns.1.description>
+  <UIRethemedWildlife_Theme.patterns.0.label>заголовок</UIRethemedWildlife_Theme.patterns.0.label>
+  <UIRethemedWildlife_Theme.patterns.0.description>Узор на заголовке вкладки «Фауна»: в окне или, в компактном режиме, на блоке над ней.</UIRethemedWildlife_Theme.patterns.0.description>
+  <UIRethemedWildlife_Theme.patterns.1.label>шапка подробностей</UIRethemedWildlife_Theme.patterns.1.label>
+  <UIRethemedWildlife_Theme.patterns.1.description>Узор на шапке подробностей — полосе цвета угрозы за изображением вида, его названием и метками.</UIRethemedWildlife_Theme.patterns.1.description>
+  <UIRethemedQuests_Theme.patterns.0.label>заголовок</UIRethemedQuests_Theme.patterns.0.label>
+  <UIRethemedQuests_Theme.patterns.0.description>Заголовки вкладки «Задания» и окна предпочтений наград.</UIRethemedQuests_Theme.patterns.0.description>
+  <UIRethemedQuests_Theme.patterns.1.label>подробности</UIRethemedQuests_Theme.patterns.1.label>
+  <UIRethemedQuests_Theme.patterns.1.description>Полоса вверху подробностей и карточки о том, что мешает принять задание и какое в нём милосердие.</UIRethemedQuests_Theme.patterns.1.description>
+  <UIRethemedArchitect_Theme.patterns.0.label>заголовок</UIRethemedArchitect_Theme.patterns.0.label>
+  <UIRethemedArchitect_Theme.patterns.0.description>Узор на заголовке вкладки «Проекты» и на заголовке компактного блока.</UIRethemedArchitect_Theme.patterns.0.description>
+  <UIRethemedArchitect_Theme.patterns.1.label>меню</UIRethemedArchitect_Theme.patterns.1.label>
+  <UIRethemedArchitect_Theme.patterns.1.description>Узор на заголовках собственных меню вкладки (материалы, зоны, стили рисования и цвета) и за изображениями в них.</UIRethemedArchitect_Theme.patterns.1.description>
+  <UIRethemedArchitect_Theme.patterns.2.label>подробности</UIRethemedArchitect_Theme.patterns.2.label>
+  <UIRethemedArchitect_Theme.patterns.2.description>Узор на полосе подробностей за названием карточки и за её изображением.</UIRethemedArchitect_Theme.patterns.2.description>
+  <UIRethemedHistory_Theme.patterns.0.label>заголовок</UIRethemedHistory_Theme.patterns.0.label>
+  <UIRethemedHistory_Theme.patterns.0.description>Узор на заголовке вкладки «История».</UIRethemedHistory_Theme.patterns.0.description>
+  <UIRethemedHistory_Theme.patterns.1.label>портрет лучшего бойца</UIRethemedHistory_Theme.patterns.1.label>
+  <UIRethemedHistory_Theme.patterns.1.description>Узор за портретом лучшего бойца в отчёте об угрозе на странице боёв.</UIRethemedHistory_Theme.patterns.1.description>
+  <UIRethemedAnimals_Theme.patterns.0.label>заголовок</UIRethemedAnimals_Theme.patterns.0.label>
+  <UIRethemedAnimals_Theme.patterns.0.description>Узор на заголовке вкладки «Питомцы».</UIRethemedAnimals_Theme.patterns.0.description>
+  <UIRethemedAnimals_Theme.patterns.1.label>шапка подробностей</UIRethemedAnimals_Theme.patterns.1.label>
+  <UIRethemedAnimals_Theme.patterns.1.description>Узор на шапке подробностей — полосе за изображением животного, его именем и метками, — а также на шапке окна переименования.</UIRethemedAnimals_Theme.patterns.1.description>
+  <UIRethemedFactions_Theme.patterns.0.label>заголовок</UIRethemedFactions_Theme.patterns.0.label>
+  <UIRethemedFactions_Theme.patterns.0.description>Узор на заголовке вкладки «Фракции» и на счётчиках в нём.</UIRethemedFactions_Theme.patterns.0.description>
+  <UIRethemedFactions_Theme.patterns.1.label>граф</UIRethemedFactions_Theme.patterns.1.label>
+  <UIRethemedFactions_Theme.patterns.1.description>Фон за графом пузырей во вкладках «Поселения» и «Обзор».</UIRethemedFactions_Theme.patterns.1.description>
+  <UIRethemedFactions_Theme.patterns.2.label>шапка подробностей</UIRethemedFactions_Theme.patterns.2.label>
+  <UIRethemedFactions_Theme.patterns.2.description>Узор на шапке подробностей — полосе цвета фракции за её значком, названием и метками.</UIRethemedFactions_Theme.patterns.2.description>
+  <UIRethemedFactions_Theme.patterns.3.label>слоты</UIRethemedFactions_Theme.patterns.3.label>
+  <UIRethemedFactions_Theme.patterns.3.description>Слоты для значков: каждой фракции слева, разделов, поселений и отношений в виде списка, портрета лидера и шапки каждой всплывающей карточки.</UIRethemedFactions_Theme.patterns.3.description>
+  <UIRethemedIdeology_Theme.patterns.0.label>заголовки</UIRethemedIdeology_Theme.patterns.0.label>
+  <UIRethemedIdeology_Theme.patterns.0.description>Заголовок вкладки «Идеолигия» со счётчиками в нём и заголовки окон идеолигии, выбора и подтверждений.</UIRethemedIdeology_Theme.patterns.0.description>
+  <UIRethemedIdeology_Theme.patterns.1.label>графы</UIRethemedIdeology_Theme.patterns.1.label>
+  <UIRethemedIdeology_Theme.patterns.1.description>Фон за графом пузырей каждой страницы.</UIRethemedIdeology_Theme.patterns.1.description>
+  <UIRethemedIdeology_Theme.patterns.2.label>портреты</UIRethemedIdeology_Theme.patterns.2.label>
+  <UIRethemedIdeology_Theme.patterns.2.description>Слоты для портретов: последователи, заключённые, носители ролей, те, кто носит облик, и те, кто принёс мем.</UIRethemedIdeology_Theme.patterns.2.description>
+  <UIRethemedWork_Theme.patterns.0.label>заголовок</UIRethemedWork_Theme.patterns.0.label>
+  <UIRethemedWork_Theme.patterns.0.description>Узор на заголовке вкладки «Работа».</UIRethemedWork_Theme.patterns.0.description>
+  <UIRethemedWork_Theme.patterns.1.label>окна</UIRethemedWork_Theme.patterns.1.label>
+  <UIRethemedWork_Theme.patterns.1.description>Узор на заголовках окон вкладки «Работа»: карточки поселенца, справки, окна шаблона, редактора шаблонов и выбора его значка.</UIRethemedWork_Theme.patterns.1.description>
+  <UIRethemedWork_Theme.patterns.2.label>слоты</UIRethemedWork_Theme.patterns.2.label>
+  <UIRethemedWork_Theme.patterns.2.description>Узор за портретом каждого поселенца и значком каждой группы в таблице и на карточке поселенца, а также за часами на полосе работ по часам.</UIRethemedWork_Theme.patterns.2.description>
+  <UIRethemedRelationships_Theme.patterns.0.label>заголовок</UIRethemedRelationships_Theme.patterns.0.label>
+  <UIRethemedRelationships_Theme.patterns.0.description>Узор на заголовке вкладки «Отношения».</UIRethemedRelationships_Theme.patterns.0.description>
+  <UIRethemedRelationships_Theme.patterns.1.label>фон сети</UIRethemedRelationships_Theme.patterns.1.label>
+  <UIRethemedRelationships_Theme.patterns.1.description>Узор за сетью, вокруг всех, кто в ней.</UIRethemedRelationships_Theme.patterns.1.description>
+  <UIRethemedInfoCard_Theme.patterns.0.label>заголовок</UIRethemedInfoCard_Theme.patterns.0.label>
+  <UIRethemedInfoCard_Theme.patterns.0.description>Узор на заголовке информационной карточки.</UIRethemedInfoCard_Theme.patterns.0.description>
+  <UIRethemedSchedule_Theme.patterns.0.label>заголовок</UIRethemedSchedule_Theme.patterns.0.label>
+  <UIRethemedSchedule_Theme.patterns.0.description>Узор на заголовке вкладки «Расписание».</UIRethemedSchedule_Theme.patterns.0.description>
+  <UIRethemedSchedule_Theme.patterns.1.label>шаблоны</UIRethemedSchedule_Theme.patterns.1.label>
+  <UIRethemedSchedule_Theme.patterns.1.description>Узор на заголовках окна шаблона и редактора шаблонов. Значок шаблона стоит в простом углублении без узора.</UIRethemedSchedule_Theme.patterns.1.description>
+  <UIRethemedSchedule_Theme.patterns.2.label>портреты</UIRethemedSchedule_Theme.patterns.2.label>
+  <UIRethemedSchedule_Theme.patterns.2.description>Узор за портретом каждого поселенца в таблице.</UIRethemedSchedule_Theme.patterns.2.description>
+  <UIRethemedColonistPortrait_Theme.patterns.0.label>фон портрета</UIRethemedColonistPortrait_Theme.patterns.0.label>
+  <UIRethemedColonistPortrait_Theme.patterns.0.description>Узор за каждым портретом.</UIRethemedColonistPortrait_Theme.patterns.0.description>
+  <UIRethemedAssign_Theme.patterns.0.label>заголовок</UIRethemedAssign_Theme.patterns.0.label>
+  <UIRethemedAssign_Theme.patterns.0.description>Узор на заголовке вкладки «Назначения».</UIRethemedAssign_Theme.patterns.0.description>
+  <UIRethemedAssign_Theme.patterns.1.label>окна</UIRethemedAssign_Theme.patterns.1.label>
+  <UIRethemedAssign_Theme.patterns.1.description>Узор на заголовках окон политик одежды, питания, веществ и чтения.</UIRethemedAssign_Theme.patterns.1.description>
+  <UIRethemedAssign_Theme.patterns.2.label>портреты</UIRethemedAssign_Theme.patterns.2.label>
+  <UIRethemedAssign_Theme.patterns.2.description>Узор за портретом каждого поселенца в таблице.</UIRethemedAssign_Theme.patterns.2.description>
+  <UIRethemedSaves_Theme.label>сохранения</UIRethemedSaves_Theme.label>
+  <UIRethemedSaves_Theme.description>Окна сохранения и загрузки: заголовок, категории, список сохранений и подробности. А также окно несовпадения модов, которое игра показывает перед загрузкой сохранения с другими модами.</UIRethemedSaves_Theme.description>
+  <UIRethemedSaves_Theme.patterns.0.label>заголовок</UIRethemedSaves_Theme.patterns.0.label>
+  <UIRethemedSaves_Theme.patterns.0.description>Узор на заголовке окон сохранения, загрузки и несовпадения модов.</UIRethemedSaves_Theme.patterns.0.description>
+  <UIRethemedPlants_Theme.label>растения</UIRethemedPlants_Theme.label>
+  <UIRethemedPlants_Theme.description>Окно выбора растения и вкладка «Урожай»: их заголовки, карточки растений и посевов и подробности.</UIRethemedPlants_Theme.description>
+  <UIRethemedPlants_Theme.patterns.0.label>заголовок</UIRethemedPlants_Theme.patterns.0.label>
+  <UIRethemedPlants_Theme.patterns.0.description>Узор на заголовке окна выбора растения.</UIRethemedPlants_Theme.patterns.0.description>
+  <UIRethemedPlants_Theme.patterns.1.label>растёт сейчас</UIRethemedPlants_Theme.patterns.1.label>
+  <UIRethemedPlants_Theme.patterns.1.description>Узор, движущийся за растением, которое растёт сейчас.</UIRethemedPlants_Theme.patterns.1.description>
+  <UIRethemedPlants_Theme.patterns.2.label>заголовок «Урожая»</UIRethemedPlants_Theme.patterns.2.label>
+  <UIRethemedPlants_Theme.patterns.2.description>Узор на заголовке вкладки «Урожай».</UIRethemedPlants_Theme.patterns.2.description>
+  <UIRethemedResearch_Theme.label>исследования</UIRethemedResearch_Theme.label>
+  <UIRethemedResearch_Theme.description>Вкладка «Исследования»: цвет для каждого состояния проекта и каждого технологического уровня, для открывающегося глаза, а также узоры на заголовке, окнах, проектах, разделах и поясе каждого технологического уровня.</UIRethemedResearch_Theme.description>
+  <UIRethemedResearch_Theme.patterns.0.label>заголовок</UIRethemedResearch_Theme.patterns.0.label>
+  <UIRethemedResearch_Theme.patterns.0.description>Узор на заголовке вкладки «Исследования».</UIRethemedResearch_Theme.patterns.0.description>
+  <UIRethemedResearch_Theme.patterns.1.label>окна</UIRethemedResearch_Theme.patterns.1.label>
+  <UIRethemedResearch_Theme.patterns.1.description>Узор на заголовках окон вкладки: вкладки исследований, группа вкладок, категории, ваша категория и завершённое исследование.</UIRethemedResearch_Theme.patterns.1.description>
+  <UIRethemedResearch_Theme.patterns.2.label>проекты</UIRethemedResearch_Theme.patterns.2.label>
+  <UIRethemedResearch_Theme.patterns.2.description>Узор за изображением проекта на карточках дерева, в ряду очереди и на его всплывающей карточке, на полосе подробностей и на текущем исследовании.</UIRethemedResearch_Theme.patterns.2.description>
+  <UIRethemedResearch_Theme.patterns.3.label>разделы технологических уровней</UIRethemedResearch_Theme.patterns.3.label>
+  <UIRethemedResearch_Theme.patterns.3.description>Узор вдоль верхнего края раздела каждого технологического уровня на дереве.</UIRethemedResearch_Theme.patterns.3.description>
+  <UIRethemedResearch_Theme.patterns.4.label>животный</UIRethemedResearch_Theme.patterns.4.label>
+  <UIRethemedResearch_Theme.patterns.4.description>Узор на поясе колец для животных исследований, едва заметный, в их цвете.</UIRethemedResearch_Theme.patterns.4.description>
+  <UIRethemedResearch_Theme.patterns.4.group>Пояса технологических уровней</UIRethemedResearch_Theme.patterns.4.group>
+  <UIRethemedResearch_Theme.patterns.5.label>неолит</UIRethemedResearch_Theme.patterns.5.label>
+  <UIRethemedResearch_Theme.patterns.5.description>Узор на поясе колец для исследований неолита, едва заметный, в их цвете.</UIRethemedResearch_Theme.patterns.5.description>
+  <UIRethemedResearch_Theme.patterns.5.group>Пояса технологических уровней</UIRethemedResearch_Theme.patterns.5.group>
+  <UIRethemedResearch_Theme.patterns.6.label>средневековый</UIRethemedResearch_Theme.patterns.6.label>
+  <UIRethemedResearch_Theme.patterns.6.description>Узор на поясе колец для средневековых исследований, едва заметный, в их цвете.</UIRethemedResearch_Theme.patterns.6.description>
+  <UIRethemedResearch_Theme.patterns.6.group>Пояса технологических уровней</UIRethemedResearch_Theme.patterns.6.group>
+  <UIRethemedResearch_Theme.patterns.7.label>индустриальный</UIRethemedResearch_Theme.patterns.7.label>
+  <UIRethemedResearch_Theme.patterns.7.description>Узор на поясе колец для индустриальных исследований, едва заметный, в их цвете.</UIRethemedResearch_Theme.patterns.7.description>
+  <UIRethemedResearch_Theme.patterns.7.group>Пояса технологических уровней</UIRethemedResearch_Theme.patterns.7.group>
+  <UIRethemedResearch_Theme.patterns.8.label>космический</UIRethemedResearch_Theme.patterns.8.label>
+  <UIRethemedResearch_Theme.patterns.8.description>Узор на поясе колец для космических исследований, едва заметный, в их цвете.</UIRethemedResearch_Theme.patterns.8.description>
+  <UIRethemedResearch_Theme.patterns.8.group>Пояса технологических уровней</UIRethemedResearch_Theme.patterns.8.group>
+  <UIRethemedResearch_Theme.patterns.9.label>ультра</UIRethemedResearch_Theme.patterns.9.label>
+  <UIRethemedResearch_Theme.patterns.9.description>Узор на поясе колец для ультратехнологических исследований, едва заметный, в их цвете.</UIRethemedResearch_Theme.patterns.9.description>
+  <UIRethemedResearch_Theme.patterns.9.group>Пояса технологических уровней</UIRethemedResearch_Theme.patterns.9.group>
+  <UIRethemedResearch_Theme.patterns.10.label>архотех</UIRethemedResearch_Theme.patterns.10.label>
+  <UIRethemedResearch_Theme.patterns.10.description>Узор на поясе колец для исследований архотеха, едва заметный, в их цвете.</UIRethemedResearch_Theme.patterns.10.description>
+  <UIRethemedResearch_Theme.patterns.10.group>Пояса технологических уровней</UIRethemedResearch_Theme.patterns.10.group>
+  <UIRethemedInspectorTabs_Theme.colors.0.label>ближний бой</UIRethemedInspectorTabs_Theme.colors.0.label>
+  <UIRethemedInspectorTabs_Theme.colors.0.description>Урон и показатели ближнего боя во вкладке «Вещи».</UIRethemedInspectorTabs_Theme.colors.0.description>
+  <UIRethemedInspectorTabs_Theme.colors.0.group>Показатели снаряжения</UIRethemedInspectorTabs_Theme.colors.0.group>
+  <UIRethemedInspectorTabs_Theme.colors.1.label>дальний бой</UIRethemedInspectorTabs_Theme.colors.1.label>
+  <UIRethemedInspectorTabs_Theme.colors.1.description>Урон и показатели дальнего боя во вкладке «Вещи».</UIRethemedInspectorTabs_Theme.colors.1.description>
+  <UIRethemedInspectorTabs_Theme.colors.1.group>Показатели снаряжения</UIRethemedInspectorTabs_Theme.colors.1.group>
+  <UIRethemedInspectorTabs_Theme.colors.2.label>дальность</UIRethemedInspectorTabs_Theme.colors.2.label>
+  <UIRethemedInspectorTabs_Theme.colors.2.description>Дальность оружия.</UIRethemedInspectorTabs_Theme.colors.2.description>
+  <UIRethemedInspectorTabs_Theme.colors.2.group>Показатели снаряжения</UIRethemedInspectorTabs_Theme.colors.2.group>
+  <UIRethemedInspectorTabs_Theme.colors.3.label>броня от острого</UIRethemedInspectorTabs_Theme.colors.3.label>
+  <UIRethemedInspectorTabs_Theme.colors.3.description>Защита от острого урона.</UIRethemedInspectorTabs_Theme.colors.3.description>
+  <UIRethemedInspectorTabs_Theme.colors.3.group>Показатели снаряжения</UIRethemedInspectorTabs_Theme.colors.3.group>
+  <UIRethemedInspectorTabs_Theme.colors.4.label>броня от тупого</UIRethemedInspectorTabs_Theme.colors.4.label>
+  <UIRethemedInspectorTabs_Theme.colors.4.description>Защита от тупого урона.</UIRethemedInspectorTabs_Theme.colors.4.description>
+  <UIRethemedInspectorTabs_Theme.colors.4.group>Показатели снаряжения</UIRethemedInspectorTabs_Theme.colors.4.group>
+  <UIRethemedInspectorTabs_Theme.colors.5.label>броня от жара</UIRethemedInspectorTabs_Theme.colors.5.label>
+  <UIRethemedInspectorTabs_Theme.colors.5.description>Защита от жара.</UIRethemedInspectorTabs_Theme.colors.5.description>
+  <UIRethemedInspectorTabs_Theme.colors.5.group>Показатели снаряжения</UIRethemedInspectorTabs_Theme.colors.5.group>
+  <UIRethemedInspectorTabs_Theme.colors.6.label>устойчивость к вакууму</UIRethemedInspectorTabs_Theme.colors.6.label>
+  <UIRethemedInspectorTabs_Theme.colors.6.description>Защита от вакуума.</UIRethemedInspectorTabs_Theme.colors.6.description>
+  <UIRethemedInspectorTabs_Theme.colors.6.group>Показатели снаряжения</UIRethemedInspectorTabs_Theme.colors.6.group>
+  <UIRethemedInspectorTabs_Theme.colors.7.label>устойчивость к токсинам</UIRethemedInspectorTabs_Theme.colors.7.label>
+  <UIRethemedInspectorTabs_Theme.colors.7.description>Защита от токсинов.</UIRethemedInspectorTabs_Theme.colors.7.description>
+  <UIRethemedInspectorTabs_Theme.colors.7.group>Показатели снаряжения</UIRethemedInspectorTabs_Theme.colors.7.group>
+  <UIRethemedInspectorTabs_Theme.colors.8.label>психическое</UIRethemedInspectorTabs_Theme.colors.8.label>
+  <UIRethemedInspectorTabs_Theme.colors.8.description>Психическая чувствительность и психические показатели.</UIRethemedInspectorTabs_Theme.colors.8.description>
+  <UIRethemedInspectorTabs_Theme.colors.8.group>Показатели снаряжения</UIRethemedInspectorTabs_Theme.colors.8.group>
+  <UIRethemedInspectorTabs_Theme.colors.9.label>социальное влияние</UIRethemedInspectorTabs_Theme.colors.9.label>
+  <UIRethemedInspectorTabs_Theme.colors.9.description>Социальное влияние.</UIRethemedInspectorTabs_Theme.colors.9.description>
+  <UIRethemedInspectorTabs_Theme.colors.9.group>Показатели снаряжения</UIRethemedInspectorTabs_Theme.colors.9.group>
+  <UIRethemedInspectorTabs_Theme.colors.10.label>переговоры</UIRethemedInspectorTabs_Theme.colors.10.label>
+  <UIRethemedInspectorTabs_Theme.colors.10.description>Способность к переговорам.</UIRethemedInspectorTabs_Theme.colors.10.description>
+  <UIRethemedInspectorTabs_Theme.colors.10.group>Показатели снаряжения</UIRethemedInspectorTabs_Theme.colors.10.group>
+  <UIRethemedInspectorTabs_Theme.colors.11.label>обращение</UIRethemedInspectorTabs_Theme.colors.11.label>
+  <UIRethemedInspectorTabs_Theme.colors.11.description>Сила обращения.</UIRethemedInspectorTabs_Theme.colors.11.description>
+  <UIRethemedInspectorTabs_Theme.colors.11.group>Показатели снаряжения</UIRethemedInspectorTabs_Theme.colors.11.group>
+  <UIRethemedInspectorTabs_Theme.colors.12.label>прочность</UIRethemedInspectorTabs_Theme.colors.12.label>
+  <UIRethemedInspectorTabs_Theme.colors.12.description>Прочность предмета — на его значке во всплывающих карточках вкладки «Вещи».</UIRethemedInspectorTabs_Theme.colors.12.description>
+  <UIRethemedInspectorTabs_Theme.colors.12.group>Показатели снаряжения</UIRethemedInspectorTabs_Theme.colors.12.group>
+  <UIRethemedInspectorTabs_Theme.colors.13.label>холод</UIRethemedInspectorTabs_Theme.colors.13.label>
+  <UIRethemedInspectorTabs_Theme.colors.13.description>Самая низкая комфортная для пешки температура и защита от холода.</UIRethemedInspectorTabs_Theme.colors.13.description>
+  <UIRethemedInspectorTabs_Theme.colors.13.group>Показатели снаряжения</UIRethemedInspectorTabs_Theme.colors.13.group>
+  <UIRethemedInspectorTabs_Theme.colors.14.label>жара</UIRethemedInspectorTabs_Theme.colors.14.label>
+  <UIRethemedInspectorTabs_Theme.colors.14.description>Самая высокая комфортная для пешки температура и защита от жары.</UIRethemedInspectorTabs_Theme.colors.14.description>
+  <UIRethemedInspectorTabs_Theme.colors.14.group>Показатели снаряжения</UIRethemedInspectorTabs_Theme.colors.14.group>
+  <UIRethemedInspectorTabs_Theme.colors.15.label>хорошо</UIRethemedInspectorTabs_Theme.colors.15.label>
+  <UIRethemedInspectorTabs_Theme.colors.15.description>Нормальный уровень и то, что идёт хорошо: полностью здоровая способность или часть тела, удовлетворённая нужда, хорошее настроение и поднимающие его мысли, прибавка навыков от предыстории.</UIRethemedInspectorTabs_Theme.colors.15.description>
+  <UIRethemedInspectorTabs_Theme.colors.15.group>Уровни</UIRethemedInspectorTabs_Theme.colors.15.group>
+  <UIRethemedInspectorTabs_Theme.colors.16.label>низко</UIRethemedInspectorTabs_Theme.colors.16.label>
+  <UIRethemedInspectorTabs_Theme.colors.16.description>Снижающийся уровень и то, за чем стоит следить: ослабленная способность, повреждённая часть тела, нужда ниже половины, риск лёгкого срыва, боль.</UIRethemedInspectorTabs_Theme.colors.16.description>
+  <UIRethemedInspectorTabs_Theme.colors.16.group>Уровни</UIRethemedInspectorTabs_Theme.colors.16.group>
+  <UIRethemedInspectorTabs_Theme.colors.17.label>плохо</UIRethemedInspectorTabs_Theme.colors.17.label>
+  <UIRethemedInspectorTabs_Theme.colors.17.description>Опасный уровень и то, что идёт плохо: слабая или утраченная способность, сильно повреждённая или отсутствующая часть тела, почти пустая нужда, риск крайнего срыва и портящие настроение мысли, недоступная поселенцу работа.</UIRethemedInspectorTabs_Theme.colors.17.description>
+  <UIRethemedInspectorTabs_Theme.colors.17.group>Уровни</UIRethemedInspectorTabs_Theme.colors.17.group>
+  <UIRethemedInspectorTabs_Theme.colors.18.label>выше нормы</UIRethemedInspectorTabs_Theme.colors.18.label>
+  <UIRethemedInspectorTabs_Theme.colors.18.description>Способность выше обычной — от бионической части или вещества.</UIRethemedInspectorTabs_Theme.colors.18.description>
+  <UIRethemedInspectorTabs_Theme.colors.18.group>Уровни</UIRethemedInspectorTabs_Theme.colors.18.group>
+  <UIRethemedInspectorTabs_Theme.colors.19.label>нейтрально</UIRethemedInspectorTabs_Theme.colors.19.label>
+  <UIRethemedInspectorTabs_Theme.colors.19.description>Нейтральное настроение, между лёгким срывом и довольством, и мысль, немного поднимающая настроение, — при цветных настроениях.</UIRethemedInspectorTabs_Theme.colors.19.description>
+  <UIRethemedInspectorTabs_Theme.colors.19.group>Настроения</UIRethemedInspectorTabs_Theme.colors.19.group>
+  <UIRethemedInspectorTabs_Theme.colors.20.label>нервный срыв</UIRethemedInspectorTabs_Theme.colors.20.label>
+  <UIRethemedInspectorTabs_Theme.colors.20.description>Полоса настроения и её линия, когда поселенцу грозит крайний срыв, — при цветных настроениях.</UIRethemedInspectorTabs_Theme.colors.20.description>
+  <UIRethemedInspectorTabs_Theme.colors.20.group>Настроения</UIRethemedInspectorTabs_Theme.colors.20.group>
+  <UIRethemedInspectorTabs_Theme.colors.21.label>очень счастлив</UIRethemedInspectorTabs_Theme.colors.21.label>
+  <UIRethemedInspectorTabs_Theme.colors.21.description>Полоса настроения на самом счастливом уровне — при цветных настроениях.</UIRethemedInspectorTabs_Theme.colors.21.description>
+  <UIRethemedInspectorTabs_Theme.colors.21.group>Настроения</UIRethemedInspectorTabs_Theme.colors.21.group>
+  <UIRethemedInspectorTabs_Theme.colors.22.label>плохо обработано</UIRethemedInspectorTabs_Theme.colors.22.label>
+  <UIRethemedInspectorTabs_Theme.colors.22.description>Повязка во вкладке «Здоровье» при обработке нулевого качества; чем лучше обработка, тем ближе к другому цвету.</UIRethemedInspectorTabs_Theme.colors.22.description>
+  <UIRethemedInspectorTabs_Theme.colors.22.group>Обработка ран</UIRethemedInspectorTabs_Theme.colors.22.group>
+  <UIRethemedInspectorTabs_Theme.colors.23.label>хорошо обработано</UIRethemedInspectorTabs_Theme.colors.23.label>
+  <UIRethemedInspectorTabs_Theme.colors.23.description>Повязка во вкладке «Здоровье» при лучшей обработке; чем хуже обработка, тем ближе к другому цвету.</UIRethemedInspectorTabs_Theme.colors.23.description>
+  <UIRethemedInspectorTabs_Theme.colors.23.group>Обработка ран</UIRethemedInspectorTabs_Theme.colors.23.group>
+  <UIRethemedInspectorTabs_Theme.colors.24.label>ожог</UIRethemedInspectorTabs_Theme.colors.24.label>
+  <UIRethemedInspectorTabs_Theme.colors.24.description>Пометка необработанного ожога в конце его строки во вкладке «Здоровье»: от огня, электричества, химикатов, кислоты или вакуума.</UIRethemedInspectorTabs_Theme.colors.24.description>
+  <UIRethemedInspectorTabs_Theme.colors.24.group>Раны</UIRethemedInspectorTabs_Theme.colors.24.group>
+  <UIRethemedInspectorTabs_Theme.colors.25.label>тупая травма</UIRethemedInspectorTabs_Theme.colors.25.label>
+  <UIRethemedInspectorTabs_Theme.colors.25.description>Пометка необработанного ушиба, раздавливания или трещины в конце строки во вкладке «Здоровье».</UIRethemedInspectorTabs_Theme.colors.25.description>
+  <UIRethemedInspectorTabs_Theme.colors.25.group>Раны</UIRethemedInspectorTabs_Theme.colors.25.group>
+  <UIRethemedInspectorTabs_Theme.colors.26.label>инфекция</UIRethemedInspectorTabs_Theme.colors.26.label>
+  <UIRethemedInspectorTabs_Theme.colors.26.description>Значок предупреждения об инфекции во вкладке «Здоровье» и летящие от него споры.</UIRethemedInspectorTabs_Theme.colors.26.description>
+  <UIRethemedInspectorTabs_Theme.colors.26.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.26.group>
+  <UIRethemedInspectorTabs_Theme.colors.27.label>грипп</UIRethemedInspectorTabs_Theme.colors.27.label>
+  <UIRethemedInspectorTabs_Theme.colors.27.description>Значок предупреждения о гриппе во вкладке «Здоровье» и летящие от него споры.</UIRethemedInspectorTabs_Theme.colors.27.description>
+  <UIRethemedInspectorTabs_Theme.colors.27.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.27.group>
+  <UIRethemedInspectorTabs_Theme.colors.28.label>чума</UIRethemedInspectorTabs_Theme.colors.28.label>
+  <UIRethemedInspectorTabs_Theme.colors.28.description>Значок предупреждения о чуме во вкладке «Здоровье» и летящие от него споры.</UIRethemedInspectorTabs_Theme.colors.28.description>
+  <UIRethemedInspectorTabs_Theme.colors.28.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.28.group>
+  <UIRethemedInspectorTabs_Theme.colors.29.label>малярия</UIRethemedInspectorTabs_Theme.colors.29.label>
+  <UIRethemedInspectorTabs_Theme.colors.29.description>Значок предупреждения о малярии во вкладке «Здоровье» и летящие от него споры.</UIRethemedInspectorTabs_Theme.colors.29.description>
+  <UIRethemedInspectorTabs_Theme.colors.29.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.29.group>
+  <UIRethemedInspectorTabs_Theme.colors.30.label>сонная болезнь</UIRethemedInspectorTabs_Theme.colors.30.label>
+  <UIRethemedInspectorTabs_Theme.colors.30.description>Значок предупреждения о сонной болезни во вкладке «Здоровье» и поднимающиеся от него «z».</UIRethemedInspectorTabs_Theme.colors.30.description>
+  <UIRethemedInspectorTabs_Theme.colors.30.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.30.group>
+  <UIRethemedInspectorTabs_Theme.colors.31.label>лёгочная гниль</UIRethemedInspectorTabs_Theme.colors.31.label>
+  <UIRethemedInspectorTabs_Theme.colors.31.description>Значок предупреждения о лёгочной гнили во вкладке «Здоровье» и поднимающиеся от него облака гнилостного смрада.</UIRethemedInspectorTabs_Theme.colors.31.description>
+  <UIRethemedInspectorTabs_Theme.colors.31.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.31.group>
+  <UIRethemedInspectorTabs_Theme.colors.32.label>гниль крови</UIRethemedInspectorTabs_Theme.colors.32.label>
+  <UIRethemedInspectorTabs_Theme.colors.32.description>Значок предупреждения о гнили крови во вкладке «Здоровье» и падающие с него капли.</UIRethemedInspectorTabs_Theme.colors.32.description>
+  <UIRethemedInspectorTabs_Theme.colors.32.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.32.group>
+  <UIRethemedInspectorTabs_Theme.colors.33.label>болезнь младенца</UIRethemedInspectorTabs_Theme.colors.33.label>
+  <UIRethemedInspectorTabs_Theme.colors.33.description>Значок предупреждения о болезни младенца во вкладке «Здоровье» и летящие от него споры.</UIRethemedInspectorTabs_Theme.colors.33.description>
+  <UIRethemedInspectorTabs_Theme.colors.33.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.33.group>
+  <UIRethemedInspectorTabs_Theme.colors.34.label>накопление токсинов</UIRethemedInspectorTabs_Theme.colors.34.label>
+  <UIRethemedInspectorTabs_Theme.colors.34.description>Значок предупреждения о накоплении токсинов во вкладке «Здоровье» и поднимающиеся от него облака токсичного газа.</UIRethemedInspectorTabs_Theme.colors.34.description>
+  <UIRethemedInspectorTabs_Theme.colors.34.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.34.group>
+  <UIRethemedInspectorTabs_Theme.colors.35.label>истощение</UIRethemedInspectorTabs_Theme.colors.35.label>
+  <UIRethemedInspectorTabs_Theme.colors.35.description>Значок предупреждения об истощении во вкладке «Здоровье» и падающие с него крошки.</UIRethemedInspectorTabs_Theme.colors.35.description>
+  <UIRethemedInspectorTabs_Theme.colors.35.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.35.group>
+  <UIRethemedInspectorTabs_Theme.colors.36.label>гипотермия</UIRethemedInspectorTabs_Theme.colors.36.label>
+  <UIRethemedInspectorTabs_Theme.colors.36.description>Значок предупреждения о гипотермии во вкладке «Здоровье» и плывущий вокруг него иней.</UIRethemedInspectorTabs_Theme.colors.36.description>
+  <UIRethemedInspectorTabs_Theme.colors.36.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.36.group>
+  <UIRethemedInspectorTabs_Theme.colors.37.label>тепловой удар</UIRethemedInspectorTabs_Theme.colors.37.label>
+  <UIRethemedInspectorTabs_Theme.colors.37.description>Значок предупреждения о тепловом ударе во вкладке «Здоровье» и поднимающиеся от него угольки.</UIRethemedInspectorTabs_Theme.colors.37.description>
+  <UIRethemedInspectorTabs_Theme.colors.37.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.37.group>
+  <UIRethemedInspectorTabs_Theme.colors.38.label>воздействие вакуума</UIRethemedInspectorTabs_Theme.colors.38.label>
+  <UIRethemedInspectorTabs_Theme.colors.38.description>Значок предупреждения о воздействии вакуума во вкладке «Здоровье» и вырывающийся из него воздух.</UIRethemedInspectorTabs_Theme.colors.38.description>
+  <UIRethemedInspectorTabs_Theme.colors.38.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.38.group>
+  <UIRethemedInspectorTabs_Theme.colors.39.label>сердечный приступ</UIRethemedInspectorTabs_Theme.colors.39.label>
+  <UIRethemedInspectorTabs_Theme.colors.39.description>Бьющийся значок предупреждения о сердечном приступе во вкладке «Здоровье».</UIRethemedInspectorTabs_Theme.colors.39.description>
+  <UIRethemedInspectorTabs_Theme.colors.39.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.39.group>
+  <UIRethemedInspectorTabs_Theme.colors.40.label>закупорка артерии</UIRethemedInspectorTabs_Theme.colors.40.label>
+  <UIRethemedInspectorTabs_Theme.colors.40.description>Бьющийся значок предупреждения о закупорке артерии во вкладке «Здоровье».</UIRethemedInspectorTabs_Theme.colors.40.description>
+  <UIRethemedInspectorTabs_Theme.colors.40.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.40.group>
+  <UIRethemedInspectorTabs_Theme.colors.41.label>передозировка</UIRethemedInspectorTabs_Theme.colors.41.label>
+  <UIRethemedInspectorTabs_Theme.colors.41.description>Значок предупреждения о передозировке во вкладке «Здоровье» и летящие от него крупинки.</UIRethemedInspectorTabs_Theme.colors.41.description>
+  <UIRethemedInspectorTabs_Theme.colors.41.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.41.group>
+  <UIRethemedInspectorTabs_Theme.colors.42.label>распад органов</UIRethemedInspectorTabs_Theme.colors.42.label>
+  <UIRethemedInspectorTabs_Theme.colors.42.description>Значок предупреждения о распаде органов во вкладке «Здоровье» и падающие с него крошки.</UIRethemedInspectorTabs_Theme.colors.42.description>
+  <UIRethemedInspectorTabs_Theme.colors.42.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.42.group>
+  <UIRethemedInspectorTabs_Theme.colors.43.label>химическая зависимость</UIRethemedInspectorTabs_Theme.colors.43.label>
+  <UIRethemedInspectorTabs_Theme.colors.43.description>Значок предупреждения о химической зависимости во вкладке «Здоровье» и расходящиеся от него кольца.</UIRethemedInspectorTabs_Theme.colors.43.description>
+  <UIRethemedInspectorTabs_Theme.colors.43.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.43.group>
+  <UIRethemedInspectorTabs_Theme.colors.44.label>психоз воскрешения</UIRethemedInspectorTabs_Theme.colors.44.label>
+  <UIRethemedInspectorTabs_Theme.colors.44.description>Значок предупреждения о психозе воскрешения во вкладке «Здоровье» и расходящиеся от него кольца.</UIRethemedInspectorTabs_Theme.colors.44.description>
+  <UIRethemedInspectorTabs_Theme.colors.44.group>Предупреждения о смерти</UIRethemedInspectorTabs_Theme.colors.44.group>
+  <UIRethemedInspectorTabs_Theme.colors.45.label>сильная боль</UIRethemedInspectorTabs_Theme.colors.45.label>
+  <UIRethemedInspectorTabs_Theme.colors.45.description>Боль сильнее серьёзной, во вкладке «Здоровье».</UIRethemedInspectorTabs_Theme.colors.45.description>
+  <UIRethemedInspectorTabs_Theme.colors.45.group>Вкладки</UIRethemedInspectorTabs_Theme.colors.45.group>
+  <UIRethemedInspectorTabs_Theme.colors.46.label>заключённый</UIRethemedInspectorTabs_Theme.colors.46.label>
+  <UIRethemedInspectorTabs_Theme.colors.46.description>Шапка вкладки «Заключённый» и метки заключённого — цвет, которым игра выделяет их имена.</UIRethemedInspectorTabs_Theme.colors.46.description>
+  <UIRethemedInspectorTabs_Theme.colors.46.group>Вкладки</UIRethemedInspectorTabs_Theme.colors.46.group>
+  <UIRethemedInspectorTabs_Theme.colors.47.label>раб</UIRethemedInspectorTabs_Theme.colors.47.label>
+  <UIRethemedInspectorTabs_Theme.colors.47.description>Шапка вкладки «Раб» и метки раба — цвет, которым игра выделяет их имена.</UIRethemedInspectorTabs_Theme.colors.47.description>
+  <UIRethemedInspectorTabs_Theme.colors.47.group>Вкладки</UIRethemedInspectorTabs_Theme.colors.47.group>
+  <UIRethemedInspectorTabs_Theme.colors.48.label>работа, запрещённая титулом</UIRethemedInspectorTabs_Theme.colors.48.label>
+  <UIRethemedInspectorTabs_Theme.colors.48.description>Работа, которую исключает королевский титул, во вкладке «Персона», как её показывает игра.</UIRethemedInspectorTabs_Theme.colors.48.description>
+  <UIRethemedInspectorTabs_Theme.colors.48.group>Вкладки</UIRethemedInspectorTabs_Theme.colors.48.group>
+  <UIRethemedInspectorTabs_Theme.colors.49.label>мужской</UIRethemedInspectorTabs_Theme.colors.49.label>
+  <UIRethemedInspectorTabs_Theme.colors.49.description>Метка пола на табличке с именем во вкладке «Персона».</UIRethemedInspectorTabs_Theme.colors.49.description>
+  <UIRethemedInspectorTabs_Theme.colors.49.group>Вкладки</UIRethemedInspectorTabs_Theme.colors.49.group>
+  <UIRethemedInspectorTabs_Theme.colors.50.label>женский</UIRethemedInspectorTabs_Theme.colors.50.label>
+  <UIRethemedInspectorTabs_Theme.colors.50.description>Метка пола на табличке с именем во вкладке «Персона».</UIRethemedInspectorTabs_Theme.colors.50.description>
+  <UIRethemedInspectorTabs_Theme.colors.50.group>Вкладки</UIRethemedInspectorTabs_Theme.colors.50.group>
+  <UIRethemedInspectorTabs_Theme.colors.51.label>любовники</UIRethemedInspectorTabs_Theme.colors.51.label>
+  <UIRethemedInspectorTabs_Theme.colors.51.description>Кнопка романтики во вкладке «Общение».</UIRethemedInspectorTabs_Theme.colors.51.description>
+  <UIRethemedInspectorTabs_Theme.colors.51.group>Вкладки</UIRethemedInspectorTabs_Theme.colors.51.group>
+  <UIRethemedMainBar_Theme.colors.0.label>названия кнопок</UIRethemedMainBar_Theme.colors.0.label>
+  <UIRethemedMainBar_Theme.colors.0.description>Названия кнопок панели, пока их вкладка закрыта, и буквы на кнопке без значка. А также значки панели из UI Rethemed - Ядро, свои и выбранные, при закрытой и открытой вкладке. Изначально — стандартный серый.</UIRethemedMainBar_Theme.colors.0.description>
+  <UIRethemedMainBar_Theme.colors.0.group>Панель</UIRethemedMainBar_Theme.colors.0.group>
+  <UIRethemedMainBar_Theme.colors.1.label>весна</UIRethemedMainBar_Theme.colors.1.label>
+  <UIRethemedMainBar_Theme.colors.1.description>Весенний отрезок года на карточке даты.</UIRethemedMainBar_Theme.colors.1.description>
+  <UIRethemedMainBar_Theme.colors.1.group>Времена года</UIRethemedMainBar_Theme.colors.1.group>
+  <UIRethemedMainBar_Theme.colors.2.label>лето</UIRethemedMainBar_Theme.colors.2.label>
+  <UIRethemedMainBar_Theme.colors.2.description>Летний отрезок года на карточке даты, в том числе при вечном лете.</UIRethemedMainBar_Theme.colors.2.description>
+  <UIRethemedMainBar_Theme.colors.2.group>Времена года</UIRethemedMainBar_Theme.colors.2.group>
+  <UIRethemedMainBar_Theme.colors.3.label>осень</UIRethemedMainBar_Theme.colors.3.label>
+  <UIRethemedMainBar_Theme.colors.3.description>Осенний отрезок года на карточке даты.</UIRethemedMainBar_Theme.colors.3.description>
+  <UIRethemedMainBar_Theme.colors.3.group>Времена года</UIRethemedMainBar_Theme.colors.3.group>
+  <UIRethemedMainBar_Theme.colors.4.label>зима</UIRethemedMainBar_Theme.colors.4.label>
+  <UIRethemedMainBar_Theme.colors.4.description>Зимний отрезок года на карточке даты, в том числе при вечной зиме.</UIRethemedMainBar_Theme.colors.4.description>
+  <UIRethemedMainBar_Theme.colors.4.group>Времена года</UIRethemedMainBar_Theme.colors.4.group>
+  <UIRethemedMainBar_Theme.colors.5.label>название весны</UIRethemedMainBar_Theme.colors.5.label>
+  <UIRethemedMainBar_Theme.colors.5.description>Названия весеннего квадрума и сезона на индикаторе даты и его карточке.</UIRethemedMainBar_Theme.colors.5.description>
+  <UIRethemedMainBar_Theme.colors.5.group>Названия времён года</UIRethemedMainBar_Theme.colors.5.group>
+  <UIRethemedMainBar_Theme.colors.6.label>название лета</UIRethemedMainBar_Theme.colors.6.label>
+  <UIRethemedMainBar_Theme.colors.6.description>Названия летнего квадрума и сезона на индикаторе даты и его карточке.</UIRethemedMainBar_Theme.colors.6.description>
+  <UIRethemedMainBar_Theme.colors.6.group>Названия времён года</UIRethemedMainBar_Theme.colors.6.group>
+  <UIRethemedMainBar_Theme.colors.7.label>название осени</UIRethemedMainBar_Theme.colors.7.label>
+  <UIRethemedMainBar_Theme.colors.7.description>Названия осеннего квадрума и сезона на индикаторе даты и его карточке.</UIRethemedMainBar_Theme.colors.7.description>
+  <UIRethemedMainBar_Theme.colors.7.group>Названия времён года</UIRethemedMainBar_Theme.colors.7.group>
+  <UIRethemedMainBar_Theme.colors.8.label>название зимы</UIRethemedMainBar_Theme.colors.8.label>
+  <UIRethemedMainBar_Theme.colors.8.description>Названия зимнего квадрума и сезона на индикаторе даты и его карточке.</UIRethemedMainBar_Theme.colors.8.description>
+  <UIRethemedMainBar_Theme.colors.8.group>Названия времён года</UIRethemedMainBar_Theme.colors.8.group>
+  <UIRethemedNotifications_Theme.colors.0.label>хорошо</UIRethemedNotifications_Theme.colors.0.label>
+  <UIRethemedNotifications_Theme.colors.0.description>Хорошие новости: присоединился поселенец, выполнено задание, день рождения. Полоса вдоль верха письма, слот и свечение события или оповещения.</UIRethemedNotifications_Theme.colors.0.description>
+  <UIRethemedNotifications_Theme.colors.0.group>Виды новостей</UIRethemedNotifications_Theme.colors.0.group>
+  <UIRethemedNotifications_Theme.colors.1.label>сведения</UIRethemedNotifications_Theme.colors.1.label>
+  <UIRethemedNotifications_Theme.colors.1.description>То, что просто стоит знать, и всё без другого вида. Полоса вдоль верха письма, слот и свечение события или оповещения.</UIRethemedNotifications_Theme.colors.1.description>
+  <UIRethemedNotifications_Theme.colors.1.group>Виды новостей</UIRethemedNotifications_Theme.colors.1.group>
+  <UIRethemedNotifications_Theme.colors.2.label>низко</UIRethemedNotifications_Theme.colors.2.label>
+  <UIRethemedNotifications_Theme.colors.2.description>Мелкие новости, не требующие действий, — для событий, которые выбирают этот вид. Полоса вдоль верха письма, слот и свечение события или оповещения.</UIRethemedNotifications_Theme.colors.2.description>
+  <UIRethemedNotifications_Theme.colors.2.group>Виды новостей</UIRethemedNotifications_Theme.colors.2.group>
+  <UIRethemedNotifications_Theme.colors.3.label>предупреждение</UIRethemedNotifications_Theme.colors.3.label>
+  <UIRethemedNotifications_Theme.colors.3.description>Малые угрозы и то, за чем стоит следить: опасная погода, нервные срывы, бешеные животные. Полоса вдоль верха письма, слот и свечение события или оповещения.</UIRethemedNotifications_Theme.colors.3.description>
+  <UIRethemedNotifications_Theme.colors.3.group>Виды новостей</UIRethemedNotifications_Theme.colors.3.group>
+  <UIRethemedNotifications_Theme.colors.4.label>серьёзно</UIRethemedNotifications_Theme.colors.4.label>
+  <UIRethemedNotifications_Theme.colors.4.description>Хуже предупреждения, но ещё не опасность, — для событий, которые выбирают этот вид. Полоса вдоль верха письма, слот и свечение события или оповещения.</UIRethemedNotifications_Theme.colors.4.description>
+  <UIRethemedNotifications_Theme.colors.4.group>Виды новостей</UIRethemedNotifications_Theme.colors.4.group>
+  <UIRethemedNotifications_Theme.colors.5.label>опасность</UIRethemedNotifications_Theme.colors.5.label>
+  <UIRethemedNotifications_Theme.colors.5.description>Большие угрозы и плохие новости: набеги, осады, смерти. Полоса вдоль верха письма, слот и свечение события или оповещения.</UIRethemedNotifications_Theme.colors.5.description>
+  <UIRethemedNotifications_Theme.colors.5.group>Виды новостей</UIRethemedNotifications_Theme.colors.5.group>
+  <UIRethemedNotifications_Theme.colors.6.label>необычное</UIRethemedNotifications_Theme.colors.6.label>
+  <UIRethemedNotifications_Theme.colors.6.description>Странное и психическое — для событий, которые выбирают этот вид, как белая мгла, зной и психические события Vanilla Events Expanded. Полоса вдоль верха письма, слот и свечение события или оповещения.</UIRethemedNotifications_Theme.colors.6.description>
+  <UIRethemedNotifications_Theme.colors.6.group>Виды новостей</UIRethemedNotifications_Theme.colors.6.group>
+  <UIRethemedNotifications_Theme.colors.7.label>хорошо</UIRethemedNotifications_Theme.colors.7.label>
+  <UIRethemedNotifications_Theme.colors.7.description>Значок хороших новостей, ярче их полосы.</UIRethemedNotifications_Theme.colors.7.description>
+  <UIRethemedNotifications_Theme.colors.7.group>Их значки</UIRethemedNotifications_Theme.colors.7.group>
+  <UIRethemedNotifications_Theme.colors.8.label>сведения</UIRethemedNotifications_Theme.colors.8.label>
+  <UIRethemedNotifications_Theme.colors.8.description>Значок сведений, ярче их полосы.</UIRethemedNotifications_Theme.colors.8.description>
+  <UIRethemedNotifications_Theme.colors.8.group>Их значки</UIRethemedNotifications_Theme.colors.8.group>
+  <UIRethemedNotifications_Theme.colors.9.label>низко</UIRethemedNotifications_Theme.colors.9.label>
+  <UIRethemedNotifications_Theme.colors.9.description>Значок мелких новостей, ярче их полосы.</UIRethemedNotifications_Theme.colors.9.description>
+  <UIRethemedNotifications_Theme.colors.9.group>Их значки</UIRethemedNotifications_Theme.colors.9.group>
+  <UIRethemedNotifications_Theme.colors.10.label>предупреждение</UIRethemedNotifications_Theme.colors.10.label>
+  <UIRethemedNotifications_Theme.colors.10.description>Значок предупреждений, ярче их полосы.</UIRethemedNotifications_Theme.colors.10.description>
+  <UIRethemedNotifications_Theme.colors.10.group>Их значки</UIRethemedNotifications_Theme.colors.10.group>
+  <UIRethemedNotifications_Theme.colors.11.label>серьёзно</UIRethemedNotifications_Theme.colors.11.label>
+  <UIRethemedNotifications_Theme.colors.11.description>Значок серьёзных новостей, ярче их полосы.</UIRethemedNotifications_Theme.colors.11.description>
+  <UIRethemedNotifications_Theme.colors.11.group>Их значки</UIRethemedNotifications_Theme.colors.11.group>
+  <UIRethemedNotifications_Theme.colors.12.label>опасность</UIRethemedNotifications_Theme.colors.12.label>
+  <UIRethemedNotifications_Theme.colors.12.description>Значок опасности, ярче её полосы.</UIRethemedNotifications_Theme.colors.12.description>
+  <UIRethemedNotifications_Theme.colors.12.group>Их значки</UIRethemedNotifications_Theme.colors.12.group>
+  <UIRethemedNotifications_Theme.colors.13.label>необычное</UIRethemedNotifications_Theme.colors.13.label>
+  <UIRethemedNotifications_Theme.colors.13.description>Значок необычных новостей, ярче их полосы.</UIRethemedNotifications_Theme.colors.13.description>
+  <UIRethemedNotifications_Theme.colors.13.group>Их значки</UIRethemedNotifications_Theme.colors.13.group>
+  <UIRethemedNotifications_Theme.colors.14.label>весна</UIRethemedNotifications_Theme.colors.14.label>
+  <UIRethemedNotifications_Theme.colors.14.description>Названия весеннего квадрума в «Календаре».</UIRethemedNotifications_Theme.colors.14.description>
+  <UIRethemedNotifications_Theme.colors.14.group>Времена года</UIRethemedNotifications_Theme.colors.14.group>
+  <UIRethemedNotifications_Theme.colors.15.label>лето</UIRethemedNotifications_Theme.colors.15.label>
+  <UIRethemedNotifications_Theme.colors.15.description>Названия летнего квадрума в «Календаре», в том числе при вечном лете.</UIRethemedNotifications_Theme.colors.15.description>
+  <UIRethemedNotifications_Theme.colors.15.group>Времена года</UIRethemedNotifications_Theme.colors.15.group>
+  <UIRethemedNotifications_Theme.colors.16.label>осень</UIRethemedNotifications_Theme.colors.16.label>
+  <UIRethemedNotifications_Theme.colors.16.description>Названия осеннего квадрума в «Календаре».</UIRethemedNotifications_Theme.colors.16.description>
+  <UIRethemedNotifications_Theme.colors.16.group>Времена года</UIRethemedNotifications_Theme.colors.16.group>
+  <UIRethemedNotifications_Theme.colors.17.label>зима</UIRethemedNotifications_Theme.colors.17.label>
+  <UIRethemedNotifications_Theme.colors.17.description>Названия зимнего квадрума в «Календаре», в том числе при вечной зиме.</UIRethemedNotifications_Theme.colors.17.description>
+  <UIRethemedNotifications_Theme.colors.17.group>Времена года</UIRethemedNotifications_Theme.colors.17.group>
+  <UIRethemedColonistCard_Theme.colors.0.label>ваше</UIRethemedColonistCard_Theme.colors.0.label>
+  <UIRethemedColonistCard_Theme.colors.0.description>То, что принадлежит колонии: поселенцы, рабы, её животные, мехи, постройки и зоны.</UIRethemedColonistCard_Theme.colors.0.description>
+  <UIRethemedColonistCard_Theme.colors.0.group>Чем это вам приходится</UIRethemedColonistCard_Theme.colors.0.group>
+  <UIRethemedColonistCard_Theme.colors.1.label>союзник</UIRethemedColonistCard_Theme.colors.1.label>
+  <UIRethemedColonistCard_Theme.colors.1.description>Люди и вещи союзника.</UIRethemedColonistCard_Theme.colors.1.description>
+  <UIRethemedColonistCard_Theme.colors.1.group>Чем это вам приходится</UIRethemedColonistCard_Theme.colors.1.group>
+  <UIRethemedColonistCard_Theme.colors.2.label>враждебное</UIRethemedColonistCard_Theme.colors.2.label>
+  <UIRethemedColonistCard_Theme.colors.2.description>Всё враждебное вам: налётчики, животные-людоеды, вражеские турели.</UIRethemedColonistCard_Theme.colors.2.description>
+  <UIRethemedColonistCard_Theme.colors.2.group>Чем это вам приходится</UIRethemedColonistCard_Theme.colors.2.group>
+  <UIRethemedColonistCard_Theme.colors.3.label>нейтрально</UIRethemedColonistCard_Theme.colors.3.label>
+  <UIRethemedColonistCard_Theme.colors.3.description>Всё нейтральное или ничейное: дикие животные, предметы, люди нейтральной фракции.</UIRethemedColonistCard_Theme.colors.3.description>
+  <UIRethemedColonistCard_Theme.colors.3.group>Чем это вам приходится</UIRethemedColonistCard_Theme.colors.3.group>
+  <UIRethemedColonistCard_Theme.colors.4.label>заключённый</UIRethemedColonistCard_Theme.colors.4.label>
+  <UIRethemedColonistCard_Theme.colors.4.description>Заключённый колонии: край заголовка переходит от цвета его фракции к этому.</UIRethemedColonistCard_Theme.colors.4.description>
+  <UIRethemedColonistCard_Theme.colors.4.group>Чем это вам приходится</UIRethemedColonistCard_Theme.colors.4.group>
+  <UIRethemedColonistCard_Theme.colors.5.label>раб</UIRethemedColonistCard_Theme.colors.5.label>
+  <UIRethemedColonistCard_Theme.colors.5.description>Раб колонии: край заголовка переходит от цвета колонии к этому.</UIRethemedColonistCard_Theme.colors.5.description>
+  <UIRethemedColonistCard_Theme.colors.5.group>Чем это вам приходится</UIRethemedColonistCard_Theme.colors.5.group>
+  <UIRethemedColonistCard_Theme.colors.6.label>хорошо</UIRethemedColonistCard_Theme.colors.6.label>
+  <UIRethemedColonistCard_Theme.colors.6.description>Нормальный уровень и то, что идёт хорошо: нужда, здоровье, настроение, прочность, рост посева, свежесть блюда.</UIRethemedColonistCard_Theme.colors.6.description>
+  <UIRethemedColonistCard_Theme.colors.6.group>Уровни</UIRethemedColonistCard_Theme.colors.6.group>
+  <UIRethemedColonistCard_Theme.colors.7.label>низко</UIRethemedColonistCard_Theme.colors.7.label>
+  <UIRethemedColonistCard_Theme.colors.7.description>Снижающийся уровень и то, за чем стоит следить: нужда ниже половины, риск лёгкого срыва, портящееся блюдо, побеждаемая болезнь.</UIRethemedColonistCard_Theme.colors.7.description>
+  <UIRethemedColonistCard_Theme.colors.7.group>Уровни</UIRethemedColonistCard_Theme.colors.7.group>
+  <UIRethemedColonistCard_Theme.colors.8.label>плохо</UIRethemedColonistCard_Theme.colors.8.label>
+  <UIRethemedColonistCard_Theme.colors.8.description>Опасный уровень и то, что идёт плохо: почти пустая нужда, риск серьёзного срыва, погибающее растение, болезнь, опережающая иммунитет.</UIRethemedColonistCard_Theme.colors.8.description>
+  <UIRethemedColonistCard_Theme.colors.8.group>Уровни</UIRethemedColonistCard_Theme.colors.8.group>
+  <UIRethemedColonistCard_Theme.colors.9.label>мужской</UIRethemedColonistCard_Theme.colors.9.label>
+  <UIRethemedColonistCard_Theme.colors.9.description>Метка пола у пешки мужского пола.</UIRethemedColonistCard_Theme.colors.9.description>
+  <UIRethemedColonistCard_Theme.colors.9.group>Пол</UIRethemedColonistCard_Theme.colors.9.group>
+  <UIRethemedColonistCard_Theme.colors.10.label>женский</UIRethemedColonistCard_Theme.colors.10.label>
+  <UIRethemedColonistCard_Theme.colors.10.description>Метка пола у пешки женского пола.</UIRethemedColonistCard_Theme.colors.10.description>
+  <UIRethemedColonistCard_Theme.colors.10.group>Пол</UIRethemedColonistCard_Theme.colors.10.group>
+  <UIRethemedWildlife_Theme.colors.0.label>мирное</UIRethemedWildlife_Theme.colors.0.label>
+  <UIRethemedWildlife_Theme.colors.0.description>Животное, которое никогда ни на кого не нападает: метка, слот и полоса угрозы и его шапка в подробностях.</UIRethemedWildlife_Theme.colors.0.description>
+  <UIRethemedWildlife_Theme.colors.0.group>Угрозы</UIRethemedWildlife_Theme.colors.0.group>
+  <UIRethemedWildlife_Theme.colors.1.label>осторожное</UIRethemedWildlife_Theme.colors.1.label>
+  <UIRethemedWildlife_Theme.colors.1.description>Животное, которое может напасть на охотника: метка, слот и полоса угрозы и его шапка в подробностях.</UIRethemedWildlife_Theme.colors.1.description>
+  <UIRethemedWildlife_Theme.colors.1.group>Угрозы</UIRethemedWildlife_Theme.colors.1.group>
+  <UIRethemedWildlife_Theme.colors.2.label>агрессивное</UIRethemedWildlife_Theme.colors.2.label>
+  <UIRethemedWildlife_Theme.colors.2.description>Животное, которое, скорее всего, нападёт на охотника: метка, слот и полоса угрозы и его шапка в подробностях. Этого же цвета кожа везде, где показана добыча с охоты.</UIRethemedWildlife_Theme.colors.2.description>
+  <UIRethemedWildlife_Theme.colors.2.group>Угрозы</UIRethemedWildlife_Theme.colors.2.group>
+  <UIRethemedWildlife_Theme.colors.3.label>опасное</UIRethemedWildlife_Theme.colors.3.label>
+  <UIRethemedWildlife_Theme.colors.3.description>Животное, способное убить: метка, слот и полоса угрозы и его шапка в подробностях.</UIRethemedWildlife_Theme.colors.3.description>
+  <UIRethemedWildlife_Theme.colors.3.group>Угрозы</UIRethemedWildlife_Theme.colors.3.group>
+  <UIRethemedWildlife_Theme.colors.4.label>дикари</UIRethemedWildlife_Theme.colors.4.label>
+  <UIRethemedWildlife_Theme.colors.4.description>Дикие мужчины и женщины: их метка, слот и полоса и их шапка в подробностях. Стандартный цвет имени дикаря, усиленный до насыщенности темы.</UIRethemedWildlife_Theme.colors.4.description>
+  <UIRethemedWildlife_Theme.colors.4.group>Угрозы</UIRethemedWildlife_Theme.colors.4.group>
+  <UIRethemedWildlife_Theme.colors.5.label>мирное</UIRethemedWildlife_Theme.colors.5.label>
+  <UIRethemedWildlife_Theme.colors.5.description>Текст и значки цвета мирных: название угрозы и её значок на метке.</UIRethemedWildlife_Theme.colors.5.description>
+  <UIRethemedWildlife_Theme.colors.5.group>Текст угроз</UIRethemedWildlife_Theme.colors.5.group>
+  <UIRethemedWildlife_Theme.colors.6.label>осторожное</UIRethemedWildlife_Theme.colors.6.label>
+  <UIRethemedWildlife_Theme.colors.6.description>Текст и значки цвета осторожных: название угрозы, её значок на метке и шанс мести.</UIRethemedWildlife_Theme.colors.6.description>
+  <UIRethemedWildlife_Theme.colors.6.group>Текст угроз</UIRethemedWildlife_Theme.colors.6.group>
+  <UIRethemedWildlife_Theme.colors.7.label>агрессивное</UIRethemedWildlife_Theme.colors.7.label>
+  <UIRethemedWildlife_Theme.colors.7.description>Текст и значки цвета агрессивных: название угрозы, её значок на метке, шанс мести и количество кожи.</UIRethemedWildlife_Theme.colors.7.description>
+  <UIRethemedWildlife_Theme.colors.7.group>Текст угроз</UIRethemedWildlife_Theme.colors.7.group>
+  <UIRethemedWildlife_Theme.colors.8.label>опасное</UIRethemedWildlife_Theme.colors.8.label>
+  <UIRethemedWildlife_Theme.colors.8.description>Текст и значки цвета опасных: название угрозы, её значок на метке и шанс мести.</UIRethemedWildlife_Theme.colors.8.description>
+  <UIRethemedWildlife_Theme.colors.8.group>Текст угроз</UIRethemedWildlife_Theme.colors.8.group>
+  <UIRethemedWildlife_Theme.colors.9.label>дикари</UIRethemedWildlife_Theme.colors.9.label>
+  <UIRethemedWildlife_Theme.colors.9.description>Текст и значки цвета дикарей.</UIRethemedWildlife_Theme.colors.9.description>
+  <UIRethemedWildlife_Theme.colors.9.group>Текст угроз</UIRethemedWildlife_Theme.colors.9.group>
+  <UIRethemedWildlife_Theme.colors.10.label>хорошо</UIRethemedWildlife_Theme.colors.10.label>
+  <UIRethemedWildlife_Theme.colors.10.description>Простое или хорошее: низкая дикость, доступный вашим дрессировщикам навык приручения, хорошее здоровье, лучшая обучаемость, польза приручённого животного.</UIRethemedWildlife_Theme.colors.10.description>
+  <UIRethemedWildlife_Theme.colors.10.group>Уровни</UIRethemedWildlife_Theme.colors.10.group>
+  <UIRethemedWildlife_Theme.colors.11.label>низко</UIRethemedWildlife_Theme.colors.11.label>
+  <UIRethemedWildlife_Theme.colors.11.description>Среднее: навык приручения, доступный лишь для части животных вида, снижающееся здоровье, больное животное, шанс нападения на дрессировщика.</UIRethemedWildlife_Theme.colors.11.description>
+  <UIRethemedWildlife_Theme.colors.11.group>Уровни</UIRethemedWildlife_Theme.colors.11.group>
+  <UIRethemedWildlife_Theme.colors.12.label>плохо</UIRethemedWildlife_Theme.colors.12.label>
+  <UIRethemedWildlife_Theme.colors.12.description>Сложное или опасное: высокая дикость, недоступный вашим дрессировщикам навык приручения, плохое здоровье, боевая мощь выше «опасного», хищник, животные-людоеды.</UIRethemedWildlife_Theme.colors.12.description>
+  <UIRethemedWildlife_Theme.colors.12.group>Уровни</UIRethemedWildlife_Theme.colors.12.group>
+  <UIRethemedWildlife_Theme.colors.13.label>сведения</UIRethemedWildlife_Theme.colors.13.label>
+  <UIRethemedWildlife_Theme.colors.13.description>Просто факты, не хорошие и не плохие: размер тела, скорость, боевая мощь ниже «опасного», средняя обучаемость, беременность.</UIRethemedWildlife_Theme.colors.13.description>
+  <UIRethemedWildlife_Theme.colors.13.group>Уровни</UIRethemedWildlife_Theme.colors.13.group>
+  <UIRethemedWildlife_Theme.colors.14.label>превосходно</UIRethemedWildlife_Theme.colors.14.label>
+  <UIRethemedWildlife_Theme.colors.14.description>Лучшее из возможного: навык поселенца «Животные» или «Дальний бой» от 15 в меню выбора исполнителя. От 10 — «хорошо», от 5 — «сведения».</UIRethemedWildlife_Theme.colors.14.description>
+  <UIRethemedWildlife_Theme.colors.14.group>Уровни</UIRethemedWildlife_Theme.colors.14.group>
+  <UIRethemedWildlife_Theme.colors.15.label>хорошо</UIRethemedWildlife_Theme.colors.15.label>
+  <UIRethemedWildlife_Theme.colors.15.description>Текст и значки цвета «хорошо».</UIRethemedWildlife_Theme.colors.15.description>
+  <UIRethemedWildlife_Theme.colors.15.group>Текст уровней</UIRethemedWildlife_Theme.colors.15.group>
+  <UIRethemedWildlife_Theme.colors.16.label>низко</UIRethemedWildlife_Theme.colors.16.label>
+  <UIRethemedWildlife_Theme.colors.16.description>Текст и значки цвета «низко».</UIRethemedWildlife_Theme.colors.16.description>
+  <UIRethemedWildlife_Theme.colors.16.group>Текст уровней</UIRethemedWildlife_Theme.colors.16.group>
+  <UIRethemedWildlife_Theme.colors.17.label>плохо</UIRethemedWildlife_Theme.colors.17.label>
+  <UIRethemedWildlife_Theme.colors.17.description>Текст и значки цвета «плохо».</UIRethemedWildlife_Theme.colors.17.description>
+  <UIRethemedWildlife_Theme.colors.17.group>Текст уровней</UIRethemedWildlife_Theme.colors.17.group>
+  <UIRethemedWildlife_Theme.colors.18.label>сведения</UIRethemedWildlife_Theme.colors.18.label>
+  <UIRethemedWildlife_Theme.colors.18.description>Текст и значки цвета «сведения».</UIRethemedWildlife_Theme.colors.18.description>
+  <UIRethemedWildlife_Theme.colors.18.group>Текст уровней</UIRethemedWildlife_Theme.colors.18.group>
+  <UIRethemedWildlife_Theme.colors.19.label>молодое</UIRethemedWildlife_Theme.colors.19.label>
+  <UIRethemedWildlife_Theme.colors.19.description>Животное, которое ещё не выросло.</UIRethemedWildlife_Theme.colors.19.description>
+  <UIRethemedWildlife_Theme.colors.19.group>Возраст</UIRethemedWildlife_Theme.colors.19.group>
+  <UIRethemedWildlife_Theme.colors.20.label>старое</UIRethemedWildlife_Theme.colors.20.label>
+  <UIRethemedWildlife_Theme.colors.20.description>Животное, приближающееся к ожидаемому сроку жизни, — между цветами «низко» и «плохо».</UIRethemedWildlife_Theme.colors.20.description>
+  <UIRethemedWildlife_Theme.colors.20.group>Возраст</UIRethemedWildlife_Theme.colors.20.group>
+  <UIRethemedWildlife_Theme.colors.21.label>охота</UIRethemedWildlife_Theme.colors.21.label>
+  <UIRethemedWildlife_Theme.colors.21.description>Отмечено для охоты: ячейка, свечение строки и счётчик в сводке.</UIRethemedWildlife_Theme.colors.21.description>
+  <UIRethemedWildlife_Theme.colors.21.group>Пометки</UIRethemedWildlife_Theme.colors.21.group>
+  <UIRethemedWildlife_Theme.colors.22.label>приручение</UIRethemedWildlife_Theme.colors.22.label>
+  <UIRethemedWildlife_Theme.colors.22.description>Отмечено для приручения: ячейка, свечение строки и счётчик в сводке.</UIRethemedWildlife_Theme.colors.22.description>
+  <UIRethemedWildlife_Theme.colors.22.group>Пометки</UIRethemedWildlife_Theme.colors.22.group>
+  <UIRethemedWildlife_Theme.colors.23.label>мясо</UIRethemedWildlife_Theme.colors.23.label>
+  <UIRethemedWildlife_Theme.colors.23.description>Мясо везде, где показана добыча с охоты: его слот в подробностях и сводке.</UIRethemedWildlife_Theme.colors.23.description>
+  <UIRethemedWildlife_Theme.colors.23.group>Пометки</UIRethemedWildlife_Theme.colors.23.group>
+  <UIRethemedWildlife_Theme.colors.24.label>количество мяса</UIRethemedWildlife_Theme.colors.24.label>
+  <UIRethemedWildlife_Theme.colors.24.description>Сколько мяса — везде, где показана добыча с охоты.</UIRethemedWildlife_Theme.colors.24.description>
+  <UIRethemedWildlife_Theme.colors.24.group>Пометки</UIRethemedWildlife_Theme.colors.24.group>
+  <UIRethemedQuests_Theme.colors.0.label>предложено</UIRethemedQuests_Theme.colors.0.label>
+  <UIRethemedQuests_Theme.colors.0.description>Задание, ожидающее, пока вы его примете: слот и контур в списке, полоса в подробностях и предложение на шкале времени.</UIRethemedQuests_Theme.colors.0.description>
+  <UIRethemedQuests_Theme.colors.0.group>Этапы</UIRethemedQuests_Theme.colors.0.group>
+  <UIRethemedQuests_Theme.colors.1.label>выполняется</UIRethemedQuests_Theme.colors.1.label>
+  <UIRethemedQuests_Theme.colors.1.description>Принятое вами задание, которое ещё идёт: слот и контур в списке и полоса в подробностях.</UIRethemedQuests_Theme.colors.1.description>
+  <UIRethemedQuests_Theme.colors.1.group>Этапы</UIRethemedQuests_Theme.colors.1.group>
+  <UIRethemedQuests_Theme.colors.2.label>успех</UIRethemedQuests_Theme.colors.2.label>
+  <UIRethemedQuests_Theme.colors.2.description>Задание, завершившееся успехом: слот, счётчик в заголовке и полоса в подробностях.</UIRethemedQuests_Theme.colors.2.description>
+  <UIRethemedQuests_Theme.colors.2.group>Этапы</UIRethemedQuests_Theme.colors.2.group>
+  <UIRethemedQuests_Theme.colors.3.label>провал</UIRethemedQuests_Theme.colors.3.label>
+  <UIRethemedQuests_Theme.colors.3.description>Задание, завершившееся провалом: слот, счётчик в заголовке и полоса в подробностях.</UIRethemedQuests_Theme.colors.3.description>
+  <UIRethemedQuests_Theme.colors.3.group>Этапы</UIRethemedQuests_Theme.colors.3.group>
+  <UIRethemedQuests_Theme.colors.4.label>предложение истекло</UIRethemedQuests_Theme.colors.4.label>
+  <UIRethemedQuests_Theme.colors.4.description>Предложение, которое истекло раньше, чем его приняли: слот, счётчик в заголовке и полоса в подробностях.</UIRethemedQuests_Theme.colors.4.description>
+  <UIRethemedQuests_Theme.colors.4.group>Этапы</UIRethemedQuests_Theme.colors.4.group>
+  <UIRethemedQuests_Theme.colors.5.label>предложено</UIRethemedQuests_Theme.colors.5.label>
+  <UIRethemedQuests_Theme.colors.5.description>Слова и значки предложенного задания.</UIRethemedQuests_Theme.colors.5.description>
+  <UIRethemedQuests_Theme.colors.5.group>Текст этапов</UIRethemedQuests_Theme.colors.5.group>
+  <UIRethemedQuests_Theme.colors.6.label>выполняется</UIRethemedQuests_Theme.colors.6.label>
+  <UIRethemedQuests_Theme.colors.6.description>Слова и значки выполняемого задания.</UIRethemedQuests_Theme.colors.6.description>
+  <UIRethemedQuests_Theme.colors.6.group>Текст этапов</UIRethemedQuests_Theme.colors.6.group>
+  <UIRethemedQuests_Theme.colors.7.label>успех</UIRethemedQuests_Theme.colors.7.label>
+  <UIRethemedQuests_Theme.colors.7.description>Слова и значки успешного задания.</UIRethemedQuests_Theme.colors.7.description>
+  <UIRethemedQuests_Theme.colors.7.group>Текст этапов</UIRethemedQuests_Theme.colors.7.group>
+  <UIRethemedQuests_Theme.colors.8.label>провал</UIRethemedQuests_Theme.colors.8.label>
+  <UIRethemedQuests_Theme.colors.8.description>Слова и значки проваленного задания.</UIRethemedQuests_Theme.colors.8.description>
+  <UIRethemedQuests_Theme.colors.8.group>Текст этапов</UIRethemedQuests_Theme.colors.8.group>
+  <UIRethemedQuests_Theme.colors.9.label>предложение истекло</UIRethemedQuests_Theme.colors.9.label>
+  <UIRethemedQuests_Theme.colors.9.description>Слова и значки истёкшего предложения.</UIRethemedQuests_Theme.colors.9.description>
+  <UIRethemedQuests_Theme.colors.9.group>Текст этапов</UIRethemedQuests_Theme.colors.9.group>
+  <UIRethemedArchitect_Theme.colors.0.label>можно построить</UIRethemedArchitect_Theme.colors.0.label>
+  <UIRethemedArchitect_Theme.colors.0.description>Запасов хватает на постройку из выбранного материала: контур карточки, её сектор на круге избранного и достаточная стоимость в подробностях.</UIRethemedArchitect_Theme.colors.0.description>
+  <UIRethemedArchitect_Theme.colors.0.group>Запасы</UIRethemedArchitect_Theme.colors.0.group>
+  <UIRethemedArchitect_Theme.colors.1.label>другой материал</UIRethemedArchitect_Theme.colors.1.label>
+  <UIRethemedArchitect_Theme.colors.1.description>Выбранного материала не хватает, но хватает другого или другого вида из выпадающего списка: контур карточки, её сектор и строка стоимости в подробностях.</UIRethemedArchitect_Theme.colors.1.description>
+  <UIRethemedArchitect_Theme.colors.1.group>Запасы</UIRethemedArchitect_Theme.colors.1.group>
+  <UIRethemedArchitect_Theme.colors.2.label>не хватает</UIRethemedArchitect_Theme.colors.2.label>
+  <UIRethemedArchitect_Theme.colors.2.description>Запасов не хватает ни в каком материале или виде: контур карточки, её сектор и недостающая стоимость в подробностях.</UIRethemedArchitect_Theme.colors.2.description>
+  <UIRethemedArchitect_Theme.colors.2.group>Запасы</UIRethemedArchitect_Theme.colors.2.group>
+  <UIRethemedArchitect_Theme.colors.3.label>можно построить</UIRethemedArchitect_Theme.colors.3.label>
+  <UIRethemedArchitect_Theme.colors.3.description>Текст о том, что можно построить.</UIRethemedArchitect_Theme.colors.3.description>
+  <UIRethemedArchitect_Theme.colors.3.group>Текст запасов</UIRethemedArchitect_Theme.colors.3.group>
+  <UIRethemedArchitect_Theme.colors.4.label>другой материал</UIRethemedArchitect_Theme.colors.4.label>
+  <UIRethemedArchitect_Theme.colors.4.description>Текст о том, что можно построить только из другого материала или вида: подсказка карточки и строка стоимости в подробностях.</UIRethemedArchitect_Theme.colors.4.description>
+  <UIRethemedArchitect_Theme.colors.4.group>Текст запасов</UIRethemedArchitect_Theme.colors.4.group>
+  <UIRethemedArchitect_Theme.colors.5.label>не хватает</UIRethemedArchitect_Theme.colors.5.label>
+  <UIRethemedArchitect_Theme.colors.5.description>Текст о том, чего не хватает: подсказка карточки и числа в стоимости в подробностях.</UIRethemedArchitect_Theme.colors.5.description>
+  <UIRethemedArchitect_Theme.colors.5.group>Текст запасов</UIRethemedArchitect_Theme.colors.5.group>
+  <UIRethemedHistory_Theme.colors.0.label>предметы</UIRethemedHistory_Theme.colors.0.label>
+  <UIRethemedHistory_Theme.colors.0.description>Предметы: их доля на странице богатства (сводка, столбцы, кольцо и список), линия на странице графиков и строка в статистике.</UIRethemedHistory_Theme.colors.0.description>
+  <UIRethemedHistory_Theme.colors.0.group>Виды богатства</UIRethemedHistory_Theme.colors.0.group>
+  <UIRethemedHistory_Theme.colors.1.label>постройки</UIRethemedHistory_Theme.colors.1.label>
+  <UIRethemedHistory_Theme.colors.1.description>Постройки: их доля на странице богатства (сводка, столбцы, кольцо и список), линия на странице графиков и строка в статистике.</UIRethemedHistory_Theme.colors.1.description>
+  <UIRethemedHistory_Theme.colors.1.group>Виды богатства</UIRethemedHistory_Theme.colors.1.group>
+  <UIRethemedHistory_Theme.colors.2.label>полы</UIRethemedHistory_Theme.colors.2.label>
+  <UIRethemedHistory_Theme.colors.2.description>Полы: их доля на странице богатства (сводка, столбцы, кольцо и список) и строка в статистике.</UIRethemedHistory_Theme.colors.2.description>
+  <UIRethemedHistory_Theme.colors.2.group>Виды богатства</UIRethemedHistory_Theme.colors.2.group>
+  <UIRethemedHistory_Theme.colors.3.label>существа</UIRethemedHistory_Theme.colors.3.label>
+  <UIRethemedHistory_Theme.colors.3.description>Поселенцы, животные и мехи: их доля на странице богатства (сводка, столбцы, кольцо и список), линия на странице графиков и строка в статистике.</UIRethemedHistory_Theme.colors.3.description>
+  <UIRethemedHistory_Theme.colors.3.group>Виды богатства</UIRethemedHistory_Theme.colors.3.group>
+  <UIRethemedHistory_Theme.colors.4.label>общее богатство</UIRethemedHistory_Theme.colors.4.label>
+  <UIRethemedHistory_Theme.colors.4.description>Общее богатство колонии на странице графиков.</UIRethemedHistory_Theme.colors.4.description>
+  <UIRethemedHistory_Theme.colors.4.group>Линии графиков</UIRethemedHistory_Theme.colors.4.group>
+  <UIRethemedHistory_Theme.colors.5.label>поселенцы</UIRethemedHistory_Theme.colors.5.label>
+  <UIRethemedHistory_Theme.colors.5.description>Число свободных поселенцев на странице графиков.</UIRethemedHistory_Theme.colors.5.description>
+  <UIRethemedHistory_Theme.colors.5.group>Линии графиков</UIRethemedHistory_Theme.colors.5.group>
+  <UIRethemedHistory_Theme.colors.6.label>настроение</UIRethemedHistory_Theme.colors.6.label>
+  <UIRethemedHistory_Theme.colors.6.description>Настроение поселенцев на странице графиков.</UIRethemedHistory_Theme.colors.6.description>
+  <UIRethemedHistory_Theme.colors.6.group>Линии графиков</UIRethemedHistory_Theme.colors.6.group>
+  <UIRethemedHistory_Theme.colors.7.label>заключённые</UIRethemedHistory_Theme.colors.7.label>
+  <UIRethemedHistory_Theme.colors.7.description>Число заключённых на странице графиков.</UIRethemedHistory_Theme.colors.7.description>
+  <UIRethemedHistory_Theme.colors.7.group>Линии графиков</UIRethemedHistory_Theme.colors.7.group>
+  <UIRethemedHistory_Theme.colors.8.label>угрозы</UIRethemedHistory_Theme.colors.8.label>
+  <UIRethemedHistory_Theme.colors.8.description>Встреченные угрозы на графике вражеской агрессии.</UIRethemedHistory_Theme.colors.8.description>
+  <UIRethemedHistory_Theme.colors.8.group>Линии графиков</UIRethemedHistory_Theme.colors.8.group>
+  <UIRethemedHistory_Theme.colors.9.label>убито нападавших</UIRethemedHistory_Theme.colors.9.label>
+  <UIRethemedHistory_Theme.colors.9.description>Убитые нападавшие на графике вражеской агрессии.</UIRethemedHistory_Theme.colors.9.description>
+  <UIRethemedHistory_Theme.colors.9.group>Линии графиков</UIRethemedHistory_Theme.colors.9.group>
+  <UIRethemedHistory_Theme.colors.10.label>потеряно поселенцев</UIRethemedHistory_Theme.colors.10.label>
+  <UIRethemedHistory_Theme.colors.10.description>Поселенцы, погибшие от угроз, на графике вражеской агрессии.</UIRethemedHistory_Theme.colors.10.description>
+  <UIRethemedHistory_Theme.colors.10.group>Линии графиков</UIRethemedHistory_Theme.colors.10.group>
+  <UIRethemedHistory_Theme.colors.11.label>ваша колония</UIRethemedHistory_Theme.colors.11.label>
+  <UIRethemedHistory_Theme.colors.11.description>Ваша сторона на странице боёв (эмблема, числа и доля каждой полосы), пока у колонии нет идеолигии; если есть, сторона берёт её цвет.</UIRethemedHistory_Theme.colors.11.description>
+  <UIRethemedHistory_Theme.colors.11.group>Бой</UIRethemedHistory_Theme.colors.11.group>
+  <UIRethemedHistory_Theme.colors.12.label>существа</UIRethemedHistory_Theme.colors.12.label>
+  <UIRethemedHistory_Theme.colors.12.description>Сторона нападавших на странице боёв, когда у них нет фракции, чтобы взять её цвет, как у стаи животных-людоедов.</UIRethemedHistory_Theme.colors.12.description>
+  <UIRethemedHistory_Theme.colors.12.group>Бой</UIRethemedHistory_Theme.colors.12.group>
+  <UIRethemedAnimals_Theme.colors.0.label>хорошо</UIRethemedAnimals_Theme.colors.0.label>
+  <UIRethemedAnimals_Theme.colors.0.description>У животного всё хорошо: слот и полоса его строки и группы, высокий уровень, шерсть или молоко готовы к сбору, животное в загоне, лечение с медикаментами.</UIRethemedAnimals_Theme.colors.0.description>
+  <UIRethemedAnimals_Theme.colors.0.group>Уровни</UIRethemedAnimals_Theme.colors.0.group>
+  <UIRethemedAnimals_Theme.colors.1.label>низко</UIRethemedAnimals_Theme.colors.1.label>
+  <UIRethemedAnimals_Theme.colors.1.description>Стоит взглянуть: слот и полоса раненого животного, средний уровень, растущие шерсть или молоко, животное вне загона, лечение без медикаментов.</UIRethemedAnimals_Theme.colors.1.description>
+  <UIRethemedAnimals_Theme.colors.1.group>Уровни</UIRethemedAnimals_Theme.colors.1.group>
+  <UIRethemedAnimals_Theme.colors.2.label>плохо</UIRethemedAnimals_Theme.colors.2.label>
+  <UIRethemedAnimals_Theme.colors.2.description>Что-то не так: низкий уровень или полное отсутствие лечения.</UIRethemedAnimals_Theme.colors.2.description>
+  <UIRethemedAnimals_Theme.colors.2.group>Уровни</UIRethemedAnimals_Theme.colors.2.group>
+  <UIRethemedAnimals_Theme.colors.3.label>забой</UIRethemedAnimals_Theme.colors.3.label>
+  <UIRethemedAnimals_Theme.colors.3.description>Отмечено для забоя или следующее сверх лимита автозабоя: свечение строки, слот и полоса, метки, галочка и фильтр, а также числа сверх лимита.</UIRethemedAnimals_Theme.colors.3.description>
+  <UIRethemedAnimals_Theme.colors.3.group>Приказы</UIRethemedAnimals_Theme.colors.3.group>
+  <UIRethemedAnimals_Theme.colors.4.label>отпустить</UIRethemedAnimals_Theme.colors.4.label>
+  <UIRethemedAnimals_Theme.colors.4.description>Отмечено, чтобы отпустить на волю, и приказы, которые нельзя отменить (отпустить, стерилизовать): свечение строки, метка, галочка и фильтр.</UIRethemedAnimals_Theme.colors.4.description>
+  <UIRethemedAnimals_Theme.colors.4.group>Приказы</UIRethemedAnimals_Theme.colors.4.group>
+  <UIRethemedAnimals_Theme.colors.5.label>здоровье</UIRethemedAnimals_Theme.colors.5.label>
+  <UIRethemedAnimals_Theme.colors.5.description>Здоровье везде, где оно показано: квадрат и полоса в подробностях и на карточке галереи, а также сортировка.</UIRethemedAnimals_Theme.colors.5.description>
+  <UIRethemedAnimals_Theme.colors.5.group>Что означает каждый уровень</UIRethemedAnimals_Theme.colors.5.group>
+  <UIRethemedAnimals_Theme.colors.6.label>еда</UIRethemedAnimals_Theme.colors.6.label>
+  <UIRethemedAnimals_Theme.colors.6.description>Еда везде, где она показана: квадрат и полоса в подробностях и на карточке галереи, рацион стада, а также сортировка.</UIRethemedAnimals_Theme.colors.6.description>
+  <UIRethemedAnimals_Theme.colors.6.group>Что означает каждый уровень</UIRethemedAnimals_Theme.colors.6.group>
+  <UIRethemedAnimals_Theme.colors.7.label>отдых</UIRethemedAnimals_Theme.colors.7.label>
+  <UIRethemedAnimals_Theme.colors.7.description>Квадрат и полоса отдыха в подробностях.</UIRethemedAnimals_Theme.colors.7.description>
+  <UIRethemedAnimals_Theme.colors.7.group>Что означает каждый уровень</UIRethemedAnimals_Theme.colors.7.group>
+  <UIRethemedAnimals_Theme.colors.8.label>освоено</UIRethemedAnimals_Theme.colors.8.label>
+  <UIRethemedAnimals_Theme.colors.8.description>То, чему животное обучено, на карточке дрессировки в подробностях.</UIRethemedAnimals_Theme.colors.8.description>
+  <UIRethemedAnimals_Theme.colors.8.group>Дрессировка</UIRethemedAnimals_Theme.colors.8.group>
+  <UIRethemedAnimals_Theme.colors.9.label>обучается</UIRethemedAnimals_Theme.colors.9.label>
+  <UIRethemedAnimals_Theme.colors.9.description>То, чему животное обучают, но оно ещё не освоило, на карточке дрессировки в подробностях.</UIRethemedAnimals_Theme.colors.9.description>
+  <UIRethemedAnimals_Theme.colors.9.group>Дрессировка</UIRethemedAnimals_Theme.colors.9.group>
+  <UIRethemedCore_Theme.colors.0.label>помогает</UIRethemedCore_Theme.colors.0.label>
+  <UIRethemedCore_Theme.colors.0.description>Черта, которая помогает поселенцу: доброта, трудолюбие, стойкость, ловкость.</UIRethemedCore_Theme.colors.0.description>
+  <UIRethemedCore_Theme.colors.0.group>Черты</UIRethemedCore_Theme.colors.0.group>
+  <UIRethemedCore_Theme.colors.1.label>мешает</UIRethemedCore_Theme.colors.1.label>
+  <UIRethemedCore_Theme.colors.1.description>Черта, которая вредит поселенцу: грубость, лень, слабость, пиромания.</UIRethemedCore_Theme.colors.1.description>
+  <UIRethemedCore_Theme.colors.1.group>Черты</UIRethemedCore_Theme.colors.1.group>
+  <UIRethemedCore_Theme.colors.2.label>и так, и так</UIRethemedCore_Theme.colors.2.label>
+  <UIRethemedCore_Theme.colors.2.description>Черта с двумя сторонами: психопат, каннибал, кровожадность, нудист.</UIRethemedCore_Theme.colors.2.description>
+  <UIRethemedCore_Theme.colors.2.group>Черты</UIRethemedCore_Theme.colors.2.group>
+  <UIRethemedCore_Theme.colors.3.label>кто это</UIRethemedCore_Theme.colors.3.label>
+  <UIRethemedCore_Theme.colors.3.description>Черта, которая говорит, кто человек, а не помогает или мешает: ориентация, сова, трезвенник.</UIRethemedCore_Theme.colors.3.description>
+  <UIRethemedCore_Theme.colors.3.group>Черты</UIRethemedCore_Theme.colors.3.group>
+  <UIRethemedCore_Theme.colors.4.label>психическое</UIRethemedCore_Theme.colors.4.label>
+  <UIRethemedCore_Theme.colors.4.description>Психическое и оккультное: психическая чувствительность, увлечённость пустотой.</UIRethemedCore_Theme.colors.4.description>
+  <UIRethemedCore_Theme.colors.4.group>Черты</UIRethemedCore_Theme.colors.4.group>
+  <UIRethemedCore_Theme.colors.5.label>союзник</UIRethemedCore_Theme.colors.5.label>
+  <UIRethemedCore_Theme.colors.5.description>Союзная вам фракция: слот, квадрат и репутация везде, где она показана.</UIRethemedCore_Theme.colors.5.description>
+  <UIRethemedCore_Theme.colors.5.group>Фракции</UIRethemedCore_Theme.colors.5.group>
+  <UIRethemedCore_Theme.colors.6.label>нейтрально</UIRethemedCore_Theme.colors.6.label>
+  <UIRethemedCore_Theme.colors.6.description>Фракция, не союзная и не враждебная вам: слот, квадрат и репутация везде, где она показана.</UIRethemedCore_Theme.colors.6.description>
+  <UIRethemedCore_Theme.colors.6.group>Фракции</UIRethemedCore_Theme.colors.6.group>
+  <UIRethemedCore_Theme.colors.7.label>враждебное</UIRethemedCore_Theme.colors.7.label>
+  <UIRethemedCore_Theme.colors.7.description>Враждебная вам фракция: слот, квадрат и репутация везде, где она показана.</UIRethemedCore_Theme.colors.7.description>
+  <UIRethemedCore_Theme.colors.7.group>Фракции</UIRethemedCore_Theme.colors.7.group>
+  <UIRethemedCore_Theme.colors.8.label>мужской</UIRethemedCore_Theme.colors.8.label>
+  <UIRethemedCore_Theme.colors.8.description>Мужской символ везде, где его показывает мод UI Rethemed.</UIRethemedCore_Theme.colors.8.description>
+  <UIRethemedCore_Theme.colors.8.group>Пол</UIRethemedCore_Theme.colors.8.group>
+  <UIRethemedCore_Theme.colors.9.label>женский</UIRethemedCore_Theme.colors.9.label>
+  <UIRethemedCore_Theme.colors.9.description>Женский символ везде, где его показывает мод UI Rethemed.</UIRethemedCore_Theme.colors.9.description>
+  <UIRethemedCore_Theme.colors.9.group>Пол</UIRethemedCore_Theme.colors.9.group>
+  <UIRethemedCore_Theme.colors.10.label>лучшее</UIRethemedCore_Theme.colors.10.label>
+  <UIRethemedCore_Theme.colors.10.description>Показатель комнаты на вершине игровой шкалы, например «удивительно впечатляющая».</UIRethemedCore_Theme.colors.10.description>
+  <UIRethemedCore_Theme.colors.10.group>Комнаты</UIRethemedCore_Theme.colors.10.group>
+  <UIRethemedCore_Theme.colors.11.label>хорошо</UIRethemedCore_Theme.colors.11.label>
+  <UIRethemedCore_Theme.colors.11.description>Показатель комнаты заметно выше нормы. От нормы зеленеет, затем синеет к лучшему.</UIRethemedCore_Theme.colors.11.description>
+  <UIRethemedCore_Theme.colors.11.group>Комнаты</UIRethemedCore_Theme.colors.11.group>
+  <UIRethemedCore_Theme.colors.12.label>норма</UIRethemedCore_Theme.colors.12.label>
+  <UIRethemedCore_Theme.colors.12.description>Показатель комнаты на обычной ступени, например средняя по размеру, нейтральная или чистая.</UIRethemedCore_Theme.colors.12.description>
+  <UIRethemedCore_Theme.colors.12.group>Комнаты</UIRethemedCore_Theme.colors.12.group>
+  <UIRethemedCore_Theme.colors.13.label>плохое</UIRethemedCore_Theme.colors.13.label>
+  <UIRethemedCore_Theme.colors.13.description>Показатель комнаты чуть ниже нормы, например унылая или немного грязная.</UIRethemedCore_Theme.colors.13.description>
+  <UIRethemedCore_Theme.colors.13.group>Комнаты</UIRethemedCore_Theme.colors.13.group>
+  <UIRethemedCore_Theme.colors.14.label>плохо</UIRethemedCore_Theme.colors.14.label>
+  <UIRethemedCore_Theme.colors.14.description>Показатель комнаты внизу игровой шкалы, например ужасная или очень грязная.</UIRethemedCore_Theme.colors.14.description>
+  <UIRethemedCore_Theme.colors.14.group>Комнаты</UIRethemedCore_Theme.colors.14.group>
+  <UIRethemedCore_Theme.colors.15.label>отмечено</UIRethemedCore_Theme.colors.15.label>
+  <UIRethemedCore_Theme.colors.15.description>Включённая галочка или общая для многих, когда включены все.</UIRethemedCore_Theme.colors.15.description>
+  <UIRethemedCore_Theme.colors.15.group>Переключатели</UIRethemedCore_Theme.colors.15.group>
+  <UIRethemedCore_Theme.colors.16.label>не отмечено</UIRethemedCore_Theme.colors.16.label>
+  <UIRethemedCore_Theme.colors.16.description>Выключенная галочка или общая для многих, когда выключены все.</UIRethemedCore_Theme.colors.16.description>
+  <UIRethemedCore_Theme.colors.16.group>Переключатели</UIRethemedCore_Theme.colors.16.group>
+  <UIRethemedCore_Theme.colors.17.label>отмечено частично</UIRethemedCore_Theme.colors.17.label>
+  <UIRethemedCore_Theme.colors.17.description>Общая галочка для многих, когда включены лишь некоторые: выбор всего списка, категория фильтра, галочка групповой строки. Посередине — «~», как в игре.</UIRethemedCore_Theme.colors.17.description>
+  <UIRethemedCore_Theme.colors.17.group>Переключатели</UIRethemedCore_Theme.colors.17.group>
+  <UIRethemedCore_Theme.colors.18.label>туман</UIRethemedCore_Theme.colors.18.label>
+  <UIRethemedCore_Theme.colors.18.description>Туман пустоты, поднимающийся по краям, например на вкладке «Аномалия» в исследованиях, за её содержимым.</UIRethemedCore_Theme.colors.18.description>
+  <UIRethemedCore_Theme.colors.18.group>Пустота</UIRethemedCore_Theme.colors.18.group>
+  <UIRethemedCore_Theme.colors.19.label>щупальца</UIRethemedCore_Theme.colors.19.label>
+  <UIRethemedCore_Theme.colors.19.description>Щупальца, тянущиеся из тумана пустоты, от основания почти до конца.</UIRethemedCore_Theme.colors.19.description>
+  <UIRethemedCore_Theme.colors.19.group>Пустота</UIRethemedCore_Theme.colors.19.group>
+  <UIRethemedCore_Theme.colors.20.label>концы щупалец</UIRethemedCore_Theme.colors.20.label>
+  <UIRethemedCore_Theme.colors.20.description>Цвет, к которому переходят щупальца пустоты на концах, и их слабое свечение.</UIRethemedCore_Theme.colors.20.description>
+  <UIRethemedCore_Theme.colors.20.group>Пустота</UIRethemedCore_Theme.colors.20.group>
+  <UIRethemedCore_Theme.colors.21.label>угольки</UIRethemedCore_Theme.colors.21.label>
+  <UIRethemedCore_Theme.colors.21.description>Угольки, поднимающиеся от нижнего края, прежде чем остынут до красного.</UIRethemedCore_Theme.colors.21.description>
+  <UIRethemedCore_Theme.colors.21.group>Частицы</UIRethemedCore_Theme.colors.21.group>
+  <UIRethemedCore_Theme.colors.22.label>искорки</UIRethemedCore_Theme.colors.22.label>
+  <UIRethemedCore_Theme.colors.22.description>Мягкие искорки света, плывущие вверх.</UIRethemedCore_Theme.colors.22.description>
+  <UIRethemedCore_Theme.colors.22.group>Частицы</UIRethemedCore_Theme.colors.22.group>
+  <UIRethemedCore_Theme.colors.23.label>звёзды</UIRethemedCore_Theme.colors.23.label>
+  <UIRethemedCore_Theme.colors.23.description>Звёздное поле, мерцающее на фоне.</UIRethemedCore_Theme.colors.23.description>
+  <UIRethemedCore_Theme.colors.23.group>Частицы</UIRethemedCore_Theme.colors.23.group>
+  <UIRethemedCore_Theme.colors.24.label>снег</UIRethemedCore_Theme.colors.24.label>
+  <UIRethemedCore_Theme.colors.24.description>Падающий и кружащийся снег.</UIRethemedCore_Theme.colors.24.description>
+  <UIRethemedCore_Theme.colors.24.group>Частицы</UIRethemedCore_Theme.colors.24.group>
+  <UIRethemedFactions_Theme.colors.0.label>идёт хорошо</UIRethemedFactions_Theme.colors.0.label>
+  <UIRethemedFactions_Theme.colors.0.description>То, что складывается в вашу пользу: доступная просьба, выполняемое задание, пополненный торговец, открытая для торговли фракция, растущая репутация.</UIRethemedFactions_Theme.colors.0.description>
+  <UIRethemedFactions_Theme.colors.0.group>Как обстоят дела</UIRethemedFactions_Theme.colors.0.group>
+  <UIRethemedFactions_Theme.colors.1.label>впереди</UIRethemedFactions_Theme.colors.1.label>
+  <UIRethemedFactions_Theme.colors.1.description>То, что ещё предстоит: просьба на перезарядке, предложенное задание, торговец, ещё не пополнивший товары.</UIRethemedFactions_Theme.colors.1.description>
+  <UIRethemedFactions_Theme.colors.1.group>Как обстоят дела</UIRethemedFactions_Theme.colors.1.group>
+  <UIRethemedFactions_Theme.colors.2.label>против вас</UIRethemedFactions_Theme.colors.2.label>
+  <UIRethemedFactions_Theme.colors.2.description>То, что против вас: просьба, которую фракция сейчас не примет, удерживаемые ею поселенцы, репутация, которая падает или ограничена пределом.</UIRethemedFactions_Theme.colors.2.description>
+  <UIRethemedFactions_Theme.colors.2.group>Как обстоят дела</UIRethemedFactions_Theme.colors.2.group>
+  <UIRethemedFactions_Theme.colors.3.label>идёт хорошо</UIRethemedFactions_Theme.colors.3.label>
+  <UIRethemedFactions_Theme.colors.3.description>Слова и значки того, что складывается в вашу пользу.</UIRethemedFactions_Theme.colors.3.description>
+  <UIRethemedFactions_Theme.colors.3.group>Как обстоят дела: текст</UIRethemedFactions_Theme.colors.3.group>
+  <UIRethemedFactions_Theme.colors.4.label>впереди</UIRethemedFactions_Theme.colors.4.label>
+  <UIRethemedFactions_Theme.colors.4.description>Слова и значки того, что ещё предстоит.</UIRethemedFactions_Theme.colors.4.description>
+  <UIRethemedFactions_Theme.colors.4.group>Как обстоят дела: текст</UIRethemedFactions_Theme.colors.4.group>
+  <UIRethemedFactions_Theme.colors.5.label>против вас</UIRethemedFactions_Theme.colors.5.label>
+  <UIRethemedFactions_Theme.colors.5.description>Слова и значки того, что против вас.</UIRethemedFactions_Theme.colors.5.description>
+  <UIRethemedFactions_Theme.colors.5.group>Как обстоят дела: текст</UIRethemedFactions_Theme.colors.5.group>
+  <UIRethemedIdeology_Theme.colors.0.label>как должно быть</UIRethemedIdeology_Theme.colors.0.label>
+  <UIRethemedIdeology_Theme.colors.0.description>То, что в порядке: построенная постройка, имеющаяся реликвия, занятая роль, идущий ритуал, облик там, где он разрешён, принцип, поднимающий настроение.</UIRethemedIdeology_Theme.colors.0.description>
+  <UIRethemedIdeology_Theme.colors.0.group>Как обстоят дела</UIRethemedIdeology_Theme.colors.0.group>
+  <UIRethemedIdeology_Theme.colors.1.label>недотягивает</UIRethemedIdeology_Theme.colors.1.label>
+  <UIRethemedIdeology_Theme.colors.1.description>То, на что стоит взглянуть: комната, не подходящая для постройки, реликвия в другом месте, никем не занятая роль, назревший ритуал, который негде провести, облик там, где он не разрешён.</UIRethemedIdeology_Theme.colors.1.description>
+  <UIRethemedIdeology_Theme.colors.1.group>Как обстоят дела</UIRethemedIdeology_Theme.colors.1.group>
+  <UIRethemedIdeology_Theme.colors.2.label>неверно или отсутствует</UIRethemedIdeology_Theme.colors.2.label>
+  <UIRethemedIdeology_Theme.colors.2.description>То, что пошло не так: ожидаемая, но отсутствующая постройка, уничтоженная реликвия, вещь в стиле, которой нет у колонии, принцип, портящий настроение, недоступное для роли.</UIRethemedIdeology_Theme.colors.2.description>
+  <UIRethemedIdeology_Theme.colors.2.group>Как обстоят дела</UIRethemedIdeology_Theme.colors.2.group>
+  <UIRethemedIdeology_Theme.colors.3.label>готово</UIRethemedIdeology_Theme.colors.3.label>
+  <UIRethemedIdeology_Theme.colors.3.description>То, чем можно воспользоваться: ритуал, который можно провести, вещь в стиле, которая есть у колонии.</UIRethemedIdeology_Theme.colors.3.description>
+  <UIRethemedIdeology_Theme.colors.3.group>Как обстоят дела</UIRethemedIdeology_Theme.colors.3.group>
+  <UIRethemedIdeology_Theme.colors.4.label>как должно быть</UIRethemedIdeology_Theme.colors.4.label>
+  <UIRethemedIdeology_Theme.colors.4.description>Слова и значки того, что в порядке.</UIRethemedIdeology_Theme.colors.4.description>
+  <UIRethemedIdeology_Theme.colors.4.group>Как обстоят дела: текст</UIRethemedIdeology_Theme.colors.4.group>
+  <UIRethemedIdeology_Theme.colors.5.label>недотягивает</UIRethemedIdeology_Theme.colors.5.label>
+  <UIRethemedIdeology_Theme.colors.5.description>Слова и значки того, на что стоит взглянуть.</UIRethemedIdeology_Theme.colors.5.description>
+  <UIRethemedIdeology_Theme.colors.5.group>Как обстоят дела: текст</UIRethemedIdeology_Theme.colors.5.group>
+  <UIRethemedIdeology_Theme.colors.6.label>неверно или отсутствует</UIRethemedIdeology_Theme.colors.6.label>
+  <UIRethemedIdeology_Theme.colors.6.description>Слова и значки того, что пошло не так.</UIRethemedIdeology_Theme.colors.6.description>
+  <UIRethemedIdeology_Theme.colors.6.group>Как обстоят дела: текст</UIRethemedIdeology_Theme.colors.6.group>
+  <UIRethemedIdeology_Theme.colors.7.label>готово</UIRethemedIdeology_Theme.colors.7.label>
+  <UIRethemedIdeology_Theme.colors.7.description>Слова и значки того, чем можно воспользоваться.</UIRethemedIdeology_Theme.colors.7.description>
+  <UIRethemedIdeology_Theme.colors.7.group>Как обстоят дела: текст</UIRethemedIdeology_Theme.colors.7.group>
+  <UIRethemedWork_Theme.colors.0.label>не может (углубление)</UIRethemedWork_Theme.colors.0.label>
+  <UIRethemedWork_Theme.colors.0.description>Углубление под штриховкой у работы, которую поселенец совсем не может делать.</UIRethemedWork_Theme.colors.0.description>
+  <UIRethemedWork_Theme.colors.0.group>Ячейки приоритетов</UIRethemedWork_Theme.colors.0.group>
+  <UIRethemedWork_Theme.colors.1.label>не может</UIRethemedWork_Theme.colors.1.label>
+  <UIRethemedWork_Theme.colors.1.description>Штриховка на работе, которую поселенец совсем не может делать (черта, предыстория, возраст).</UIRethemedWork_Theme.colors.1.description>
+  <UIRethemedWork_Theme.colors.1.group>Ячейки приоритетов</UIRethemedWork_Theme.colors.1.group>
+  <UIRethemedWork_Theme.colors.2.label>против идеолигии</UIRethemedWork_Theme.colors.2.label>
+  <UIRethemedWork_Theme.colors.2.description>Пометка в углу ячейки, когда идеолигия поселенца не одобряет эту работу.</UIRethemedWork_Theme.colors.2.description>
+  <UIRethemedWork_Theme.colors.2.group>Ячейки приоритетов</UIRethemedWork_Theme.colors.2.group>
+  <UIRethemedWork_Theme.colors.3.label>тело не может</UIRethemedWork_Theme.colors.3.label>
+  <UIRethemedWork_Theme.colors.3.description>Контур ячейки, когда тело поселенца сейчас не может выполнять работу (нет зрения, нет рук).</UIRethemedWork_Theme.colors.3.description>
+  <UIRethemedWork_Theme.colors.3.group>Ячейки приоритетов</UIRethemedWork_Theme.colors.3.group>
+  <UIRethemedWork_Theme.colors.4.label>очень низкий навык</UIRethemedWork_Theme.colors.4.label>
+  <UIRethemedWork_Theme.colors.4.description>Контур ячейки, когда работа включена, а навык поселенца в ней — 2 или меньше. Красный, как собственное предупреждение игры на ячейке.</UIRethemedWork_Theme.colors.4.description>
+  <UIRethemedWork_Theme.colors.4.group>Ячейки приоритетов</UIRethemedWork_Theme.colors.4.group>
+  <UIRethemedWork_Theme.colors.5.label>навык 0</UIRethemedWork_Theme.colors.5.label>
+  <UIRethemedWork_Theme.colors.5.description>Оттенок ячейки поселенца без навыка в этой работе. Это почти чёрный красный, далёкий от более светлого серого навыка 4, поэтому очень низкий навык виден сразу, как высокий — по золотой кромке. Он переходит в оттенок навыка 4 и одинаков при любой теме. Цвет приоритета — только у числа.</UIRethemedWork_Theme.colors.5.description>
+  <UIRethemedWork_Theme.colors.5.group>Оттенки ячеек</UIRethemedWork_Theme.colors.5.group>
+  <UIRethemedWork_Theme.colors.6.label>навык 4</UIRethemedWork_Theme.colors.6.label>
+  <UIRethemedWork_Theme.colors.6.description>Оттенок ячейки поселенца с навыком 4 в этой работе, между навыком 0 и навыком 14. Работа без навыков (переноска, уборка) тоже этого серого цвета, поэтому никогда не выглядит как низкий навык.</UIRethemedWork_Theme.colors.6.description>
+  <UIRethemedWork_Theme.colors.6.group>Оттенки ячеек</UIRethemedWork_Theme.colors.6.group>
+  <UIRethemedWork_Theme.colors.7.label>навык 14</UIRethemedWork_Theme.colors.7.label>
+  <UIRethemedWork_Theme.colors.7.description>Оттенок ячейки поселенца с навыком 14 в этой работе, между навыком 4 и навыком 20.</UIRethemedWork_Theme.colors.7.description>
+  <UIRethemedWork_Theme.colors.7.group>Оттенки ячеек</UIRethemedWork_Theme.colors.7.group>
+  <UIRethemedWork_Theme.colors.8.label>навык 20</UIRethemedWork_Theme.colors.8.label>
+  <UIRethemedWork_Theme.colors.8.description>Оттенок ячейки поселенца с навыком 20 в этой работе, потеплее, как отличная ячейка в игре, чтобы выделялась золотая кромка.</UIRethemedWork_Theme.colors.8.description>
+  <UIRethemedWork_Theme.colors.8.group>Оттенки ячеек</UIRethemedWork_Theme.colors.8.group>
+  <UIRethemedWork_Theme.colors.9.label>золотая кромка</UIRethemedWork_Theme.colors.9.label>
+  <UIRethemedWork_Theme.colors.9.description>Золото, в которое окрашивается кромка ячейки с ростом навыка поселенца. Начинается с 8, ясно видно к 12 и полностью золотая с 16, при любом интересе.</UIRethemedWork_Theme.colors.9.description>
+  <UIRethemedWork_Theme.colors.9.group>Оттенки ячеек</UIRethemedWork_Theme.colors.9.group>
+  <UIRethemedWork_Theme.colors.10.label>навык 2 или меньше</UIRethemedWork_Theme.colors.10.label>
+  <UIRethemedWork_Theme.colors.10.description>Число навыка на ячейке (переключатель уровней навыков) при 2 или меньше, когда игра предупреждает об очень плохом выполнении. Переходит в следующий цвет к 5.</UIRethemedWork_Theme.colors.10.description>
+  <UIRethemedWork_Theme.colors.10.group>Уровни навыков</UIRethemedWork_Theme.colors.10.group>
+  <UIRethemedWork_Theme.colors.11.label>навык 5</UIRethemedWork_Theme.colors.11.label>
+  <UIRethemedWork_Theme.colors.11.description>Число навыка на ячейке при 5. Переходит в следующий цвет к 8.</UIRethemedWork_Theme.colors.11.description>
+  <UIRethemedWork_Theme.colors.11.group>Уровни навыков</UIRethemedWork_Theme.colors.11.group>
+  <UIRethemedWork_Theme.colors.12.label>навык 8 и выше</UIRethemedWork_Theme.colors.12.label>
+  <UIRethemedWork_Theme.colors.12.description>Число навыка на ячейке от 8 и выше.</UIRethemedWork_Theme.colors.12.description>
+  <UIRethemedWork_Theme.colors.12.group>Уровни навыков</UIRethemedWork_Theme.colors.12.group>
+  <UIRethemedWork_Theme.colors.13.label>делает сейчас</UIRethemedWork_Theme.colors.13.label>
+  <UIRethemedWork_Theme.colors.13.description>Рамка вокруг ячейки работы, которую поселенец выполняет прямо сейчас; рисуется чуть светлее, чтобы выделяться.</UIRethemedWork_Theme.colors.13.description>
+  <UIRethemedWork_Theme.colors.13.group>Ячейки приоритетов</UIRethemedWork_Theme.colors.13.group>
+  <UIRethemedWork_Theme.colors.14.label>работа по часам</UIRethemedWork_Theme.colors.14.label>
+  <UIRethemedWork_Theme.colors.14.description>Часы на ячейке и заголовке работы, у которой есть собственные часы.</UIRethemedWork_Theme.colors.14.description>
+  <UIRethemedWork_Theme.colors.14.group>Ячейки приоритетов</UIRethemedWork_Theme.colors.14.group>
+  <UIRethemedWork_Theme.colors.15.label>у кого-то включена</UIRethemedWork_Theme.colors.15.label>
+  <UIRethemedWork_Theme.colors.15.description>Линия под заголовком работы, пока она включена хотя бы у одного из тех, кто может её делать.</UIRethemedWork_Theme.colors.15.description>
+  <UIRethemedWork_Theme.colors.15.group>Заголовки</UIRethemedWork_Theme.colors.15.group>
+  <UIRethemedWork_Theme.colors.16.label>ни у кого не включена</UIRethemedWork_Theme.colors.16.label>
+  <UIRethemedWork_Theme.colors.16.description>Линия под заголовком работы, пока она не включена ни у кого из тех, кто может её делать.</UIRethemedWork_Theme.colors.16.description>
+  <UIRethemedWork_Theme.colors.16.group>Заголовки</UIRethemedWork_Theme.colors.16.group>
+  <UIRethemedWork_Theme.colors.17.label>выбранная строка</UIRethemedWork_Theme.colors.17.label>
+  <UIRethemedWork_Theme.colors.17.description>Оттенок и контур строки поселенца, выбранного для «Групповых изменений» под списком, и галочка для его выбора.</UIRethemedWork_Theme.colors.17.description>
+  <UIRethemedWork_Theme.colors.17.group>Строки</UIRethemedWork_Theme.colors.17.group>
+  <UIRethemedWork_Theme.colors.18.label>выделен на карте</UIRethemedWork_Theme.colors.18.label>
+  <UIRethemedWork_Theme.colors.18.description>К чему осветляется строка поселенца, выделенного на карте.</UIRethemedWork_Theme.colors.18.description>
+  <UIRethemedWork_Theme.colors.18.group>Строки</UIRethemedWork_Theme.colors.18.group>
+  <UIRethemedWork_Theme.colors.19.label>поселенцы</UIRethemedWork_Theme.colors.19.label>
+  <UIRethemedWork_Theme.colors.19.description>Группа поселенцев в списке, их фильтр и слоты вокруг портретов.</UIRethemedWork_Theme.colors.19.description>
+  <UIRethemedWork_Theme.colors.19.group>Виды</UIRethemedWork_Theme.colors.19.group>
+  <UIRethemedWork_Theme.colors.20.label>рабы</UIRethemedWork_Theme.colors.20.label>
+  <UIRethemedWork_Theme.colors.20.description>Группа рабов в списке, их фильтр и слоты вокруг портретов.</UIRethemedWork_Theme.colors.20.description>
+  <UIRethemedWork_Theme.colors.20.group>Виды</UIRethemedWork_Theme.colors.20.group>
+  <UIRethemedWork_Theme.colors.21.label>гости</UIRethemedWork_Theme.colors.21.label>
+  <UIRethemedWork_Theme.colors.21.description>Группа гостей в списке (беженцы и другие, кто остановился по заданию), их фильтр и слоты вокруг портретов.</UIRethemedWork_Theme.colors.21.description>
+  <UIRethemedWork_Theme.colors.21.group>Виды</UIRethemedWork_Theme.colors.21.group>
+  <UIRethemedWork_Theme.colors.22.label>заключённые</UIRethemedWork_Theme.colors.22.label>
+  <UIRethemedWork_Theme.colors.22.description>Группа заключённых в списке, их фильтр и слоты вокруг портретов, если мод заставляет заключённых работать. Оранжевый, как игра выделяет имена заключённых.</UIRethemedWork_Theme.colors.22.description>
+  <UIRethemedWork_Theme.colors.22.group>Виды</UIRethemedWork_Theme.colors.22.group>
+  <UIRethemedWork_Theme.colors.23.label>удаление</UIRethemedWork_Theme.colors.23.label>
+  <UIRethemedWork_Theme.colors.23.description>Кнопка «Удалить» у вашего собственного шаблона: красная при любой теме, так как это нельзя отменить.</UIRethemedWork_Theme.colors.23.description>
+  <UIRethemedWork_Theme.colors.23.group>Кнопки</UIRethemedWork_Theme.colors.23.group>
+  <UIRethemedWork_Theme.colors.24.label>сброс</UIRethemedWork_Theme.colors.24.label>
+  <UIRethemedWork_Theme.colors.24.description>Кнопка «Сбросить» у шаблона из мода: жёлтая при любой теме, так как возвращает изменённое вами.</UIRethemedWork_Theme.colors.24.description>
+  <UIRethemedWork_Theme.colors.24.group>Кнопки</UIRethemedWork_Theme.colors.24.group>
+  <UIRethemedRelationships_Theme.colors.0.label>тот, кто в центре</UIRethemedRelationships_Theme.colors.0.label>
+  <UIRethemedRelationships_Theme.colors.0.description>Рамка того, кто находится в центре сети.</UIRethemedRelationships_Theme.colors.0.description>
+  <UIRethemedRelationships_Theme.colors.0.group>Сеть</UIRethemedRelationships_Theme.colors.0.group>
+  <UIRethemedRelationships_Theme.colors.1.label>семья</UIRethemedRelationships_Theme.colors.1.label>
+  <UIRethemedRelationships_Theme.colors.1.description>Родители, дети, братья и сёстры и все родственники дальше от них, а также их линии.</UIRethemedRelationships_Theme.colors.1.description>
+  <UIRethemedRelationships_Theme.colors.1.group>Связи</UIRethemedRelationships_Theme.colors.1.group>
+  <UIRethemedRelationships_Theme.colors.2.label>партнёры</UIRethemedRelationships_Theme.colors.2.label>
+  <UIRethemedRelationships_Theme.colors.2.description>Мужья, жёны, помолвленные и любовники, а также их линии.</UIRethemedRelationships_Theme.colors.2.description>
+  <UIRethemedRelationships_Theme.colors.2.group>Связи</UIRethemedRelationships_Theme.colors.2.group>
+  <UIRethemedRelationships_Theme.colors.3.label>бывшие</UIRethemedRelationships_Theme.colors.3.label>
+  <UIRethemedRelationships_Theme.colors.3.description>Бывшие мужья, жёны и любовники, а также их линии.</UIRethemedRelationships_Theme.colors.3.description>
+  <UIRethemedRelationships_Theme.colors.3.group>Связи</UIRethemedRelationships_Theme.colors.3.group>
+  <UIRethemedRelationships_Theme.colors.4.label>друзья</UIRethemedRelationships_Theme.colors.4.label>
+  <UIRethemedRelationships_Theme.colors.4.description>Те, к кому человек в центре хорошо относится, а также их линии.</UIRethemedRelationships_Theme.colors.4.description>
+  <UIRethemedRelationships_Theme.colors.4.group>Связи</UIRethemedRelationships_Theme.colors.4.group>
+  <UIRethemedRelationships_Theme.colors.5.label>соперники</UIRethemedRelationships_Theme.colors.5.label>
+  <UIRethemedRelationships_Theme.colors.5.description>Те, кого человек в центре терпеть не может, а также их линии.</UIRethemedRelationships_Theme.colors.5.description>
+  <UIRethemedRelationships_Theme.colors.5.group>Связи</UIRethemedRelationships_Theme.colors.5.group>
+  <UIRethemedRelationships_Theme.colors.6.label>привязанные животные</UIRethemedRelationships_Theme.colors.6.label>
+  <UIRethemedRelationships_Theme.colors.6.description>Животные, привязанные к человеку в центре, а также их линии.</UIRethemedRelationships_Theme.colors.6.description>
+  <UIRethemedRelationships_Theme.colors.6.group>Связи</UIRethemedRelationships_Theme.colors.6.group>
+  <UIRethemedInfoCard_Theme.colors.0.label>основное</UIRethemedInfoCard_Theme.colors.0.label>
+  <UIRethemedInfoCard_Theme.colors.0.description>Категория «Основное» в списке характеристик: значок её заголовка и полоса, к которой привязаны характеристики.</UIRethemedInfoCard_Theme.colors.0.description>
+  <UIRethemedInfoCard_Theme.colors.0.group>Категории характеристик</UIRethemedInfoCard_Theme.colors.0.group>
+  <UIRethemedInfoCard_Theme.colors.1.label>бой</UIRethemedInfoCard_Theme.colors.1.label>
+  <UIRethemedInfoCard_Theme.colors.1.description>Оружие и боевые характеристики существа в списке: значки их заголовков и полосы, к которым привязаны характеристики.</UIRethemedInfoCard_Theme.colors.1.description>
+  <UIRethemedInfoCard_Theme.colors.1.group>Категории характеристик</UIRethemedInfoCard_Theme.colors.1.group>
+  <UIRethemedInfoCard_Theme.colors.2.label>защита</UIRethemedInfoCard_Theme.colors.2.label>
+  <UIRethemedInfoCard_Theme.colors.2.description>Одежда, а также устойчивость и чувствительность существа в списке характеристик: значки их заголовков и полосы, к которым привязаны характеристики.</UIRethemedInfoCard_Theme.colors.2.description>
+  <UIRethemedInfoCard_Theme.colors.2.group>Категории характеристик</UIRethemedInfoCard_Theme.colors.2.group>
+  <UIRethemedInfoCard_Theme.colors.3.label>здоровье</UIRethemedInfoCard_Theme.colors.3.label>
+  <UIRethemedInfoCard_Theme.colors.3.description>Здоровье, хирургия, импланты и влияние на тело в списке характеристик: значки их заголовков и полосы, к которым привязаны характеристики.</UIRethemedInfoCard_Theme.colors.3.description>
+  <UIRethemedInfoCard_Theme.colors.3.group>Категории характеристик</UIRethemedInfoCard_Theme.colors.3.group>
+  <UIRethemedInfoCard_Theme.colors.4.label>еда</UIRethemedInfoCard_Theme.colors.4.label>
+  <UIRethemedInfoCard_Theme.colors.4.description>Характеристики питания существа в списке: значок их заголовка и полоса, к которой они привязаны.</UIRethemedInfoCard_Theme.colors.4.description>
+  <UIRethemedInfoCard_Theme.colors.4.group>Категории характеристик</UIRethemedInfoCard_Theme.colors.4.group>
+  <UIRethemedInfoCard_Theme.colors.5.label>общение</UIRethemedInfoCard_Theme.colors.5.label>
+  <UIRethemedInfoCard_Theme.colors.5.description>Социальные характеристики существа в списке: значок их заголовка и полоса, к которой они привязаны.</UIRethemedInfoCard_Theme.colors.5.description>
+  <UIRethemedInfoCard_Theme.colors.5.group>Категории характеристик</UIRethemedInfoCard_Theme.colors.5.group>
+  <UIRethemedInfoCard_Theme.colors.6.label>работа</UIRethemedInfoCard_Theme.colors.6.label>
+  <UIRethemedInfoCard_Theme.colors.6.description>Рабочие характеристики существа в списке: значок их заголовка и полоса, к которой они привязаны.</UIRethemedInfoCard_Theme.colors.6.description>
+  <UIRethemedInfoCard_Theme.colors.6.group>Категории характеристик</UIRethemedInfoCard_Theme.colors.6.group>
+  <UIRethemedInfoCard_Theme.colors.7.label>природа</UIRethemedInfoCard_Theme.colors.7.label>
+  <UIRethemedInfoCard_Theme.colors.7.description>Животные и что они дают, местность и генетика в списке характеристик: значки их заголовков и полосы, к которым привязаны характеристики.</UIRethemedInfoCard_Theme.colors.7.description>
+  <UIRethemedInfoCard_Theme.colors.7.group>Категории характеристик</UIRethemedInfoCard_Theme.colors.7.group>
+  <UIRethemedInfoCard_Theme.colors.8.label>психическое</UIRethemedInfoCard_Theme.colors.8.label>
+  <UIRethemedInfoCard_Theme.colors.8.description>Псифокус, медитация, способности и психические ритуалы в списке характеристик: значки их заголовков и полосы, к которым привязаны характеристики.</UIRethemedInfoCard_Theme.colors.8.description>
+  <UIRethemedInfoCard_Theme.colors.8.group>Категории характеристик</UIRethemedInfoCard_Theme.colors.8.group>
+  <UIRethemedInfoCard_Theme.colors.9.label>вещества</UIRethemedInfoCard_Theme.colors.9.label>
+  <UIRethemedInfoCard_Theme.colors.9.description>Вещества, зависимость и сыворотки в списке характеристик: значки их заголовков и полосы, к которым привязаны характеристики.</UIRethemedInfoCard_Theme.colors.9.description>
+  <UIRethemedInfoCard_Theme.colors.9.group>Категории характеристик</UIRethemedInfoCard_Theme.colors.9.group>
+  <UIRethemedInfoCard_Theme.colors.10.label>постройки и машины</UIRethemedInfoCard_Theme.colors.10.label>
+  <UIRethemedInfoCard_Theme.colors.10.description>Постройки, механоиды, механиторы и содержание сущностей в списке характеристик: значки их заголовков и полосы, к которым привязаны характеристики.</UIRethemedInfoCard_Theme.colors.10.description>
+  <UIRethemedInfoCard_Theme.colors.10.group>Категории характеристик</UIRethemedInfoCard_Theme.colors.10.group>
+  <UIRethemedInfoCard_Theme.colors.11.label>материалы и снаряжение</UIRethemedInfoCard_Theme.colors.11.label>
+  <UIRethemedInfoCard_Theme.colors.11.description>Что меняет материал или предмет снаряжения, в списке характеристик: значки их заголовков и полосы, к которым привязаны характеристики.</UIRethemedInfoCard_Theme.colors.11.description>
+  <UIRethemedInfoCard_Theme.colors.11.group>Категории характеристик</UIRethemedInfoCard_Theme.colors.11.group>
+  <UIRethemedInfoCard_Theme.colors.12.label>прочее</UIRethemedInfoCard_Theme.colors.12.label>
+  <UIRethemedInfoCard_Theme.colors.12.description>Все остальные категории списка характеристик (источник, разное, категории модов без собственного вида): значки их заголовков и полосы, к которым привязаны характеристики.</UIRethemedInfoCard_Theme.colors.12.description>
+  <UIRethemedInfoCard_Theme.colors.12.group>Категории характеристик</UIRethemedInfoCard_Theme.colors.12.group>
+  <UIRethemedInfoCard_Theme.colors.13.label>лучше</UIRethemedInfoCard_Theme.colors.13.label>
+  <UIRethemedInfoCard_Theme.colors.13.description>Стрелка у лучшего из значений при сравнении двух вещей. Она означает «лучше», поэтому одинакова при любой палитре.</UIRethemedInfoCard_Theme.colors.13.description>
+  <UIRethemedInfoCard_Theme.colors.13.group>Сравнение</UIRethemedInfoCard_Theme.colors.13.group>
+  <UIRethemedSchedule_Theme.colors.0.label>текущее время</UIRethemedSchedule_Theme.colors.0.label>
+  <UIRethemedSchedule_Theme.colors.0.description>Линия через полосу дня и ночи и вниз по часам всех поселенцев на текущем времени.</UIRethemedSchedule_Theme.colors.0.description>
+  <UIRethemedSchedule_Theme.colors.0.group>Время суток</UIRethemedSchedule_Theme.colors.0.group>
+  <UIRethemedSchedule_Theme.colors.1.label>ночь</UIRethemedSchedule_Theme.colors.1.label>
+  <UIRethemedSchedule_Theme.colors.1.description>Полоса дня и ночи в часы, когда солнце зашло.</UIRethemedSchedule_Theme.colors.1.description>
+  <UIRethemedSchedule_Theme.colors.1.group>Время суток</UIRethemedSchedule_Theme.colors.1.group>
+  <UIRethemedSchedule_Theme.colors.2.label>сумерки</UIRethemedSchedule_Theme.colors.2.label>
+  <UIRethemedSchedule_Theme.colors.2.description>Полоса дня и ночи на восходе и закате.</UIRethemedSchedule_Theme.colors.2.description>
+  <UIRethemedSchedule_Theme.colors.2.group>Время суток</UIRethemedSchedule_Theme.colors.2.group>
+  <UIRethemedSchedule_Theme.colors.3.label>день</UIRethemedSchedule_Theme.colors.3.label>
+  <UIRethemedSchedule_Theme.colors.3.description>Полоса дня и ночи в часы полного дневного света.</UIRethemedSchedule_Theme.colors.3.description>
+  <UIRethemedSchedule_Theme.colors.3.group>Время суток</UIRethemedSchedule_Theme.colors.3.group>
+  <UIRethemedSchedule_Theme.colors.4.label>солнечная вспышка</UIRethemedSchedule_Theme.colors.4.label>
+  <UIRethemedSchedule_Theme.colors.4.description>Часы, которые продлится солнечная вспышка, на полосе дня и ночи.</UIRethemedSchedule_Theme.colors.4.description>
+  <UIRethemedSchedule_Theme.colors.4.group>На карте</UIRethemedSchedule_Theme.colors.4.group>
+  <UIRethemedSchedule_Theme.colors.5.label>затмение</UIRethemedSchedule_Theme.colors.5.label>
+  <UIRethemedSchedule_Theme.colors.5.description>Часы, которые продлится затмение или неестественная тьма, на полосе дня и ночи.</UIRethemedSchedule_Theme.colors.5.description>
+  <UIRethemedSchedule_Theme.colors.5.group>На карте</UIRethemedSchedule_Theme.colors.5.group>
+  <UIRethemedSchedule_Theme.colors.6.label>токсичные осадки</UIRethemedSchedule_Theme.colors.6.label>
+  <UIRethemedSchedule_Theme.colors.6.description>Часы, которые продлятся токсичные осадки или ядовитая дымка, на полосе дня и ночи.</UIRethemedSchedule_Theme.colors.6.description>
+  <UIRethemedSchedule_Theme.colors.6.group>На карте</UIRethemedSchedule_Theme.colors.6.group>
+  <UIRethemedSchedule_Theme.colors.7.label>вулканическая зима</UIRethemedSchedule_Theme.colors.7.label>
+  <UIRethemedSchedule_Theme.colors.7.description>Часы, которые продлится вулканическая зима, на полосе дня и ночи.</UIRethemedSchedule_Theme.colors.7.description>
+  <UIRethemedSchedule_Theme.colors.7.group>На карте</UIRethemedSchedule_Theme.colors.7.group>
+  <UIRethemedSchedule_Theme.colors.8.label>удаление</UIRethemedSchedule_Theme.colors.8.label>
+  <UIRethemedSchedule_Theme.colors.8.description>Кнопка «Удалить» у вашего собственного шаблона: красная при любой теме, так как это нельзя отменить.</UIRethemedSchedule_Theme.colors.8.description>
+  <UIRethemedSchedule_Theme.colors.8.group>Кнопки</UIRethemedSchedule_Theme.colors.8.group>
+  <UIRethemedSchedule_Theme.colors.9.label>сброс</UIRethemedSchedule_Theme.colors.9.label>
+  <UIRethemedSchedule_Theme.colors.9.description>Кнопка «Сбросить» у шаблона из мода: жёлтая при любой теме, так как возвращает изменённое вами.</UIRethemedSchedule_Theme.colors.9.description>
+  <UIRethemedSchedule_Theme.colors.9.group>Кнопки</UIRethemedSchedule_Theme.colors.9.group>
+  <UIRethemedSchedule_Theme.colors.10.label>северное сияние</UIRethemedSchedule_Theme.colors.10.label>
+  <UIRethemedSchedule_Theme.colors.10.description>Часы, которые продлится северное сияние, на полосе дня и ночи.</UIRethemedSchedule_Theme.colors.10.description>
+  <UIRethemedSchedule_Theme.colors.10.group>На карте</UIRethemedSchedule_Theme.colors.10.group>
+  <UIRethemedColonistPortrait_Theme.colors.0.label>счастье</UIRethemedColonistPortrait_Theme.colors.0.label>
+  <UIRethemedColonistPortrait_Theme.colors.0.description>Счастливое настроение.</UIRethemedColonistPortrait_Theme.colors.0.description>
+  <UIRethemedColonistPortrait_Theme.colors.0.group>Настроение</UIRethemedColonistPortrait_Theme.colors.0.group>
+  <UIRethemedColonistPortrait_Theme.colors.1.label>довольство</UIRethemedColonistPortrait_Theme.colors.1.label>
+  <UIRethemedColonistPortrait_Theme.colors.1.description>Довольное настроение, между нейтральным и счастливым.</UIRethemedColonistPortrait_Theme.colors.1.description>
+  <UIRethemedColonistPortrait_Theme.colors.1.group>Настроение</UIRethemedColonistPortrait_Theme.colors.1.group>
+  <UIRethemedColonistPortrait_Theme.colors.2.label>нейтрально</UIRethemedColonistPortrait_Theme.colors.2.label>
+  <UIRethemedColonistPortrait_Theme.colors.2.description>Нейтральное настроение.</UIRethemedColonistPortrait_Theme.colors.2.description>
+  <UIRethemedColonistPortrait_Theme.colors.2.group>Настроение</UIRethemedColonistPortrait_Theme.colors.2.group>
+  <UIRethemedColonistPortrait_Theme.colors.3.label>риск лёгкого срыва</UIRethemedColonistPortrait_Theme.colors.3.label>
+  <UIRethemedColonistPortrait_Theme.colors.3.description>Настроение, при котором возможен лёгкий нервный срыв.</UIRethemedColonistPortrait_Theme.colors.3.description>
+  <UIRethemedColonistPortrait_Theme.colors.3.group>Настроение</UIRethemedColonistPortrait_Theme.colors.3.group>
+  <UIRethemedColonistPortrait_Theme.colors.4.label>риск серьёзного срыва</UIRethemedColonistPortrait_Theme.colors.4.label>
+  <UIRethemedColonistPortrait_Theme.colors.4.description>Настроение, при котором возможен серьёзный нервный срыв.</UIRethemedColonistPortrait_Theme.colors.4.description>
+  <UIRethemedColonistPortrait_Theme.colors.4.group>Настроение</UIRethemedColonistPortrait_Theme.colors.4.group>
+  <UIRethemedColonistPortrait_Theme.colors.5.label>риск крайнего срыва</UIRethemedColonistPortrait_Theme.colors.5.label>
+  <UIRethemedColonistPortrait_Theme.colors.5.description>Настроение, при котором возможен крайний нервный срыв. Пульсирует.</UIRethemedColonistPortrait_Theme.colors.5.description>
+  <UIRethemedColonistPortrait_Theme.colors.5.group>Настроение</UIRethemedColonistPortrait_Theme.colors.5.group>
+  <UIRethemedColonistPortrait_Theme.colors.6.label>за пешкой</UIRethemedColonistPortrait_Theme.colors.6.label>
+  <UIRethemedColonistPortrait_Theme.colors.6.description>Цвет позади каждого поселенца на его портрете. Сделайте его светлее, чтобы выделялась тёмная одежда.</UIRethemedColonistPortrait_Theme.colors.6.description>
+  <UIRethemedColonistPortrait_Theme.colors.6.group>Фон портрета</UIRethemedColonistPortrait_Theme.colors.6.group>
+  <UIRethemedColonistPortrait_Theme.colors.7.label>узор</UIRethemedColonistPortrait_Theme.colors.7.label>
+  <UIRethemedColonistPortrait_Theme.colors.7.description>Узор или сплошной цвет позади пешки, когда фон не окрашен настроением.</UIRethemedColonistPortrait_Theme.colors.7.description>
+  <UIRethemedColonistPortrait_Theme.colors.7.group>Фон портрета</UIRethemedColonistPortrait_Theme.colors.7.group>
+  <UIRethemedColonistPortrait_Theme.colors.8.label>хорошо</UIRethemedColonistPortrait_Theme.colors.8.label>
+  <UIRethemedColonistPortrait_Theme.colors.8.description>Здоровье в норме или побеждаемая болезнь.</UIRethemedColonistPortrait_Theme.colors.8.description>
+  <UIRethemedColonistPortrait_Theme.colors.8.group>Здоровье и состояния</UIRethemedColonistPortrait_Theme.colors.8.group>
+  <UIRethemedColonistPortrait_Theme.colors.9.label>низко</UIRethemedColonistPortrait_Theme.colors.9.label>
+  <UIRethemedColonistPortrait_Theme.colors.9.description>Здоровье, за которым стоит следить.</UIRethemedColonistPortrait_Theme.colors.9.description>
+  <UIRethemedColonistPortrait_Theme.colors.9.group>Здоровье и состояния</UIRethemedColonistPortrait_Theme.colors.9.group>
+  <UIRethemedColonistPortrait_Theme.colors.10.label>плохо</UIRethemedColonistPortrait_Theme.colors.10.label>
+  <UIRethemedColonistPortrait_Theme.colors.10.description>Здоровье в опасности и полоса опасности.</UIRethemedColonistPortrait_Theme.colors.10.description>
+  <UIRethemedColonistPortrait_Theme.colors.10.group>Здоровье и состояния</UIRethemedColonistPortrait_Theme.colors.10.group>
+  <UIRethemedColonistPortrait_Theme.colors.11.label>сведения</UIRethemedColonistPortrait_Theme.colors.11.label>
+  <UIRethemedColonistPortrait_Theme.colors.11.description>Ни хорошо, ни плохо, например ещё растущий иммунитет.</UIRethemedColonistPortrait_Theme.colors.11.description>
+  <UIRethemedColonistPortrait_Theme.colors.11.group>Здоровье и состояния</UIRethemedColonistPortrait_Theme.colors.11.group>
+  <UIRethemedColonistPortrait_Theme.colors.12.label>первый триместр</UIRethemedColonistPortrait_Theme.colors.12.label>
+  <UIRethemedColonistPortrait_Theme.colors.12.description>Квадрат беременности в первом триместре.</UIRethemedColonistPortrait_Theme.colors.12.description>
+  <UIRethemedColonistPortrait_Theme.colors.12.group>Беременность</UIRethemedColonistPortrait_Theme.colors.12.group>
+  <UIRethemedColonistPortrait_Theme.colors.13.label>второй триместр</UIRethemedColonistPortrait_Theme.colors.13.label>
+  <UIRethemedColonistPortrait_Theme.colors.13.description>Квадрат беременности во втором триместре: передвижение медленнее.</UIRethemedColonistPortrait_Theme.colors.13.description>
+  <UIRethemedColonistPortrait_Theme.colors.13.group>Беременность</UIRethemedColonistPortrait_Theme.colors.13.group>
+  <UIRethemedColonistPortrait_Theme.colors.14.label>третий триместр</UIRethemedColonistPortrait_Theme.colors.14.label>
+  <UIRethemedColonistPortrait_Theme.colors.14.description>Квадрат беременности в третьем триместре: половина скорости.</UIRethemedColonistPortrait_Theme.colors.14.description>
+  <UIRethemedColonistPortrait_Theme.colors.14.group>Беременность</UIRethemedColonistPortrait_Theme.colors.14.group>
+  <UIRethemedColonistPortrait_Theme.colors.15.label>выделен</UIRethemedColonistPortrait_Theme.colors.15.label>
+  <UIRethemedColonistPortrait_Theme.colors.15.description>Контур вокруг выделенного поселенца. Белый, как в игре.</UIRethemedColonistPortrait_Theme.colors.15.description>
+  <UIRethemedColonistPortrait_Theme.colors.15.group>Выделение</UIRethemedColonistPortrait_Theme.colors.15.group>
+  <UIRethemedColonistPortrait_Theme.colors.16.label>призван</UIRethemedColonistPortrait_Theme.colors.16.label>
+  <UIRethemedColonistPortrait_Theme.colors.16.description>Контур призванного поселенца и квадрат с мечом.</UIRethemedColonistPortrait_Theme.colors.16.description>
+  <UIRethemedColonistPortrait_Theme.colors.16.group>Призыв</UIRethemedColonistPortrait_Theme.colors.16.group>
+  <UIRethemedColonistPortrait_Theme.colors.17.label>фон портрета</UIRethemedColonistPortrait_Theme.colors.17.label>
+  <UIRethemedColonistPortrait_Theme.colors.17.description>Фон позади призванного поселенца.</UIRethemedColonistPortrait_Theme.colors.17.description>
+  <UIRethemedColonistPortrait_Theme.colors.17.group>Призыв</UIRethemedColonistPortrait_Theme.colors.17.group>
+  <UIRethemedColonistPortrait_Theme.colors.18.label>скрещённое оружие</UIRethemedColonistPortrait_Theme.colors.18.label>
+  <UIRethemedColonistPortrait_Theme.colors.18.description>Мечи или ружья позади призванного поселенца.</UIRethemedColonistPortrait_Theme.colors.18.description>
+  <UIRethemedColonistPortrait_Theme.colors.18.group>Призыв</UIRethemedColonistPortrait_Theme.colors.18.group>
+  <UIRethemedColonistPortrait_Theme.colors.19.label>пульсация оружия</UIRethemedColonistPortrait_Theme.colors.19.label>
+  <UIRethemedColonistPortrait_Theme.colors.19.description>Красный, до которого пульсирует скрещённое оружие в бою.</UIRethemedColonistPortrait_Theme.colors.19.description>
+  <UIRethemedColonistPortrait_Theme.colors.19.group>Призыв</UIRethemedColonistPortrait_Theme.colors.19.group>
+  <UIRethemedColonistPortrait_Theme.colors.20.label>пульсация фона имени</UIRethemedColonistPortrait_Theme.colors.20.label>
+  <UIRethemedColonistPortrait_Theme.colors.20.description>Красный, до которого пульсирует поле имени в бою.</UIRethemedColonistPortrait_Theme.colors.20.description>
+  <UIRethemedColonistPortrait_Theme.colors.20.group>Призыв</UIRethemedColonistPortrait_Theme.colors.20.group>
+  <UIRethemedColonistPortrait_Theme.colors.21.label>имя</UIRethemedColonistPortrait_Theme.colors.21.label>
+  <UIRethemedColonistPortrait_Theme.colors.21.description>Имя призванного поселенца.</UIRethemedColonistPortrait_Theme.colors.21.description>
+  <UIRethemedColonistPortrait_Theme.colors.21.group>Призыв</UIRethemedColonistPortrait_Theme.colors.21.group>
+  <UIRethemedColonistPortrait_Theme.colors.22.label>подчёркивание</UIRethemedColonistPortrait_Theme.colors.22.label>
+  <UIRethemedColonistPortrait_Theme.colors.22.description>Линия под именем призванного поселенца.</UIRethemedColonistPortrait_Theme.colors.22.description>
+  <UIRethemedColonistPortrait_Theme.colors.22.group>Призыв</UIRethemedColonistPortrait_Theme.colors.22.group>
+  <UIRethemedColonistPortrait_Theme.colors.23.label>фон имени</UIRethemedColonistPortrait_Theme.colors.23.label>
+  <UIRethemedColonistPortrait_Theme.colors.23.description>Поле позади имени призванного поселенца.</UIRethemedColonistPortrait_Theme.colors.23.description>
+  <UIRethemedColonistPortrait_Theme.colors.23.group>Призыв</UIRethemedColonistPortrait_Theme.colors.23.group>
+  <UIRethemedColonistPortrait_Theme.colors.24.label>караван</UIRethemedColonistPortrait_Theme.colors.24.label>
+  <UIRethemedColonistPortrait_Theme.colors.24.description>Рамка каравана и квадрат на его поселенцах.</UIRethemedColonistPortrait_Theme.colors.24.description>
+  <UIRethemedColonistPortrait_Theme.colors.24.group>Караваны</UIRethemedColonistPortrait_Theme.colors.24.group>
+  <UIRethemedColonistPortrait_Theme.colors.25.label>линия отдыха</UIRethemedColonistPortrait_Theme.colors.25.label>
+  <UIRethemedColonistPortrait_Theme.colors.25.description>Линия потребности в отдыхе на портрете.</UIRethemedColonistPortrait_Theme.colors.25.description>
+  <UIRethemedColonistPortrait_Theme.colors.25.group>Линии нужд</UIRethemedColonistPortrait_Theme.colors.25.group>
+  <UIRethemedColonistPortrait_Theme.colors.26.label>линия еды</UIRethemedColonistPortrait_Theme.colors.26.label>
+  <UIRethemedColonistPortrait_Theme.colors.26.description>Линия сытости на портрете.</UIRethemedColonistPortrait_Theme.colors.26.description>
+  <UIRethemedColonistPortrait_Theme.colors.26.group>Линии нужд</UIRethemedColonistPortrait_Theme.colors.26.group>
+  <UIRethemedColonistPortrait_Theme.colors.27.label>линия развлечений</UIRethemedColonistPortrait_Theme.colors.27.label>
+  <UIRethemedColonistPortrait_Theme.colors.27.description>Линия развлечений на портрете.</UIRethemedColonistPortrait_Theme.colors.27.description>
+  <UIRethemedColonistPortrait_Theme.colors.27.group>Линии нужд</UIRethemedColonistPortrait_Theme.colors.27.group>
+  <UIRethemedLoadingScreen_Theme.colors.0.label>космос</UIRethemedLoadingScreen_Theme.colors.0.label>
+  <UIRethemedLoadingScreen_Theme.colors.0.description>Тьма позади каждого фона.</UIRethemedLoadingScreen_Theme.colors.0.description>
+  <UIRethemedLoadingScreen_Theme.colors.0.group>Фоны</UIRethemedLoadingScreen_Theme.colors.0.group>
+  <UIRethemedLoadingScreen_Theme.colors.1.label>основной</UIRethemedLoadingScreen_Theme.colors.1.label>
+  <UIRethemedLoadingScreen_Theme.colors.1.description>Главное сияние в космосе и десантной капсуле. Два других следуют за ним, пока вы их не выберете.</UIRethemedLoadingScreen_Theme.colors.1.description>
+  <UIRethemedLoadingScreen_Theme.colors.1.group>Фоны</UIRethemedLoadingScreen_Theme.colors.1.group>
+  <UIRethemedLoadingScreen_Theme.colors.2.label>вторичный</UIRethemedLoadingScreen_Theme.colors.2.label>
+  <UIRethemedLoadingScreen_Theme.colors.2.description>Небо десантной капсулы и большинство звёзд.</UIRethemedLoadingScreen_Theme.colors.2.description>
+  <UIRethemedLoadingScreen_Theme.colors.2.group>Фоны</UIRethemedLoadingScreen_Theme.colors.2.group>
+  <UIRethemedLoadingScreen_Theme.colors.3.label>третичный</UIRethemedLoadingScreen_Theme.colors.3.label>
+  <UIRethemedLoadingScreen_Theme.colors.3.description>Тени облаков, остывающие угольки и несколько звёзд.</UIRethemedLoadingScreen_Theme.colors.3.description>
+  <UIRethemedLoadingScreen_Theme.colors.3.group>Фоны</UIRethemedLoadingScreen_Theme.colors.3.group>
+  <UIRethemedLoadingScreen_Theme.colors.4.label>не для этой версии</UIRethemedLoadingScreen_Theme.colors.4.label>
+  <UIRethemedLoadingScreen_Theme.colors.4.description>Помечает мод, сделанный не для этой версии.</UIRethemedLoadingScreen_Theme.colors.4.description>
+  <UIRethemedLoadingScreen_Theme.colors.4.group>Окно загрузки</UIRethemedLoadingScreen_Theme.colors.4.group>
+  <UIRethemedAssign_Theme.colors.0.label>с медикаментами</UIRethemedAssign_Theme.colors.0.label>
+  <UIRethemedAssign_Theme.colors.0.description>Лечение с медикаментами, в его меню.</UIRethemedAssign_Theme.colors.0.description>
+  <UIRethemedAssign_Theme.colors.0.group>Лечение</UIRethemedAssign_Theme.colors.0.group>
+  <UIRethemedAssign_Theme.colors.1.label>без медикаментов</UIRethemedAssign_Theme.colors.1.label>
+  <UIRethemedAssign_Theme.colors.1.description>Лечение без медикаментов, в его меню.</UIRethemedAssign_Theme.colors.1.description>
+  <UIRethemedAssign_Theme.colors.1.group>Лечение</UIRethemedAssign_Theme.colors.1.group>
+  <UIRethemedAssign_Theme.colors.2.label>без лечения</UIRethemedAssign_Theme.colors.2.label>
+  <UIRethemedAssign_Theme.colors.2.description>Полное отсутствие лечения, в его меню.</UIRethemedAssign_Theme.colors.2.description>
+  <UIRethemedAssign_Theme.colors.2.group>Лечение</UIRethemedAssign_Theme.colors.2.group>
+  <UIRethemedAssign_Theme.colors.3.label>игнорировать</UIRethemedAssign_Theme.colors.3.label>
+  <UIRethemedAssign_Theme.colors.3.description>Игнорирование опасности, в меню реакций.</UIRethemedAssign_Theme.colors.3.description>
+  <UIRethemedAssign_Theme.colors.3.group>Реакция на опасность</UIRethemedAssign_Theme.colors.3.group>
+  <UIRethemedAssign_Theme.colors.4.label>атаковать</UIRethemedAssign_Theme.colors.4.label>
+  <UIRethemedAssign_Theme.colors.4.description>Атака, в меню реакций.</UIRethemedAssign_Theme.colors.4.description>
+  <UIRethemedAssign_Theme.colors.4.group>Реакция на опасность</UIRethemedAssign_Theme.colors.4.group>
+  <UIRethemedAssign_Theme.colors.5.label>бежать</UIRethemedAssign_Theme.colors.5.label>
+  <UIRethemedAssign_Theme.colors.5.description>Бегство, в меню реакций.</UIRethemedAssign_Theme.colors.5.description>
+  <UIRethemedAssign_Theme.colors.5.group>Реакция на опасность</UIRethemedAssign_Theme.colors.5.group>
+  <UIRethemedAssign_Theme.colors.6.label>принудительная одежда</UIRethemedAssign_Theme.colors.6.label>
+  <UIRethemedAssign_Theme.colors.6.description>Замок на ячейке политики одежды, пока поселенцу приказано что-то носить, и «Снять принудительную одежду».</UIRethemedAssign_Theme.colors.6.description>
+  <UIRethemedAssign_Theme.colors.6.group>Пометки</UIRethemedAssign_Theme.colors.6.group>
+  <UIRethemedAssign_Theme.colors.7.label>политика по умолчанию</UIRethemedAssign_Theme.colors.7.label>
+  <UIRethemedAssign_Theme.colors.7.description>Звезда у политики по умолчанию — той, что получают новые поселенцы.</UIRethemedAssign_Theme.colors.7.description>
+  <UIRethemedAssign_Theme.colors.7.group>Пометки</UIRethemedAssign_Theme.colors.7.group>
+  <UIRethemedAssign_Theme.colors.8.label>удаление</UIRethemedAssign_Theme.colors.8.label>
+  <UIRethemedAssign_Theme.colors.8.description>Кнопка «Удалить» у политики: красная при любой теме, так как это нельзя отменить.</UIRethemedAssign_Theme.colors.8.description>
+  <UIRethemedAssign_Theme.colors.8.group>Кнопки</UIRethemedAssign_Theme.colors.8.group>
+  <UIRethemedAssign_Theme.colors.9.label>алкоголь</UIRethemedAssign_Theme.colors.9.label>
+  <UIRethemedAssign_Theme.colors.9.description>Группа алкоголя в таблице политики веществ: значок заголовка и полоса, к которой привязаны вещества.</UIRethemedAssign_Theme.colors.9.description>
+  <UIRethemedAssign_Theme.colors.9.group>Группы веществ</UIRethemedAssign_Theme.colors.9.group>
+  <UIRethemedAssign_Theme.colors.10.label>курительное</UIRethemedAssign_Theme.colors.10.label>
+  <UIRethemedAssign_Theme.colors.10.description>Группа курительного в таблице политики веществ: значок заголовка и полоса, к которой привязаны вещества.</UIRethemedAssign_Theme.colors.10.description>
+  <UIRethemedAssign_Theme.colors.10.group>Группы веществ</UIRethemedAssign_Theme.colors.10.group>
+  <UIRethemedAssign_Theme.colors.11.label>лёгкие вещества</UIRethemedAssign_Theme.colors.11.label>
+  <UIRethemedAssign_Theme.colors.11.description>Группа лёгких веществ в таблице политики веществ: значок заголовка и полоса, к которой привязаны вещества.</UIRethemedAssign_Theme.colors.11.description>
+  <UIRethemedAssign_Theme.colors.11.group>Группы веществ</UIRethemedAssign_Theme.colors.11.group>
+  <UIRethemedAssign_Theme.colors.12.label>стимуляторы</UIRethemedAssign_Theme.colors.12.label>
+  <UIRethemedAssign_Theme.colors.12.description>Группа стимуляторов в таблице политики веществ: значок заголовка и полоса, к которой привязаны вещества.</UIRethemedAssign_Theme.colors.12.description>
+  <UIRethemedAssign_Theme.colors.12.group>Группы веществ</UIRethemedAssign_Theme.colors.12.group>
+  <UIRethemedAssign_Theme.colors.13.label>тяжёлые вещества</UIRethemedAssign_Theme.colors.13.label>
+  <UIRethemedAssign_Theme.colors.13.description>Группа тяжёлых веществ в таблице политики веществ: значок заголовка и полоса, к которой привязаны вещества.</UIRethemedAssign_Theme.colors.13.description>
+  <UIRethemedAssign_Theme.colors.13.group>Группы веществ</UIRethemedAssign_Theme.colors.13.group>
+  <UIRethemedAssign_Theme.colors.14.label>медицинские вещества</UIRethemedAssign_Theme.colors.14.label>
+  <UIRethemedAssign_Theme.colors.14.description>Группа медицинских веществ в таблице политики веществ: значок заголовка и полоса, к которой привязаны вещества.</UIRethemedAssign_Theme.colors.14.description>
+  <UIRethemedAssign_Theme.colors.14.group>Группы веществ</UIRethemedAssign_Theme.colors.14.group>
+  <UIRethemedAssign_Theme.colors.15.label>сыворотки</UIRethemedAssign_Theme.colors.15.label>
+  <UIRethemedAssign_Theme.colors.15.description>Группа сывороток в таблице политики веществ: значок заголовка и полоса, к которой привязаны вещества.</UIRethemedAssign_Theme.colors.15.description>
+  <UIRethemedAssign_Theme.colors.15.group>Группы веществ</UIRethemedAssign_Theme.colors.15.group>
+  <UIRethemedAssign_Theme.colors.16.label>другие вещества</UIRethemedAssign_Theme.colors.16.label>
+  <UIRethemedAssign_Theme.colors.16.description>Остальные вещества в таблице политики веществ и группы модов без собственного цвета: значок заголовка и полоса, к которой привязаны вещества.</UIRethemedAssign_Theme.colors.16.description>
+  <UIRethemedAssign_Theme.colors.16.group>Группы веществ</UIRethemedAssign_Theme.colors.16.group>
+  <UIRethemedAssign_Theme.colors.17.label>одежда титула разрешена</UIRethemedAssign_Theme.colors.17.label>
+  <UIRethemedAssign_Theme.colors.17.description>На карточке королевского титула у манекена — часть тела, которую титул требует прикрыть и для которой политика что-то разрешает.</UIRethemedAssign_Theme.colors.17.description>
+  <UIRethemedAssign_Theme.colors.17.group>Королевские титулы</UIRethemedAssign_Theme.colors.17.group>
+  <UIRethemedAssign_Theme.colors.18.label>одежда титула не разрешена</UIRethemedAssign_Theme.colors.18.label>
+  <UIRethemedAssign_Theme.colors.18.description>Предупреждение у королевского титула возле манекена, а на его карточке — часть тела, которую титул требует прикрыть, но для которой политика ничего не разрешает.</UIRethemedAssign_Theme.colors.18.description>
+  <UIRethemedAssign_Theme.colors.18.group>Королевские титулы</UIRethemedAssign_Theme.colors.18.group>
+  <UIRethemedSaves_Theme.colors.0.label>удаление</UIRethemedSaves_Theme.colors.0.label>
+  <UIRethemedSaves_Theme.colors.0.description>Кнопки удаления сохранений и категорий. Означает потерю, поэтому одинаков при любой палитре.</UIRethemedSaves_Theme.colors.0.description>
+  <UIRethemedSaves_Theme.colors.0.group>Кнопки</UIRethemedSaves_Theme.colors.0.group>
+  <UIRethemedSaves_Theme.colors.1.label>сброс</UIRethemedSaves_Theme.colors.1.label>
+  <UIRethemedSaves_Theme.colors.1.description>Кнопки, возвращающие исходные настройки.</UIRethemedSaves_Theme.colors.1.description>
+  <UIRethemedSaves_Theme.colors.1.group>Кнопки</UIRethemedSaves_Theme.colors.1.group>
+  <UIRethemedSaves_Theme.colors.2.label>категория</UIRethemedSaves_Theme.colors.2.label>
+  <UIRethemedSaves_Theme.colors.2.description>Категории слева: их значки и линия вдоль открытой.</UIRethemedSaves_Theme.colors.2.description>
+  <UIRethemedSaves_Theme.colors.2.group>Категории</UIRethemedSaves_Theme.colors.2.group>
+  <UIRethemedSaves_Theme.colors.3.label>перемещённый мод</UIRethemedSaves_Theme.colors.3.label>
+  <UIRethemedSaves_Theme.colors.3.description>Строки перемещённых модов в окне несовпадения: есть и в сохранении, и сейчас, но на другом месте в порядке загрузки. Добавленные и отсутствующие моды сохраняют игровые зелёный и красный.</UIRethemedSaves_Theme.colors.3.description>
+  <UIRethemedSaves_Theme.colors.3.group>Несовпадение модов</UIRethemedSaves_Theme.colors.3.group>
+  <UIRethemedPlants_Theme.colors.0.label>не вырастет</UIRethemedPlants_Theme.colors.0.label>
+  <UIRethemedPlants_Theme.colors.0.description>Контур растения, которое не вырастет там, где его выбирают, или которое нельзя посеять: нет подходящих клеток, убивающий холод, ни у кого нет навыка. А также показатель в подробностях, который этому мешает.</UIRethemedPlants_Theme.colors.0.description>
+  <UIRethemedPlants_Theme.colors.0.group>Как здесь растёт</UIRethemedPlants_Theme.colors.0.group>
+  <UIRethemedPlants_Theme.colors.1.label>осторожно</UIRethemedPlants_Theme.colors.1.label>
+  <UIRethemedPlants_Theme.colors.1.description>Контур растения, выбирать которое рискованно: часть клеток не подходит, холод может убить часть, крыша мешает дереву. А также задерживающий рост показатель в подробностях, например бедная почва.</UIRethemedPlants_Theme.colors.1.description>
+  <UIRethemedPlants_Theme.colors.1.group>Как здесь растёт</UIRethemedPlants_Theme.colors.1.group>
+  <UIRethemedPlants_Theme.colors.2.label>хорошо</UIRethemedPlants_Theme.colors.2.label>
+  <UIRethemedPlants_Theme.colors.2.description>Хороший для этого места показатель в подробностях растения: его кто-то ест, он кормит всех поселенцев, подходит почва или погода. А также корзина на карточке «Урожая», который можно собрать сейчас, её слова и полоса.</UIRethemedPlants_Theme.colors.2.description>
+  <UIRethemedPlants_Theme.colors.2.group>Как здесь растёт</UIRethemedPlants_Theme.colors.2.group>
+  <UIRethemedPlants_Theme.colors.3.label>еда</UIRethemedPlants_Theme.colors.3.label>
+  <UIRethemedPlants_Theme.colors.3.description>Растения в пищу людям: их заголовок, значок на карточках и контур под курсором.</UIRethemedPlants_Theme.colors.3.description>
+  <UIRethemedPlants_Theme.colors.3.group>Виды</UIRethemedPlants_Theme.colors.3.group>
+  <UIRethemedPlants_Theme.colors.4.label>корм для животных</UIRethemedPlants_Theme.colors.4.label>
+  <UIRethemedPlants_Theme.colors.4.description>Растения на корм животным.</UIRethemedPlants_Theme.colors.4.description>
+  <UIRethemedPlants_Theme.colors.4.group>Виды</UIRethemedPlants_Theme.colors.4.group>
+  <UIRethemedPlants_Theme.colors.5.label>с медикаментами</UIRethemedPlants_Theme.colors.5.label>
+  <UIRethemedPlants_Theme.colors.5.description>Растения, выращиваемые ради медикаментов.</UIRethemedPlants_Theme.colors.5.description>
+  <UIRethemedPlants_Theme.colors.5.group>Виды</UIRethemedPlants_Theme.colors.5.group>
+  <UIRethemedPlants_Theme.colors.6.label>вещества</UIRethemedPlants_Theme.colors.6.label>
+  <UIRethemedPlants_Theme.colors.6.description>Растения, выращиваемые ради веществ и того, из чего делают вещества и напитки.</UIRethemedPlants_Theme.colors.6.description>
+  <UIRethemedPlants_Theme.colors.6.group>Виды</UIRethemedPlants_Theme.colors.6.group>
+  <UIRethemedPlants_Theme.colors.7.label>материалы</UIRethemedPlants_Theme.colors.7.label>
+  <UIRethemedPlants_Theme.colors.7.description>Растения, выращиваемые ради материала, например ткани.</UIRethemedPlants_Theme.colors.7.description>
+  <UIRethemedPlants_Theme.colors.7.group>Виды</UIRethemedPlants_Theme.colors.7.group>
+  <UIRethemedPlants_Theme.colors.8.label>украшение</UIRethemedPlants_Theme.colors.8.label>
+  <UIRethemedPlants_Theme.colors.8.description>Растения, выращиваемые ради вида.</UIRethemedPlants_Theme.colors.8.description>
+  <UIRethemedPlants_Theme.colors.8.group>Виды</UIRethemedPlants_Theme.colors.8.group>
+  <UIRethemedPlants_Theme.colors.9.label>деревья</UIRethemedPlants_Theme.colors.9.label>
+  <UIRethemedPlants_Theme.colors.9.description>Деревья.</UIRethemedPlants_Theme.colors.9.description>
+  <UIRethemedPlants_Theme.colors.9.group>Виды</UIRethemedPlants_Theme.colors.9.group>
+  <UIRethemedPlants_Theme.colors.10.label>прочее</UIRethemedPlants_Theme.colors.10.label>
+  <UIRethemedPlants_Theme.colors.10.description>Растения для всего остального.</UIRethemedPlants_Theme.colors.10.description>
+  <UIRethemedPlants_Theme.colors.10.group>Виды</UIRethemedPlants_Theme.colors.10.group>
+  <UIRethemedPlants_Theme.colors.11.label>дикие растения</UIRethemedPlants_Theme.colors.11.label>
+  <UIRethemedPlants_Theme.colors.11.description>Дикие растения вкладки «Урожай»: кнопка, которая их показывает (подсвечена, пока они видны), и значок на их карточках.</UIRethemedPlants_Theme.colors.11.description>
+  <UIRethemedPlants_Theme.colors.11.group>Виды</UIRethemedPlants_Theme.colors.11.group>
+  <UIRethemedResearch_Theme.colors.0.label>исследовано</UIRethemedResearch_Theme.colors.0.label>
+  <UIRethemedResearch_Theme.colors.0.description>Завершённый проект и линии между двумя завершёнными.</UIRethemedResearch_Theme.colors.0.description>
+  <UIRethemedResearch_Theme.colors.0.group>Состояние проекта</UIRethemedResearch_Theme.colors.0.group>
+  <UIRethemedResearch_Theme.colors.1.label>исследуется</UIRethemedResearch_Theme.colors.1.label>
+  <UIRethemedResearch_Theme.colors.1.description>Текущее исследование с его прогрессом и летящие к нему кометы.</UIRethemedResearch_Theme.colors.1.description>
+  <UIRethemedResearch_Theme.colors.1.group>Состояние проекта</UIRethemedResearch_Theme.colors.1.group>
+  <UIRethemedResearch_Theme.colors.2.label>в очереди</UIRethemedResearch_Theme.colors.2.label>
+  <UIRethemedResearch_Theme.colors.2.description>Проект в очереди, его место в ней и кометы вдоль очереди.</UIRethemedResearch_Theme.colors.2.description>
+  <UIRethemedResearch_Theme.colors.2.group>Состояние проекта</UIRethemedResearch_Theme.colors.2.group>
+  <UIRethemedResearch_Theme.colors.3.label>можно исследовать</UIRethemedResearch_Theme.colors.3.label>
+  <UIRethemedResearch_Theme.colors.3.description>Проект, который можно начать сейчас: яркая граница доступного.</UIRethemedResearch_Theme.colors.3.description>
+  <UIRethemedResearch_Theme.colors.3.group>Состояние проекта</UIRethemedResearch_Theme.colors.3.group>
+  <UIRethemedResearch_Theme.colors.4.label>нужны техпринты</UIRethemedResearch_Theme.colors.4.label>
+  <UIRethemedResearch_Theme.colors.4.description>Проект, предыдущие исследования которого готовы, но сначала нужны техпринты, и значок свитка для них.</UIRethemedResearch_Theme.colors.4.description>
+  <UIRethemedResearch_Theme.colors.4.group>Состояние проекта</UIRethemedResearch_Theme.colors.4.group>
+  <UIRethemedResearch_Theme.colors.5.label>нужен стол или оборудование</UIRethemedResearch_Theme.colors.5.label>
+  <UIRethemedResearch_Theme.colors.5.description>Проект, предыдущие исследования которого готовы, но не построен исследовательский стол или оборудование рядом с ним, и значок микроскопа для этого.</UIRethemedResearch_Theme.colors.5.description>
+  <UIRethemedResearch_Theme.colors.5.group>Состояние проекта</UIRethemedResearch_Theme.colors.5.group>
+  <UIRethemedResearch_Theme.colors.6.label>нужно что-то ещё</UIRethemedResearch_Theme.colors.6.label>
+  <UIRethemedResearch_Theme.colors.6.description>Проект, предыдущие исследования которого готовы, но сначала нужно что-то ещё: изученный предмет, механитор, осмотренный гравидвигатель, требование мода.</UIRethemedResearch_Theme.colors.6.description>
+  <UIRethemedResearch_Theme.colors.6.group>Состояние проекта</UIRethemedResearch_Theme.colors.6.group>
+  <UIRethemedResearch_Theme.colors.7.label>сначала другие исследования</UIRethemedResearch_Theme.colors.7.label>
+  <UIRethemedResearch_Theme.colors.7.description>Проект, которому сначала нужны другие исследования.</UIRethemedResearch_Theme.colors.7.description>
+  <UIRethemedResearch_Theme.colors.7.group>Состояние проекта</UIRethemedResearch_Theme.colors.7.group>
+  <UIRethemedResearch_Theme.colors.8.label>неизвестно</UIRethemedResearch_Theme.colors.8.label>
+  <UIRethemedResearch_Theme.colors.8.description>Проект, который ещё не открыт или дальше, чем показывает скрытый режим.</UIRethemedResearch_Theme.colors.8.description>
+  <UIRethemedResearch_Theme.colors.8.group>Состояние проекта</UIRethemedResearch_Theme.colors.8.group>
+  <UIRethemedResearch_Theme.colors.9.label>предложено другим модом</UIRethemedResearch_Theme.colors.9.label>
+  <UIRethemedResearch_Theme.colors.9.description>Что предлагает или выбрал мод, выбирающий исследования (Semi Random Research): пунктирное кольцо вокруг проекта.</UIRethemedResearch_Theme.colors.9.description>
+  <UIRethemedResearch_Theme.colors.9.group>Состояние проекта</UIRethemedResearch_Theme.colors.9.group>
+  <UIRethemedResearch_Theme.colors.10.label>группа исследований</UIRethemedResearch_Theme.colors.10.label>
+  <UIRethemedResearch_Theme.colors.10.description>Группа исследований, например группы узлов Node Research. Её карточка и пузырь этого цвета, пока не исследовано всё.</UIRethemedResearch_Theme.colors.10.description>
+  <UIRethemedResearch_Theme.colors.10.group>Группы</UIRethemedResearch_Theme.colors.10.group>
+  <UIRethemedResearch_Theme.colors.11.label>животный</UIRethemedResearch_Theme.colors.11.label>
+  <UIRethemedResearch_Theme.colors.11.description>Животный технологический уровень: его раздел на дереве и пояс на кольцах, окрашенные и обведённые этим цветом, и его карточка.</UIRethemedResearch_Theme.colors.11.description>
+  <UIRethemedResearch_Theme.colors.11.group>Технологические уровни</UIRethemedResearch_Theme.colors.11.group>
+  <UIRethemedResearch_Theme.colors.12.label>неолит</UIRethemedResearch_Theme.colors.12.label>
+  <UIRethemedResearch_Theme.colors.12.description>Неолитический технологический уровень: его раздел на дереве и пояс на кольцах, окрашенные и обведённые этим цветом, и его карточка.</UIRethemedResearch_Theme.colors.12.description>
+  <UIRethemedResearch_Theme.colors.12.group>Технологические уровни</UIRethemedResearch_Theme.colors.12.group>
+  <UIRethemedResearch_Theme.colors.13.label>средневековый</UIRethemedResearch_Theme.colors.13.label>
+  <UIRethemedResearch_Theme.colors.13.description>Средневековый технологический уровень: его раздел на дереве и пояс на кольцах, окрашенные и обведённые этим цветом, и его карточка.</UIRethemedResearch_Theme.colors.13.description>
+  <UIRethemedResearch_Theme.colors.13.group>Технологические уровни</UIRethemedResearch_Theme.colors.13.group>
+  <UIRethemedResearch_Theme.colors.14.label>индустриальный</UIRethemedResearch_Theme.colors.14.label>
+  <UIRethemedResearch_Theme.colors.14.description>Индустриальный технологический уровень: его раздел на дереве и пояс на кольцах, окрашенные и обведённые этим цветом, и его карточка.</UIRethemedResearch_Theme.colors.14.description>
+  <UIRethemedResearch_Theme.colors.14.group>Технологические уровни</UIRethemedResearch_Theme.colors.14.group>
+  <UIRethemedResearch_Theme.colors.15.label>космический</UIRethemedResearch_Theme.colors.15.label>
+  <UIRethemedResearch_Theme.colors.15.description>Космический технологический уровень: его раздел на дереве и пояс на кольцах, окрашенные и обведённые этим цветом, и его карточка.</UIRethemedResearch_Theme.colors.15.description>
+  <UIRethemedResearch_Theme.colors.15.group>Технологические уровни</UIRethemedResearch_Theme.colors.15.group>
+  <UIRethemedResearch_Theme.colors.16.label>ультра</UIRethemedResearch_Theme.colors.16.label>
+  <UIRethemedResearch_Theme.colors.16.description>Ультра технологический уровень: его раздел на дереве и пояс на кольцах, окрашенные и обведённые этим цветом, и его карточка.</UIRethemedResearch_Theme.colors.16.description>
+  <UIRethemedResearch_Theme.colors.16.group>Технологические уровни</UIRethemedResearch_Theme.colors.16.group>
+  <UIRethemedResearch_Theme.colors.17.label>архотех</UIRethemedResearch_Theme.colors.17.label>
+  <UIRethemedResearch_Theme.colors.17.description>Технологический уровень архотеха: его раздел на дереве и пояс на кольцах, окрашенные и обведённые этим цветом, и его карточка.</UIRethemedResearch_Theme.colors.17.description>
+  <UIRethemedResearch_Theme.colors.17.group>Технологические уровни</UIRethemedResearch_Theme.colors.17.group>
+  <UIRethemedResearch_Theme.colors.18.label>аномалия</UIRethemedResearch_Theme.colors.18.label>
+  <UIRethemedResearch_Theme.colors.18.description>Кнопка эпохи «Аномалия» в заголовке, когда вкладки выключены; подсвечена, пока показаны исследования Anomaly.</UIRethemedResearch_Theme.colors.18.description>
+  <UIRethemedResearch_Theme.colors.18.group>Технологические уровни</UIRethemedResearch_Theme.colors.18.group>
+  <UIRethemedResearch_Theme.colors.19.label>металл</UIRethemedResearch_Theme.colors.19.label>
+  <UIRethemedResearch_Theme.colors.19.description>Веки и ободок механического глаза, который открывается над кольцами при открытии окна и смене вкладки, пока он включён в настройках исследований.</UIRethemedResearch_Theme.colors.19.description>
+  <UIRethemedResearch_Theme.colors.19.group>Открывающийся глаз</UIRethemedResearch_Theme.colors.19.group>
+  <UIRethemedInspectorTabs_Theme.patterns.0.group>Узоры</UIRethemedInspectorTabs_Theme.patterns.0.group>
+  <UIRethemedInspectorTabs_Theme.patterns.1.group>Узоры</UIRethemedInspectorTabs_Theme.patterns.1.group>
+  <UIRethemedInspectorTabs_Theme.patterns.2.group>Узоры</UIRethemedInspectorTabs_Theme.patterns.2.group>
+  <UIRethemedMainBar_Theme.patterns.0.group>Узоры</UIRethemedMainBar_Theme.patterns.0.group>
+  <UIRethemedMainBar_Theme.patterns.1.group>Узоры</UIRethemedMainBar_Theme.patterns.1.group>
+  <UIRethemedNotifications_Theme.patterns.0.group>Узоры</UIRethemedNotifications_Theme.patterns.0.group>
+  <UIRethemedNotifications_Theme.patterns.1.group>Узоры</UIRethemedNotifications_Theme.patterns.1.group>
+  <UIRethemedNotifications_Theme.patterns.2.group>Узоры</UIRethemedNotifications_Theme.patterns.2.group>
+  <UIRethemedColonistCard_Theme.patterns.0.group>Узоры</UIRethemedColonistCard_Theme.patterns.0.group>
+  <UIRethemedColonistCard_Theme.patterns.1.group>Узоры</UIRethemedColonistCard_Theme.patterns.1.group>
+  <UIRethemedWildlife_Theme.patterns.0.group>Узоры</UIRethemedWildlife_Theme.patterns.0.group>
+  <UIRethemedWildlife_Theme.patterns.1.group>Узоры</UIRethemedWildlife_Theme.patterns.1.group>
+  <UIRethemedQuests_Theme.patterns.0.group>Узоры</UIRethemedQuests_Theme.patterns.0.group>
+  <UIRethemedQuests_Theme.patterns.1.group>Узоры</UIRethemedQuests_Theme.patterns.1.group>
+  <UIRethemedArchitect_Theme.patterns.0.group>Узоры</UIRethemedArchitect_Theme.patterns.0.group>
+  <UIRethemedArchitect_Theme.patterns.1.group>Узоры</UIRethemedArchitect_Theme.patterns.1.group>
+  <UIRethemedArchitect_Theme.patterns.2.group>Узоры</UIRethemedArchitect_Theme.patterns.2.group>
+  <UIRethemedHistory_Theme.patterns.0.group>Узоры</UIRethemedHistory_Theme.patterns.0.group>
+  <UIRethemedHistory_Theme.patterns.1.group>Узоры</UIRethemedHistory_Theme.patterns.1.group>
+  <UIRethemedAnimals_Theme.patterns.0.group>Узоры</UIRethemedAnimals_Theme.patterns.0.group>
+  <UIRethemedAnimals_Theme.patterns.1.group>Узоры</UIRethemedAnimals_Theme.patterns.1.group>
+  <UIRethemedFactions_Theme.patterns.0.group>Узоры</UIRethemedFactions_Theme.patterns.0.group>
+  <UIRethemedFactions_Theme.patterns.1.group>Узоры</UIRethemedFactions_Theme.patterns.1.group>
+  <UIRethemedFactions_Theme.patterns.2.group>Узоры</UIRethemedFactions_Theme.patterns.2.group>
+  <UIRethemedFactions_Theme.patterns.3.group>Узоры</UIRethemedFactions_Theme.patterns.3.group>
+  <UIRethemedIdeology_Theme.patterns.0.group>Узоры</UIRethemedIdeology_Theme.patterns.0.group>
+  <UIRethemedIdeology_Theme.patterns.1.group>Узоры</UIRethemedIdeology_Theme.patterns.1.group>
+  <UIRethemedIdeology_Theme.patterns.2.group>Узоры</UIRethemedIdeology_Theme.patterns.2.group>
+  <UIRethemedWork_Theme.patterns.0.group>Узоры</UIRethemedWork_Theme.patterns.0.group>
+  <UIRethemedWork_Theme.patterns.1.group>Узоры</UIRethemedWork_Theme.patterns.1.group>
+  <UIRethemedWork_Theme.patterns.2.group>Узоры</UIRethemedWork_Theme.patterns.2.group>
+  <UIRethemedRelationships_Theme.patterns.0.group>Узоры</UIRethemedRelationships_Theme.patterns.0.group>
+  <UIRethemedRelationships_Theme.patterns.1.group>Узоры</UIRethemedRelationships_Theme.patterns.1.group>
+  <UIRethemedInfoCard_Theme.patterns.0.group>Узоры</UIRethemedInfoCard_Theme.patterns.0.group>
+  <UIRethemedSchedule_Theme.patterns.0.group>Узоры</UIRethemedSchedule_Theme.patterns.0.group>
+  <UIRethemedSchedule_Theme.patterns.1.group>Узоры</UIRethemedSchedule_Theme.patterns.1.group>
+  <UIRethemedSchedule_Theme.patterns.2.group>Узоры</UIRethemedSchedule_Theme.patterns.2.group>
+  <UIRethemedColonistPortrait_Theme.patterns.0.group>Узоры</UIRethemedColonistPortrait_Theme.patterns.0.group>
+  <UIRethemedAssign_Theme.patterns.0.group>Узоры</UIRethemedAssign_Theme.patterns.0.group>
+  <UIRethemedAssign_Theme.patterns.1.group>Узоры</UIRethemedAssign_Theme.patterns.1.group>
+  <UIRethemedAssign_Theme.patterns.2.group>Узоры</UIRethemedAssign_Theme.patterns.2.group>
+  <UIRethemedSaves_Theme.patterns.0.group>Узоры</UIRethemedSaves_Theme.patterns.0.group>
+  <UIRethemedPlants_Theme.patterns.0.group>Узоры</UIRethemedPlants_Theme.patterns.0.group>
+  <UIRethemedPlants_Theme.patterns.1.group>Узоры</UIRethemedPlants_Theme.patterns.1.group>
+  <UIRethemedPlants_Theme.patterns.2.group>Узоры</UIRethemedPlants_Theme.patterns.2.group>
+  <UIRethemedResearch_Theme.patterns.0.group>Узоры</UIRethemedResearch_Theme.patterns.0.group>
+  <UIRethemedResearch_Theme.patterns.1.group>Узоры</UIRethemedResearch_Theme.patterns.1.group>
+  <UIRethemedResearch_Theme.patterns.2.group>Узоры</UIRethemedResearch_Theme.patterns.2.group>
+  <UIRethemedResearch_Theme.patterns.3.group>Узоры</UIRethemedResearch_Theme.patterns.3.group>
 </LanguageData>

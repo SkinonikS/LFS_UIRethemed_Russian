@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedResearch_Weapons.label>оружие</UIRethemedResearch_Weapons.label>
+  <UIRethemedResearch_Armour.label>броня</UIRethemedResearch_Armour.label>
+  <UIRethemedResearch_Turrets.label>турели</UIRethemedResearch_Turrets.label>
+  <UIRethemedResearch_Power.label>электричество</UIRethemedResearch_Power.label>
+  <UIRethemedResearch_Security.label>безопасность</UIRethemedResearch_Security.label>
+  <UIRethemedResearch_Medicine.label>медицина и вещества</UIRethemedResearch_Medicine.label>
+  <UIRethemedResearch_Bionics.label>протезы и бионика</UIRethemedResearch_Bionics.label>
+  <UIRethemedResearch_Food.label>еда и земледелие</UIRethemedResearch_Food.label>
+  <UIRethemedResearch_Production.label>производство</UIRethemedResearch_Production.label>
+  <UIRethemedResearch_Furniture.label>мебель</UIRethemedResearch_Furniture.label>
+  <UIRethemedResearch_Temperature.label>температура</UIRethemedResearch_Temperature.label>
+  <UIRethemedResearch_Recreation.label>отдых</UIRethemedResearch_Recreation.label>
+  <UIRethemedResearch_Ship.label>корабль</UIRethemedResearch_Ship.label>
+</LanguageData>

@@ -30,4 +30,14 @@
   <UIRethemedCore_CircuitBoard.description>Дорожки с контактными площадками и шиной из трёх линий рядом.</UIRethemedCore_CircuitBoard.description>
   <UIRethemedCore_Plain.label>без узора</UIRethemedCore_Plain.label>
   <UIRethemedCore_Plain.description>Совсем без узора. Штриховка над недоступным всё равно видна линиями, так как она имеет значение.</UIRethemedCore_Plain.description>
+  <UIRethemedResearch_Stones.label>грубые камни</UIRethemedResearch_Stones.label>
+  <UIRethemedResearch_Stones.description>Грубые камни в земле — узор животного технологического уровня.</UIRethemedResearch_Stones.description>
+  <UIRethemedResearch_Blocks.label>каменные блоки</UIRethemedResearch_Blocks.label>
+  <UIRethemedResearch_Blocks.description>Каменные блоки, уложенные рядами, — узор средневекового технологического уровня.</UIRethemedResearch_Blocks.description>
+  <UIRethemedResearch_Plates.label>стальные плиты</UIRethemedResearch_Plates.label>
+  <UIRethemedResearch_Plates.description>Стальные плиты с заклёпками по краям — узор индустриального технологического уровня.</UIRethemedResearch_Plates.description>
+  <UIRethemedResearch_Panels.label>стенные панели</UIRethemedResearch_Panels.label>
+  <UIRethemedResearch_Panels.description>Стенные панели с вентиляцией, решёткой и болтами — узор космического технологического уровня.</UIRethemedResearch_Panels.description>
+  <UIRethemedResearch_Hexagons.label>шестиугольники в раме</UIRethemedResearch_Hexagons.label>
+  <UIRethemedResearch_Hexagons.description>Шестиугольные панели в раме — узор ультратехнологического уровня.</UIRethemedResearch_Hexagons.description>
 </LanguageData>

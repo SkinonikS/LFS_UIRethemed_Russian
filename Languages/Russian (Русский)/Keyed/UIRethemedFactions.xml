@@ -1,9 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <UIRethemedFactions_ModName>UI Rethemed - Фракции</UIRethemedFactions_ModName>
-
   <UIRethemedFactions_TabPart>Вкладка «Фракции»</UIRethemedFactions_TabPart>
-  <UIRethemedFactions_Settings_Parts>Части</UIRethemedFactions_Settings_Parts>
   <UIRethemedFactions_Settings_FactionsTab>Вкладка «Фракции»</UIRethemedFactions_Settings_FactionsTab>
   <UIRethemedFactions_Settings_FactionsTabTip>Заменяет список вкладки «Фракции» большим оформленным окном: ваши фракции слева, выбранная — в виде живой карты пузырей посередине, а всё о ней — справа, включая причины её репутации. Снимите галочку, чтобы вернуть стандартный список.</UIRethemedFactions_Settings_FactionsTabTip>
   <UIRethemedFactions_Settings_ListView>Список вместо пузырей</UIRethemedFactions_Settings_ListView>
@@ -12,16 +10,12 @@
   <UIRethemedFactions_Settings_LeftColumn>фракции</UIRethemedFactions_Settings_LeftColumn>
   <UIRethemedFactions_Settings_CentreColumn>карта</UIRethemedFactions_Settings_CentreColumn>
   <UIRethemedFactions_Settings_RightColumn>подробности</UIRethemedFactions_Settings_RightColumn>
-  <UIRethemedFactions_Settings_StyleInCore>Анимации и шестерёнка настроек находятся в настройках UI Rethemed - Ядро.</UIRethemedFactions_Settings_StyleInCore>
-  <UIRethemedFactions_Settings_StyleInCoreTip>Они общие для всех модов UI Rethemed, поэтому задаются один раз — в Ядре.</UIRethemedFactions_Settings_StyleInCoreTip>
-
   <UIRethemedFactions_Title>Фракции</UIRethemedFactions_Title>
   <UIRethemedFactions_SearchHint>Поиск фракций, лидеров, поселений...</UIRethemedFactions_SearchHint>
   <UIRethemedFactions_SearchFound>Найдено: {0}</UIRethemedFactions_SearchFound>
   <UIRethemedFactions_TagQuestsTip>Предложенные или текущие задания, связанные с фракцией.</UIRethemedFactions_TagQuestsTip>
   <UIRethemedFactions_TagKidnappedTip>Ваши поселенцы, удерживаемые другими фракциями.</UIRethemedFactions_TagKidnappedTip>
   <UIRethemedFactions_TagHeldTip>Люди других фракций у вас: пленники и гости.</UIRethemedFactions_TagHeldTip>
-
   <UIRethemedFactions_Standing_Ally>Союзник</UIRethemedFactions_Standing_Ally>
   <UIRethemedFactions_Standing_AllyTip>Репутация {1} или выше. Союзники могут присылать помощь, торговать и навещать, а вы можете вызвать военную помощь. Они остаются союзниками, пока репутация не упадёт до 0.</UIRethemedFactions_Standing_AllyTip>
   <UIRethemedFactions_Standing_Neutral>Нейтрал</UIRethemedFactions_Standing_Neutral>
@@ -31,7 +25,6 @@
   <UIRethemedFactions_Standing_PermanentEnemy>Всегда враждебна</UIRethemedFactions_Standing_PermanentEnemy>
   <UIRethemedFactions_Standing_PermanentEnemyTip>У этой фракции нет репутации с вами: она всегда враждебна, и ничто этого не изменит.</UIRethemedFactions_Standing_PermanentEnemyTip>
   <UIRethemedFactions_TechTip>Технологический уровень: {0}. Он определяет их оружие и снаряжение, товары их торговцев и силу их набегов.</UIRethemedFactions_TechTip>
-
   <UIRethemedFactions_Range>от {0} до {1}</UIRethemedFactions_Range>
   <UIRethemedFactions_DriftUp>Растёт</UIRethemedFactions_DriftUp>
   <UIRethemedFactions_DriftDown>Снижается</UIRethemedFactions_DriftDown>
@@ -39,14 +32,12 @@
   <UIRethemedFactions_Max>макс. {0}</UIRethemedFactions_Max>
   <UIRethemedFactions_Times>{0} x{1}</UIRethemedFactions_Times>
   <UIRethemedFactions_GoodwillNote>За пределами естественного диапазона репутация медленно возвращается к нему. Враждебны при {0} и ниже, союзники при {1} и выше; в обоих случаях снова становятся нейтральными при 0. Отметка на полосе показывает репутацию, маленькая стрелка под ней — естественную репутацию.</UIRethemedFactions_GoodwillNote>
-
   <UIRethemedFactions_Filters>Фильтры</UIRethemedFactions_Filters>
   <UIRethemedFactions_Reset>Сбросить</UIRethemedFactions_Reset>
   <UIRethemedFactions_ResetTip>Очистить поиск и все фильтры.</UIRethemedFactions_ResetTip>
   <UIRethemedFactions_Group_Standing>Отношения</UIRethemedFactions_Group_Standing>
   <UIRethemedFactions_Group_Tech>Технологический уровень</UIRethemedFactions_Group_Tech>
   <UIRethemedFactions_Group_Traits>Особенности</UIRethemedFactions_Group_Traits>
-  <UIRethemedFactions_Group_Dev>Разработка</UIRethemedFactions_Group_Dev>
   <UIRethemedFactions_ShowAll>Показать скрытые</UIRethemedFactions_ShowAll>
   <UIRethemedFactions_ShowAllTip>Показывает и скрытые фракции ({0}), как настройка режима разработчика в игре. Есть только при включённом режиме разработчика.</UIRethemedFactions_ShowAllTip>
   <UIRethemedFactions_TraitCycleTip>Щёлкните, чтобы показать только фракции с этим, ещё раз — только без этого, и ещё раз — отключить фильтр.</UIRethemedFactions_TraitCycleTip>
@@ -62,7 +53,6 @@
   <UIRethemedFactions_Trait_TitlesTip>У ваших поселенцев есть их титулы или благосклонность.</UIRethemedFactions_Trait_TitlesTip>
   <UIRethemedFactions_Trait_Defeated>Разгромлены</UIRethemedFactions_Trait_Defeated>
   <UIRethemedFactions_Trait_DefeatedTip>Разгромлены: ни одного их поселения не осталось.</UIRethemedFactions_Trait_DefeatedTip>
-
   <UIRethemedFactions_Factions>Фракции</UIRethemedFactions_Factions>
   <UIRethemedFactions_ShownOf>Показано {0} из {1}</UIRethemedFactions_ShownOf>
   <UIRethemedFactions_NoneShown>Нет фракций, подходящих под фильтры.</UIRethemedFactions_NoneShown>
@@ -72,12 +62,10 @@
   <UIRethemedFactions_Col_Settlements>Поселения</UIRethemedFactions_Col_Settlements>
   <UIRethemedFactions_NoSettlements>Нет поселений</UIRethemedFactions_NoSettlements>
   <UIRethemedFactions_RequestReadyTip>Можно запросить через консоль связи.</UIRethemedFactions_RequestReadyTip>
-
   <UIRethemedFactions_FiltersTip>Сортировка и фильтрация фракций. Щёлкните ещё раз, чтобы вернуться к списку.</UIRethemedFactions_FiltersTip>
   <UIRethemedFactions_Group_Sort>Сортировать по</UIRethemedFactions_Group_Sort>
   <UIRethemedFactions_Pinned>Закреплено</UIRethemedFactions_Pinned>
   <UIRethemedFactions_PinTip>Закреплённые фракции остаются вверху списка. Сохраняется в этой игре.</UIRethemedFactions_PinTip>
-
   <UIRethemedFactions_Page_Settlements>Поселения</UIRethemedFactions_Page_Settlements>
   <UIRethemedFactions_Page_SettlementsTip>Столица фракции в центре и её поселения вокруг — в том направлении, где они действительно находятся, и тем дальше, чем дальше они расположены.</UIRethemedFactions_Page_SettlementsTip>
   <UIRethemedFactions_Page_Overview>Обзор</UIRethemedFactions_Page_Overview>
@@ -89,7 +77,6 @@
   <UIRethemedFactions_You>Вы</UIRethemedFactions_You>
   <UIRethemedFactions_NoRelations>Не знает других фракций</UIRethemedFactions_NoRelations>
   <UIRethemedFactions_TrendNoGoodwill>У этой фракции нет репутации для отслеживания.</UIRethemedFactions_TrendNoGoodwill>
-
   <UIRethemedFactions_Details>Подробности</UIRethemedFactions_Details>
   <UIRethemedFactions_PickFaction>Выберите фракцию слева.</UIRethemedFactions_PickFaction>
   <UIRethemedFactions_InfoCard>Информация</UIRethemedFactions_InfoCard>
@@ -144,8 +131,6 @@
   <UIRethemedFactions_QuestOfferedTip>Предложено, но ещё не принято: {0}.</UIRethemedFactions_QuestOfferedTip>
   <UIRethemedFactions_QuestOngoingTip>Принято и выполняется.</UIRethemedFactions_QuestOngoingTip>
   <UIRethemedFactions_QuestOpenTip>Щёлкните, чтобы открыть его во вкладке «Задания».</UIRethemedFactions_QuestOpenTip>
-
-  <!-- Добавлено 2026-12-08 -->
   <UIRethemedFactions_Settings_Pulses>Пульсация на линиях графа</UIRethemedFactions_Settings_Pulses>
   <UIRethemedFactions_Settings_PulsesTip>По каждой линии бежит свет от центра к каждому пузырю. Если выключено, линии простые, цвета своего пузыря, и пульсирует только линия к пузырю под курсором.</UIRethemedFactions_Settings_PulsesTip>
   <UIRethemedFactions_Settings_PulsesListTip>Линии есть только у пузырей: выключите «Список вместо пузырей», чтобы это изменить.</UIRethemedFactions_Settings_PulsesListTip>

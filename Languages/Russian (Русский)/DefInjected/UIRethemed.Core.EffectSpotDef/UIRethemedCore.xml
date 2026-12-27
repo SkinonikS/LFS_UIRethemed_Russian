@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <UIRethemedResearch_Tabs.label>вкладки исследований</UIRethemedResearch_Tabs.label>
+  <UIRethemedResearch_Tabs.description>За исследованиями на вкладке исследований, на дереве и кольцах. Цель — defName из ResearchTabDef.</UIRethemedResearch_Tabs.description>
+</LanguageData>

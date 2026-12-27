@@ -2,34 +2,11 @@
 <LanguageData>
   <UIRethemedQuests_ModName>UI Rethemed - Задания</UIRethemedQuests_ModName>
   <UIRethemedQuests_OpenSettings>Настройки</UIRethemedQuests_OpenSettings>
-  <UIRethemedQuests_TabFailed>UI Rethemed - Задания: ошибка при отрисовке вкладки «Задания», поэтому до перезапуска игры показывается стандартная вкладка. Проблема: {0}</UIRethemedQuests_TabFailed>
-
   <UIRethemedQuests_Settings_Parts>Части</UIRethemedQuests_Settings_Parts>
   <UIRethemedQuests_Settings_QuestsTab>Вкладка «Задания»</UIRethemedQuests_Settings_QuestsTab>
   <UIRethemedQuests_Settings_QuestsTabTip>Заменяет вкладку «Задания» большим оформленным окном: все задания с этапом, фракциями, сложностью и временем с первого взгляда, сортировка и поиск, а подробности о выбранном задании — в аккуратных карточках. Снимите галочку, чтобы вернуть стандартную вкладку.</UIRethemedQuests_Settings_QuestsTabTip>
-  <UIRethemedQuests_Settings_FitWidth>По ширине экрана</UIRethemedQuests_Settings_FitWidth>
-  <UIRethemedQuests_Settings_FitWidthTip>Делает вкладку «Задания» шириной во весь экран, от левого края до правого. Снимите галочку, чтобы задать ширину вручную.</UIRethemedQuests_Settings_FitWidthTip>
-  <UIRethemedQuests_Settings_Width>Ширина окна: {0}</UIRethemedQuests_Settings_Width>
-  <UIRethemedQuests_Settings_WidthTip>Ширина вкладки «Задания» — от 80% до 200% обычной, но не шире экрана.</UIRethemedQuests_Settings_WidthTip>
-  <UIRethemedQuests_Settings_FitHeight>По высоте экрана</UIRethemedQuests_Settings_FitHeight>
-  <UIRethemedQuests_Settings_FitHeightTip>Делает вкладку «Задания» максимально высокой: она по-прежнему стоит на нижней панели, а её верх достигает верха экрана. Снимите галочку, чтобы задать высоту вручную.</UIRethemedQuests_Settings_FitHeightTip>
-  <UIRethemedQuests_Settings_Height>Высота окна: {0}</UIRethemedQuests_Settings_Height>
-  <UIRethemedQuests_Settings_HeightTip>Высота вкладки «Задания» — от 80% до 150% обычной. Она по-прежнему стоит на нижней панели и не выходит за верх экрана.</UIRethemedQuests_Settings_HeightTip>
-  <UIRethemedQuests_Settings_Columns>Ширина панелей</UIRethemedQuests_Settings_Columns>
-  <UIRethemedQuests_Settings_ColumnsTip>Как ширина окна делится между списком заданий и подробностями. В сумме всегда 100%.</UIRethemedQuests_Settings_ColumnsTip>
-  <UIRethemedQuests_Settings_ListShare>Список заданий: {0}</UIRethemedQuests_Settings_ListShare>
-  <UIRethemedQuests_Settings_ListShareTip>Доля списка заданий в ширине окна — от 20% до 80%. Подробности растягиваются или сжимаются, чтобы компенсировать разницу.</UIRethemedQuests_Settings_ListShareTip>
-  <UIRethemedQuests_Settings_DetailsShare>Подробности: {0}</UIRethemedQuests_Settings_DetailsShare>
-  <UIRethemedQuests_Settings_DetailsShareTip>Доля подробностей в ширине окна — от 20% до 80%. Список заданий растягивается или сжимается, чтобы компенсировать разницу.</UIRethemedQuests_Settings_DetailsShareTip>
-  <UIRethemedQuests_Settings_ResetColumns>Сбросить ширину панелей</UIRethemedQuests_Settings_ResetColumns>
   <UIRethemedQuests_Settings_RewardPrefs>Предпочтения наград</UIRethemedQuests_Settings_RewardPrefs>
   <UIRethemedQuests_Settings_RewardPrefsTip>Переоформляет окно предпочтений наград в том же стиле: по строке на фракцию, с переключателями репутации и почёта рядом, а щелчок по заголовку столбца переключает его для всех фракций. Снимите галочку, чтобы вернуть стандартное окно.</UIRethemedQuests_Settings_RewardPrefsTip>
-  <UIRethemedQuests_Settings_Style>Стиль</UIRethemedQuests_Settings_Style>
-  <UIRethemedQuests_Settings_Animations>Анимации</UIRethemedQuests_Settings_Animations>
-  <UIRethemedQuests_Settings_AnimationsTip>Подсветка при наведении плавно появляется и исчезает, а узоры из шестиугольников медленно плывут. Снимите галочку, чтобы всё было неподвижно.</UIRethemedQuests_Settings_AnimationsTip>
-  <UIRethemedQuests_Settings_SettingsGear>Шестерёнка настроек в заголовках</UIRethemedQuests_Settings_SettingsGear>
-  <UIRethemedQuests_Settings_SettingsGearTip>Показывать рядом с кнопкой закрытия шестерёнку, открывающую эти настройки.</UIRethemedQuests_Settings_SettingsGearTip>
-
   <UIRethemedQuests_Title>Задания</UIRethemedQuests_Title>
   <UIRethemedQuests_SearchHint>Поиск заданий, фракций, поселенцев...</UIRethemedQuests_SearchHint>
   <UIRethemedQuests_SearchFound>Найдено: {0}</UIRethemedQuests_SearchFound>
@@ -43,7 +20,6 @@
   <UIRethemedQuests_Sum_ExpiredTip>Предложения, истёкшие до того, как их кто-либо принял.</UIRethemedQuests_Sum_ExpiredTip>
   <UIRethemedQuests_NotListed>«{0}» сейчас нет ни в одном списке.</UIRethemedQuests_NotListed>
   <UIRethemedQuests_RewardPrefsTip>Выберите, какие виды наград должны предлагать задания.</UIRethemedQuests_RewardPrefsTip>
-
   <UIRethemedQuests_Stage_Offered>Предложено</UIRethemedQuests_Stage_Offered>
   <UIRethemedQuests_Stage_OfferedTip>Предложено и ждёт вашего согласия.</UIRethemedQuests_Stage_OfferedTip>
   <UIRethemedQuests_Stage_UnderWay>Выполняется</UIRethemedQuests_Stage_UnderWay>
@@ -67,7 +43,6 @@
   <UIRethemedQuests_Rating_2>Трудная</UIRethemedQuests_Rating_2>
   <UIRethemedQuests_Rating_3>Экстремальная</UIRethemedQuests_Rating_3>
   <UIRethemedQuests_Rating_4>Предельная</UIRethemedQuests_Rating_4>
-
   <UIRethemedQuests_QuestCount>Заданий: {0}</UIRethemedQuests_QuestCount>
   <UIRethemedQuests_ShownOf>Показано {0} из {1}</UIRethemedQuests_ShownOf>
   <UIRethemedQuests_ShowAllTip>Стандартное «Показать все» режима разработчика: показывает и скрытые задания.</UIRethemedQuests_ShowAllTip>
@@ -77,7 +52,7 @@
   <UIRethemedQuests_None_Historical>Завершённых заданий пока нет.</UIRethemedQuests_None_Historical>
   <UIRethemedQuests_SortTip>Щёлкните, чтобы сортировать по этому, ещё раз — в обратном порядке, и ещё раз — в обычном порядке.</UIRethemedQuests_SortTip>
   <UIRethemedQuests_Col_Quest>Задание</UIRethemedQuests_Col_Quest>
-  <UIRethemedQuests_Col_QuestTip>Задание, окрашенное по своему состоянию, а под названием — его ценность, кто его взял или чем оно закончилось.</UIRethemedQuests_Col_QuestTip>
+  <UIRethemedQuests_Col_QuestTip>Задание, окрашенное по своему состоянию, а под названием — его ценность, кто его взял или чем оно закончилось.\n\nПравый клик по заданию открывает его меню. Ctrl+клик или Alt+клик отклоняет его или возвращает.</UIRethemedQuests_Col_QuestTip>
   <UIRethemedQuests_Col_Factions>Фракции</UIRethemedQuests_Col_Factions>
   <UIRethemedQuests_Col_FactionsTip>Фракции, связанные с заданием.</UIRethemedQuests_Col_FactionsTip>
   <UIRethemedQuests_Col_Rating>Сложность</UIRethemedQuests_Col_Rating>
@@ -95,10 +70,8 @@
   <UIRethemedQuests_DeleteFinished_FoundTip>Удалить найденные поиском завершённые задания ({0}). Остальная история и отклонённые задания, которые ещё идут, останутся.\n\nShift+щелчок — без подтверждения.</UIRethemedQuests_DeleteFinished_FoundTip>
   <UIRethemedQuests_DeleteFinished_NoneTip>Здесь нет завершённых заданий для удаления. Отклонённые задания, которые ещё идут, можно только вернуть.</UIRethemedQuests_DeleteFinished_NoneTip>
   <UIRethemedQuests_DeleteFinished_Confirm>Удалить из истории завершённые задания ({0})? Вернуть их будет нельзя.</UIRethemedQuests_DeleteFinished_Confirm>
-
   <UIRethemedQuests_Details>Подробности</UIRethemedQuests_Details>
   <UIRethemedQuests_AcceptTip>Принять задание. Если для него нужен один из ваших поселенцев, вы выберете кого.</UIRethemedQuests_AcceptTip>
-  <UIRethemedQuests_Card_Timeline>Хронология</UIRethemedQuests_Card_Timeline>
   <UIRethemedQuests_OfferExpires>Предложение истекает через</UIRethemedQuests_OfferExpires>
   <UIRethemedQuests_Appeared>Появилось</UIRethemedQuests_Appeared>
   <UIRethemedQuests_Accepted>Принято</UIRethemedQuests_Accepted>
@@ -107,15 +80,12 @@
   <UIRethemedQuests_Card_Description>Описание</UIRethemedQuests_Card_Description>
   <UIRethemedQuests_Card_Reward>Награда</UIRethemedQuests_Card_Reward>
   <UIRethemedQuests_RewardOption>Вариант награды {0}</UIRethemedQuests_RewardOption>
-  <UIRethemedQuests_AcceptForThis>Принять за эту награду</UIRethemedQuests_AcceptForThis>
   <UIRethemedQuests_Card_Where>Где</UIRethemedQuests_Card_Where>
   <UIRethemedQuests_Jump>Перейти</UIRethemedQuests_Jump>
   <UIRethemedQuests_SelectTip>Щёлкните, чтобы выделить их всех на карте.</UIRethemedQuests_SelectTip>
   <UIRethemedQuests_Card_Factions>Фракции</UIRethemedQuests_Card_Factions>
-  <UIRethemedQuests_FactionTip>Щёлкните для информационной карточки фракции.</UIRethemedQuests_FactionTip>
   <UIRethemedQuests_Card_Links>Связанное</UIRethemedQuests_Card_Links>
   <UIRethemedQuests_OpenQuestTip>Щёлкните, чтобы открыть это задание.</UIRethemedQuests_OpenQuestTip>
-
   <UIRethemedQuests_Rewards_Factions>Фракции</UIRethemedQuests_Rewards_Factions>
   <UIRethemedQuests_Rewards_Count>Фракций: {0}</UIRethemedQuests_Rewards_Count>
   <UIRethemedQuests_Rewards_Col_Faction>Фракция</UIRethemedQuests_Rewards_Col_Faction>
@@ -128,8 +98,6 @@
   <UIRethemedQuests_Rewards_NoneTip>Щёлкните, чтобы не хотеть это ни от одной фракции.</UIRethemedQuests_Rewards_NoneTip>
   <UIRethemedQuests_Rewards_Wanted>Нужно</UIRethemedQuests_Rewards_Wanted>
   <UIRethemedQuests_Rewards_NotWanted>Не нужно</UIRethemedQuests_Rewards_NotWanted>
-
-  <!-- Добавлено 2026-12-08 -->
   <UIRethemedQuests_TabPart>Вкладка «Задания»</UIRethemedQuests_TabPart>
   <UIRethemedQuests_RewardPrefsPart>Окно предпочтений наград</UIRethemedQuests_RewardPrefsPart>
   <UIRethemedQuests_OpenSettingsTip>Задать размер вкладки «Задания» и её панелей, а также выбрать, какие части оформлять.</UIRethemedQuests_OpenSettingsTip>
@@ -144,4 +112,26 @@
   <UIRethemedQuests_Settings_DetailsName>подробности</UIRethemedQuests_Settings_DetailsName>
   <UIRethemedQuests_RewardValueTip>Сколько стоит всё в этой награде, в серебре.</UIRethemedQuests_RewardValueTip>
   <UIRethemedQuests_RewardJoins>Присоединится</UIRethemedQuests_RewardJoins>
+  <UIRethemedQuests_Settings_List>Список заданий</UIRethemedQuests_Settings_List>
+  <UIRethemedQuests_Settings_ListJumps>Двойной клик — переход</UIRethemedQuests_Settings_ListJumps>
+  <UIRethemedQuests_Settings_ListPicks>Двойной клик выключен</UIRethemedQuests_Settings_ListPicks>
+  <UIRethemedQuests_Settings_DoubleClick>Переход двойным кликом</UIRethemedQuests_Settings_DoubleClick>
+  <UIRethemedQuests_Settings_DoubleClickTip>Двойной клик по заданию в списке переносит к его месту и закрывает вкладку.</UIRethemedQuests_Settings_DoubleClickTip>
+  <UIRethemedQuests_Col_Left>Осталось</UIRethemedQuests_Col_Left>
+  <UIRethemedQuests_Col_LeftTip>Сколько осталось до срока.</UIRethemedQuests_Col_LeftTip>
+  <UIRethemedQuests_Col_Taken>Принято</UIRethemedQuests_Col_Taken>
+  <UIRethemedQuests_Col_TakenTip>Как давно вы его приняли.</UIRethemedQuests_Col_TakenTip>
+  <UIRethemedQuests_Menu_JumpTo>Перейти к</UIRethemedQuests_Menu_JumpTo>
+  <UIRethemedQuests_Menu_Nowhere>Некуда переходить</UIRethemedQuests_Menu_Nowhere>
+  <UIRethemedQuests_Menu_Quest>Задание</UIRethemedQuests_Menu_Quest>
+  <UIRethemedQuests_Menu_Dismiss>Отклонить</UIRethemedQuests_Menu_Dismiss>
+  <UIRethemedQuests_Menu_BringBack>Вернуть</UIRethemedQuests_Menu_BringBack>
+  <UIRethemedQuests_Menu_Delete>Удалить</UIRethemedQuests_Menu_Delete>
+  <UIRethemedQuests_Menu_DeleteConfirm>Удалить «{0}» из истории? Вернуть его будет нельзя.</UIRethemedQuests_Menu_DeleteConfirm>
+  <UIRethemedQuests_NowhereToJump>«{0}»: переходить некуда.</UIRethemedQuests_NowhereToJump>
+  <UIRethemedQuests_CantDismissFinished>Задание «{0}» закончено, поэтому его нельзя отклонить. Щёлкните ПКМ, чтобы удалить его.</UIRethemedQuests_CantDismissFinished>
+  <UIRethemedQuests_RewardLostRelic>Утраченная реликвия</UIRethemedQuests_RewardLostRelic>
+  <UIRethemedQuests_RewardLostRelicTip>Реликвии, к которой это вело, больше нет в вашей идеолигии.</UIRethemedQuests_RewardLostRelicTip>
+  <UIRethemedQuests_RewardUnreadable>Неизвестная награда</UIRethemedQuests_RewardUnreadable>
+  <UIRethemedQuests_RewardUnreadableTip>Эту награду не удалось прочитать. Причина — в логе.</UIRethemedQuests_RewardUnreadableTip>
 </LanguageData>

@@ -198,4 +198,10 @@
   <Pollution.description>Насколько загрязнена клетка. Показывается, только если загрязнение есть.</Pollution.description>
   <Distance.label>расстояние</Distance.label>
   <Distance.description>Сколько клеток до вашей ближайшей колонии.</Distance.description>
+  <PawnApparelPolicy.label>политика одежды</PawnApparelPolicy.label>
+  <PawnApparelPolicy.description>Что человеку можно носить, как задано во вкладке «Назначения». Нажмите, чтобы выбрать другую.</PawnApparelPolicy.description>
+  <PawnDrugPolicy.label>политика веществ</PawnDrugPolicy.label>
+  <PawnDrugPolicy.description>Какие вещества человеку можно принимать, как задано во вкладке «Назначения». Нажмите, чтобы выбрать другую.</PawnDrugPolicy.description>
+  <PawnFoodPolicy.label>политика питания</PawnFoodPolicy.label>
+  <PawnFoodPolicy.description>Что человеку можно есть, как задано во вкладке «Назначения». Нажмите, чтобы выбрать другую.</PawnFoodPolicy.description>
 </LanguageData>

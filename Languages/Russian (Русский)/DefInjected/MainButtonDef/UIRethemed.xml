@@ -6,4 +6,6 @@
   <UIRethemedNotifications_Calendar.description>Посмотреть, что впереди: дни рождения, ритуалы, а также окончания заданий, событий и прочего.</UIRethemedNotifications_Calendar.description>
   <UIRethemedRelationships_Relationships.label>отношения</UIRethemedRelationships_Relationships.label>
   <UIRethemedRelationships_Relationships.description>Семейное древо, партнёры, друзья и соперники поселенца сетью вокруг него.</UIRethemedRelationships_Relationships.description>
+  <UIRethemedPlants_Harvests.label>урожай</UIRethemedPlants_Harvests.label>
+  <UIRethemedPlants_Harvests.description>Все ваши посевы с одного взгляда: когда созреет каждый, кого они кормят и какие в опасности.</UIRethemedPlants_Harvests.description>
 </LanguageData>

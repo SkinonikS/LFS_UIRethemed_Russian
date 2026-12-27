@@ -620,4 +620,20 @@
   <UIRethemedAssign_DyeRemove>Убрать краситель</UIRethemedAssign_DyeRemove>
   <UIRethemedAssign_DyeRemoveTip>Убирает краситель с этого слота.</UIRethemedAssign_DyeRemoveTip>
   <UIRethemedAssign_DyeRemoveNothing>У этого слота нет красителя.</UIRethemedAssign_DyeRemoveNothing>
+
+  <UIRethemedAssign_PresetTip>Сохраняет то, что сейчас у каждого, в текущий набор. Затем загружает выбранный.</UIRethemedAssign_PresetTip>
+  <UIRethemedAssign_PresetManage>Управление наборами</UIRethemedAssign_PresetManage>
+  <UIRethemedAssign_PresetManageTip>Открывает окно, где их можно добавлять, переименовывать и удалять.</UIRethemedAssign_PresetManageTip>
+  <UIRethemedAssign_PresetCopy>Копировать набор</UIRethemedAssign_PresetCopy>
+  <UIRethemedAssign_PresetCopyTip>Копирует текущий набор.</UIRethemedAssign_PresetCopyTip>
+  <UIRethemedAssign_PresetPaste>Вставить набор</UIRethemedAssign_PresetPaste>
+  <UIRethemedAssign_PresetPasteTip>Вставляет скопированный набор поверх текущего.</UIRethemedAssign_PresetPasteTip>
+  <UIRethemedAssign_PresetPasteNoneTip>Пока ничего не скопировано.</UIRethemedAssign_PresetPasteNoneTip>
+  <UIRethemedAssign_Help_Presets>Наборы</UIRethemedAssign_Help_Presets>
+  <UIRethemedAssign_Help_PresetPick>Клик по набору</UIRethemedAssign_Help_PresetPick>
+  <UIRethemedAssign_Help_PresetPickDoes>Сохраняет то, что сейчас у каждого, в текущий набор. Затем загружает выбранный.</UIRethemedAssign_Help_PresetPickDoes>
+  <UIRethemedAssign_Help_PresetManage>Шестерёнка</UIRethemedAssign_Help_PresetManage>
+  <UIRethemedAssign_Help_PresetManageDoes>Открывает окно, где наборы можно добавлять, переименовывать и удалять.</UIRethemedAssign_Help_PresetManageDoes>
+  <UIRethemedAssign_Help_PresetCopy>Копирование и вставка</UIRethemedAssign_Help_PresetCopy>
+  <UIRethemedAssign_Help_PresetCopyDoes>«Копировать» берёт текущий набор. «Вставить» помещает его поверх текущего.</UIRethemedAssign_Help_PresetCopyDoes>
 </LanguageData>

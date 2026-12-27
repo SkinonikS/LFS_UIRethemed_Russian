@@ -351,4 +351,21 @@
   <UIRethemedSchedule_Settings_ResetSizeTip>Вернуть окну обычные ширину и высоту.</UIRethemedSchedule_Settings_ResetSizeTip>
   <UIRethemedSchedule_Settings_ResetSizeNothing>Окно уже обычного размера.</UIRethemedSchedule_Settings_ResetSizeNothing>
   <UIRethemedSchedule_Settings_ResetSizeConfirm>Вернуть вкладке «Расписание» обычные ширину и высоту? Заданные вами размеры будут потеряны.</UIRethemedSchedule_Settings_ResetSizeConfirm>
+
+  <UIRethemedSchedule_PresetTip>Сохраняет то, что сейчас у каждого, в текущий набор. Затем загружает выбранный.</UIRethemedSchedule_PresetTip>
+  <UIRethemedSchedule_PresetManage>Управление наборами</UIRethemedSchedule_PresetManage>
+  <UIRethemedSchedule_PresetManageTip>Открывает окно, где их можно добавлять, переименовывать и удалять.</UIRethemedSchedule_PresetManageTip>
+  <UIRethemedSchedule_PresetCopy>Копировать набор</UIRethemedSchedule_PresetCopy>
+  <UIRethemedSchedule_PresetCopyTip>Копирует текущий набор.</UIRethemedSchedule_PresetCopyTip>
+  <UIRethemedSchedule_PresetPaste>Вставить набор</UIRethemedSchedule_PresetPaste>
+  <UIRethemedSchedule_PresetPasteTip>Вставляет скопированный набор поверх текущего.</UIRethemedSchedule_PresetPasteTip>
+  <UIRethemedSchedule_PresetPasteNoneTip>Пока ничего не скопировано.</UIRethemedSchedule_PresetPasteNoneTip>
+  <UIRethemedSchedule_Help_Presets>Наборы</UIRethemedSchedule_Help_Presets>
+  <UIRethemedSchedule_Help_PresetPick>Клик по набору</UIRethemedSchedule_Help_PresetPick>
+  <UIRethemedSchedule_Help_PresetPickDoes>Сохраняет то, что сейчас у каждого, в текущий набор. Затем загружает выбранный.</UIRethemedSchedule_Help_PresetPickDoes>
+  <UIRethemedSchedule_Help_PresetManage>Шестерёнка</UIRethemedSchedule_Help_PresetManage>
+  <UIRethemedSchedule_Help_PresetManageDoes>Открывает окно, где наборы можно добавлять, переименовывать и удалять.</UIRethemedSchedule_Help_PresetManageDoes>
+  <UIRethemedSchedule_Help_PresetCopy>Копирование и вставка</UIRethemedSchedule_Help_PresetCopy>
+  <UIRethemedSchedule_Help_PresetCopyDoes>«Копировать» берёт текущий набор. «Вставить» помещает его поверх текущего.</UIRethemedSchedule_Help_PresetCopyDoes>
+  <UIRethemedSchedule_GroupUnfoldedTip>Нажмите, чтобы свернуть группу.</UIRethemedSchedule_GroupUnfoldedTip>
 </LanguageData>

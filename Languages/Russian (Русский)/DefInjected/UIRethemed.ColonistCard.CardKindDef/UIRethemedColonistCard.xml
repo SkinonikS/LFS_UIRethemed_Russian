@@ -50,4 +50,10 @@
   <WorldObject.description>Любое другое место на карте мира: караваны, лагеря, места заданий.</WorldObject.description>
   <WorldTile.label>клетка мира</WorldTile.label>
   <WorldTile.description>Клетка на карте мира, на которой ничего не выбрано.</WorldTile.description>
+  <Crop.layout.3.title>Выход</Crop.layout.3.title>
+  <RangedWeapon.layout.2.title>Бой</RangedWeapon.layout.2.title>
+  <MeleeWeapon.layout.2.title>Бой</MeleeWeapon.layout.2.title>
+  <Apparel.layout.2.title>Защита</Apparel.layout.2.title>
+  <Turret.layout.2.title>Орудие</Turret.layout.2.title>
+  <Workbench.layout.3.title>Работа</Workbench.layout.3.title>
 </LanguageData>

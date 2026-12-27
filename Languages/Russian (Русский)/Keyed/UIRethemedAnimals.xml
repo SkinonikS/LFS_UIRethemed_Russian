@@ -2,10 +2,6 @@
 <LanguageData>
   <UIRethemedAnimals_ModName>UI Rethemed - Питомцы</UIRethemedAnimals_ModName>
   <UIRethemedAnimals_Title>Питомцы</UIRethemedAnimals_Title>
-
-  <UIRethemedAnimals_TabFailed>В оформленной вкладке «Питомцы» произошла ошибка, поэтому до перезапуска используется стандартная: {0}</UIRethemedAnimals_TabFailed>
-  <UIRethemedAnimals_PartFailed>В оформленном окне произошла ошибка, поэтому до перезапуска используется стандартное: {0}</UIRethemedAnimals_PartFailed>
-
   <UIRethemedAnimals_OpenSettings>Настройки</UIRethemedAnimals_OpenSettings>
   <UIRethemedAnimals_Search>Поиск</UIRethemedAnimals_Search>
   <UIRethemedAnimals_SearchHint>Поиск животных...</UIRethemedAnimals_SearchHint>
@@ -22,7 +18,6 @@
   <UIRethemedAnimals_Stat_ValueTip>Общая стоимость всех животных на этой карте, в серебре.</UIRethemedAnimals_Stat_ValueTip>
   <UIRethemedAnimals_Stat_ToGo>На забой</UIRethemedAnimals_Stat_ToGo>
   <UIRethemedAnimals_Stat_ToGoTip>Отмечено на забой: {0}, сверх лимита автозабоя: {1}.</UIRethemedAnimals_Stat_ToGoTip>
-
   <UIRethemedAnimals_Filters>Фильтры</UIRethemedAnimals_Filters>
   <UIRethemedAnimals_Reset>Сбросить фильтры</UIRethemedAnimals_Reset>
   <UIRethemedAnimals_ResetTip>Снова показать всех животных.</UIRethemedAnimals_ResetTip>
@@ -62,7 +57,6 @@
   <UIRethemedAnimals_Mark_UnmarkedTip>Ни для чего не отмечено и в пределах всех лимитов автозабоя.</UIRethemedAnimals_Mark_UnmarkedTip>
   <UIRethemedAnimals_AutoSlaughterTip>Задайте, сколько животных каждого вида держать. Всех сверх лимита забивают.</UIRethemedAnimals_AutoSlaughterTip>
   <UIRethemedAnimals_ManageAreasTip>Создавайте, переименовывайте, перекрашивайте и удаляйте зоны, в которых можно держать животных.</UIRethemedAnimals_ManageAreasTip>
-
   <UIRethemedAnimals_Animals>Животные</UIRethemedAnimals_Animals>
   <UIRethemedAnimals_AnimalCount>Животных: {0}</UIRethemedAnimals_AnimalCount>
   <UIRethemedAnimals_OneAnimal>1 животное</UIRethemedAnimals_OneAnimal>
@@ -71,28 +65,21 @@
   <UIRethemedAnimals_NoneShown>Нет животных, подходящих под эти фильтры.</UIRethemedAnimals_NoneShown>
   <UIRethemedAnimals_Name>Имя</UIRethemedAnimals_Name>
   <UIRethemedAnimals_SortTip>Щёлкните, чтобы сортировать по этому столбцу, ещё раз — в обратном порядке, и ещё раз — вернуть обычный порядок.</UIRethemedAnimals_SortTip>
-  <UIRethemedAnimals_RowTip>Щёлкните, чтобы выбрать. Ctrl+щелчок добавляет к выбранному, Shift+щелчок — диапазон животных.
-
-Двойной щелчок — перейти к нему на карте. ПКМ — другие действия.</UIRethemedAnimals_RowTip>
+  <UIRethemedAnimals_RowTip>Щёлкните, чтобы выбрать только его: Ctrl добавляет или убирает одного, Shift — диапазон. Протяните по другим, чтобы выбрать и их. Двойной щелчок — перейти к нему, правый — другие действия.</UIRethemedAnimals_RowTip>
   <UIRethemedAnimals_AreaTip>Щёлкните, чтобы выбрать, где держать это животное.</UIRethemedAnimals_AreaTip>
   <UIRethemedAnimals_NextToGo>Следующий на забой</UIRethemedAnimals_NextToGo>
   <UIRethemedAnimals_GroupRowTip>Щёлкните, чтобы свернуть или развернуть эту группу.</UIRethemedAnimals_GroupRowTip>
   <UIRethemedAnimals_NameKind>{0}, {1}</UIRethemedAnimals_NameKind>
   <UIRethemedAnimals_GroupAverageTip>Среднее по животным этой группы ({0}).</UIRethemedAnimals_GroupAverageTip>
   <UIRethemedAnimals_PickGroup>Выбрать всех</UIRethemedAnimals_PickGroup>
-  <UIRethemedAnimals_PickGroupTip>Выбрать всех в этой группе, чтобы кнопки под списком действовали на них. Щёлкните ещё раз, чтобы снять выбор.</UIRethemedAnimals_PickGroupTip>
+  <UIRethemedAnimals_PickGroupTip>Выбрать всех животных этой группы, чтобы менять их вместе. Щёлкните ещё раз, чтобы снять выбор.</UIRethemedAnimals_PickGroupTip>
   <UIRethemedAnimals_GroupBy>Группировать по</UIRethemedAnimals_GroupBy>
   <UIRethemedAnimals_GroupByTip>Выберите, по чему группировать список.</UIRethemedAnimals_GroupByTip>
   <UIRethemedAnimals_SortMenu>Сортировка и группировка</UIRethemedAnimals_SortMenu>
   <UIRethemedAnimals_SortButtonTip>Сортировка: {0}, {1}. Группировка: {2}.</UIRethemedAnimals_SortButtonTip>
-  <UIRethemedAnimals_SortBy>Сортировать по</UIRethemedAnimals_SortBy>
   <UIRethemedAnimals_SortDefault>По умолчанию</UIRethemedAnimals_SortDefault>
-  <UIRethemedAnimals_SortAgainTip>Щёлкните, чтобы сортировать по этому, и ещё раз — перевернуть.</UIRethemedAnimals_SortAgainTip>
-  <UIRethemedAnimals_Order>Порядок</UIRethemedAnimals_Order>
   <UIRethemedAnimals_Ascending>По возрастанию</UIRethemedAnimals_Ascending>
-  <UIRethemedAnimals_AscendingTip>Сначала наименьшие.</UIRethemedAnimals_AscendingTip>
   <UIRethemedAnimals_Descending>По убыванию</UIRethemedAnimals_Descending>
-  <UIRethemedAnimals_DescendingTip>Сначала наибольшие.</UIRethemedAnimals_DescendingTip>
   <UIRethemedAnimals_FollowDrafted>Следовать в призыве</UIRethemedAnimals_FollowDrafted>
   <UIRethemedAnimals_FollowFieldwork>Следовать на полевых работах</UIRethemedAnimals_FollowFieldwork>
   <UIRethemedAnimals_RandomizeTip>Выбрать новое случайное имя.</UIRethemedAnimals_RandomizeTip>
@@ -109,11 +96,9 @@
   <UIRethemedAnimals_Col_Product>Продукция</UIRethemedAnimals_Col_Product>
   <UIRethemedAnimals_Col_ProductTip>Насколько близка к готовности шерсть или молоко, или следующее яйцо.</UIRethemedAnimals_Col_ProductTip>
   <UIRethemedAnimals_Col_Training>Дрессировка</UIRethemedAnimals_Col_Training>
-  <UIRethemedAnimals_Col_TrainingTip>Чему каждое животное уже обучено (ярко) и чему ещё учится (тускло). Настраивается в подробностях.</UIRethemedAnimals_Col_TrainingTip>
+  <UIRethemedAnimals_Col_TrainingTip>Галочка для каждого навыка, которому можно обучить животное: подсвечена, пока его обучают, с прогрессом вдоль нижнего края, и яркая, когда навык освоен. Щёлкните, чтобы включить или выключить, либо зажмите и ведите вниз по столбцу, чтобы задать всем животным на пути.</UIRethemedAnimals_Col_TrainingTip>
   <UIRethemedAnimals_Col_Orders>Приказы</UIRethemedAnimals_Col_Orders>
-  <UIRethemedAnimals_Col_OrdersTip>Что назначено каждому животному, например следовать за хозяином или идти на забой. Настраивается в подробностях.</UIRethemedAnimals_Col_OrdersTip>
-  <UIRethemedAnimals_Learned>Обучено: {0}</UIRethemedAnimals_Learned>
-  <UIRethemedAnimals_Learning>Учится: {0}</UIRethemedAnimals_Learning>
+  <UIRethemedAnimals_Col_OrdersTip>Галочка для каждого приказа, например следовать за хозяином, забой или отпустить: подсвечена, пока приказ включён. Щёлкните, чтобы включить или выключить, либо зажмите и ведите вниз по столбцу, чтобы задать всем животным на пути.</UIRethemedAnimals_Col_OrdersTip>
   <UIRethemedAnimals_TrainSteps>Пройдено этапов: {0} из {1}.</UIRethemedAnimals_TrainSteps>
   <UIRethemedAnimals_ConfirmOrder>{0}: животных — {1}. Вы уверены?</UIRethemedAnimals_ConfirmOrder>
   <UIRethemedAnimals_Locate>Показать на карте</UIRethemedAnimals_Locate>
@@ -122,16 +107,7 @@
   <UIRethemedAnimals_LocateTip>Закрыть эту вкладку и перейти к этому животному на карте.</UIRethemedAnimals_LocateTip>
   <UIRethemedAnimals_InfoCardTip>Открыть игровую информационную карточку этого животного.</UIRethemedAnimals_InfoCardTip>
   <UIRethemedAnimals_RenameTip>Дать этому животному новое имя.</UIRethemedAnimals_RenameTip>
-
-  <UIRethemedAnimals_ActOnOne>Изменить: {0}</UIRethemedAnimals_ActOnOne>
-  <UIRethemedAnimals_ActOnPicked>Изменить выбранных ({0})</UIRethemedAnimals_ActOnPicked>
-  <UIRethemedAnimals_ActOnShown>Изменить всех показанных ({0})</UIRethemedAnimals_ActOnShown>
-  <UIRethemedAnimals_ActOnAll>Изменить всех животных ({0})</UIRethemedAnimals_ActOnAll>
-  <UIRethemedAnimals_BulkTip>Кнопки здесь меняют всех этих животных сразу. Выберите животных в списке или отфильтруйте его, чтобы определить, каких именно.</UIRethemedAnimals_BulkTip>
-  <UIRethemedAnimals_BulkNoneTip>Животные не показаны, поэтому менять нечего.</UIRethemedAnimals_BulkNoneTip>
-  <UIRethemedAnimals_MenuFor>{0} для {1}</UIRethemedAnimals_MenuFor>
   <UIRethemedAnimals_MenuAnimals>животных: {0}</UIRethemedAnimals_MenuAnimals>
-  <UIRethemedAnimals_ChoiceSearchHint>Поиск...</UIRethemedAnimals_ChoiceSearchHint>
   <UIRethemedAnimals_ClearPicked>Снять выбор</UIRethemedAnimals_ClearPicked>
   <UIRethemedAnimals_ClearPickedTip>Снова действовать на всех показанных животных.</UIRethemedAnimals_ClearPickedTip>
   <UIRethemedAnimals_Bulk_Area>Зона</UIRethemedAnimals_Bulk_Area>
@@ -153,9 +129,7 @@
   <UIRethemedAnimals_MasterSome>Может управиться с {0} из этих {1} животных. Остальные останутся как есть.</UIRethemedAnimals_MasterSome>
   <UIRethemedAnimals_NoOrder>Ни одному из этих животных это нельзя назначить.</UIRethemedAnimals_NoOrder>
   <UIRethemedAnimals_CantBeMaster>Этот поселенец не может управиться ни с одним из этих животных.</UIRethemedAnimals_CantBeMaster>
-  <UIRethemedAnimals_NoAreaAnimals>Ни одно из этих животных нельзя ограничить зоной.</UIRethemedAnimals_NoAreaAnimals>
   <UIRethemedAnimals_NoTrainedAnimals>Ни одно из этих животных не обучено послушанию.</UIRethemedAnimals_NoTrainedAnimals>
-
   <UIRethemedAnimals_Details>Подробности</UIRethemedAnimals_Details>
   <UIRethemedAnimals_PickAnimal>Выберите животное, чтобы узнать больше.</UIRethemedAnimals_PickAnimal>
   <UIRethemedAnimals_KindAge>{0}, {1}</UIRethemedAnimals_KindAge>
@@ -172,7 +146,6 @@
   <UIRethemedAnimals_Stat_NutritionOneTip>Сколько питательности это животное съедает за день при текущем темпе голода.</UIRethemedAnimals_Stat_NutritionOneTip>
   <UIRethemedAnimals_Stat_ValueOne>Рыночная стоимость</UIRethemedAnimals_Stat_ValueOne>
   <UIRethemedAnimals_Stat_ValueOneTip>Сколько стоит это животное.</UIRethemedAnimals_Stat_ValueOneTip>
-
   <UIRethemedAnimals_SlaughterSearchHint>Поиск среди всех животных...</UIRethemedAnimals_SlaughterSearchHint>
   <UIRethemedAnimals_Going>На забой</UIRethemedAnimals_Going>
   <UIRethemedAnimals_GoingTip>Сколько сверх лимита — их забьют, когда освободится дрессировщик.</UIRethemedAnimals_GoingTip>
@@ -185,54 +158,22 @@
   <UIRethemedAnimals_ClearLimitsTip>Убрать все лимиты на этой карте.</UIRethemedAnimals_ClearLimitsTip>
   <UIRethemedAnimals_ClearLimitsConfirm>Убрать все лимиты автозабоя на этой карте?</UIRethemedAnimals_ClearLimitsConfirm>
   <UIRethemedAnimals_NoLimitsTip>На этой карте лимиты не заданы.</UIRethemedAnimals_NoLimitsTip>
-
-  <UIRethemedAnimals_NoAreas>Зон пока нет. Создайте зону кнопкой «Новая зона».</UIRethemedAnimals_NoAreas>
-  <UIRethemedAnimals_NewAreaTip>Добавить пустую зону, готовую к рисованию на карте.</UIRethemedAnimals_NewAreaTip>
-  <UIRethemedAnimals_AreaColour>Сменить цвет</UIRethemedAnimals_AreaColour>
-  <UIRethemedAnimals_AreaColourTip>Выберите цвет, которым отображается эта зона.</UIRethemedAnimals_AreaColourTip>
-  <UIRethemedAnimals_AreaExpandTip>Нарисовать больше этой зоны на карте.</UIRethemedAnimals_AreaExpandTip>
-  <UIRethemedAnimals_AreaShrinkTip>Стереть части этой зоны на карте.</UIRethemedAnimals_AreaShrinkTip>
-  <UIRethemedAnimals_AreaInvertTip>Поменять местами то, что внутри зоны, и то, что вне её, по всей карте.</UIRethemedAnimals_AreaInvertTip>
-  <UIRethemedAnimals_AreaRenameTip>Дать этой зоне новое название.</UIRethemedAnimals_AreaRenameTip>
-  <UIRethemedAnimals_AreaCopyTip>Создать новую зону на тех же клетках.</UIRethemedAnimals_AreaCopyTip>
-  <UIRethemedAnimals_AreaDeleteTip>Удалить эту зону. Поселенцы и животные, ограниченные ею, станут неограниченными.</UIRethemedAnimals_AreaDeleteTip>
-
   <UIRethemedAnimals_Settings_Parts>Что оформлять</UIRethemedAnimals_Settings_Parts>
   <UIRethemedAnimals_Settings_AnimalsTab>Вкладка «Питомцы»</UIRethemedAnimals_Settings_AnimalsTab>
   <UIRethemedAnimals_Settings_AnimalsTabTip>Показывать оформленную вкладку «Питомцы» вместо игровой.</UIRethemedAnimals_Settings_AnimalsTabTip>
   <UIRethemedAnimals_Settings_Replaced>{0} использует собственное окно животных, поэтому оформленная вкладка ему не мешает.</UIRethemedAnimals_Settings_Replaced>
   <UIRethemedAnimals_Settings_ThemedWindows>Оформленные окна</UIRethemedAnimals_Settings_ThemedWindows>
-  <UIRethemedAnimals_Settings_ThemedWindowsTip>Показывать окна управления зонами, автозабоя и переименования в стиле темы. Если мод меняет одно из них, остаётся игровое окно.</UIRethemedAnimals_Settings_ThemedWindowsTip>
-  <UIRethemedAnimals_Settings_Width>Ширина окна: {0}</UIRethemedAnimals_Settings_Width>
-  <UIRethemedAnimals_Settings_WidthTip>Ширина вкладки. Она никогда не шире экрана.</UIRethemedAnimals_Settings_WidthTip>
-  <UIRethemedAnimals_Settings_Height>Высота окна: {0}</UIRethemedAnimals_Settings_Height>
-  <UIRethemedAnimals_Settings_HeightTip>Высота вкладки. Она никогда не выше экрана.</UIRethemedAnimals_Settings_HeightTip>
+  <UIRethemedAnimals_Settings_ThemedWindowsTip>Показывать окна управления зонами, автозабоя и переименования в стиле темы. Выключите, чтобы видеть игровые окна со всем, что добавляют в них другие моды.</UIRethemedAnimals_Settings_ThemedWindowsTip>
   <UIRethemedAnimals_Settings_Filters>Фильтры</UIRethemedAnimals_Settings_Filters>
-  <UIRethemedAnimals_Settings_FiltersTip>Показывать фильтры слева. Они скрываются сами, если окно слишком узкое.</UIRethemedAnimals_Settings_FiltersTip>
+  <UIRethemedAnimals_Settings_FiltersTip>Показывать фильтры слева. Стрелка на их заголовке сворачивает их в полоску, а если окно слишком узкое, они скрываются сами.</UIRethemedAnimals_Settings_FiltersTip>
   <UIRethemedAnimals_Settings_Details>Подробности</UIRethemedAnimals_Settings_Details>
-  <UIRethemedAnimals_Settings_DetailsTip>Показывать подробности о выбранном животном справа. Они скрываются сами, если окно слишком узкое.</UIRethemedAnimals_Settings_DetailsTip>
-  <UIRethemedAnimals_Settings_Style>Стиль</UIRethemedAnimals_Settings_Style>
-  <UIRethemedAnimals_Settings_Animations>Анимации</UIRethemedAnimals_Settings_Animations>
-  <UIRethemedAnimals_Settings_AnimationsTip>Плавная подсветка при наведении, плывущие соты и линия по заголовку при открытии вкладки.</UIRethemedAnimals_Settings_AnimationsTip>
-  <UIRethemedAnimals_Settings_SettingsGear>Шестерёнка настроек в заголовках</UIRethemedAnimals_Settings_SettingsGear>
-  <UIRethemedAnimals_Settings_SettingsGearTip>Показывать рядом с кнопкой закрытия шестерёнку, открывающую эти настройки.</UIRethemedAnimals_Settings_SettingsGearTip>
-
+  <UIRethemedAnimals_Settings_DetailsTip>Показывать подробности о выбранном животном справа. Стрелка на их заголовке сворачивает их в полоску, а если окно слишком узкое, они скрываются сами.</UIRethemedAnimals_Settings_DetailsTip>
   <UIRethemedAnimals_Columns>Столбцы</UIRethemedAnimals_Columns>
   <UIRethemedAnimals_ColumnsHint>Все столбцы таблицы по порядку, включая добавленные модами. Перетащите их в нужном порядке или скройте ненужные. «Продукция» скрывается сама, пока ни одно животное здесь ничего не производит.</UIRethemedAnimals_ColumnsHint>
   <UIRethemedAnimals_ResetColumns>Сбросить столбцы</UIRethemedAnimals_ResetColumns>
   <UIRethemedAnimals_ResetColumnsTip>Вернуть все столбцы на их игровые места и показать все.</UIRethemedAnimals_ResetColumnsTip>
   <UIRethemedAnimals_ResetColumnsConfirm>Вернуть все столбцы на их игровые места и показать все?</UIRethemedAnimals_ResetColumnsConfirm>
   <UIRethemedAnimals_Show>Показать</UIRethemedAnimals_Show>
-  <UIRethemedAnimals_Hide>Скрыть</UIRethemedAnimals_Hide>
-  <UIRethemedAnimals_HideTip>Убрать этот столбец из таблицы.</UIRethemedAnimals_HideTip>
-  <UIRethemedAnimals_Drag>Перетащить</UIRethemedAnimals_Drag>
-  <UIRethemedAnimals_DragTip>Зажмите и тяните эту строку вверх или вниз по списку. Отпустите вне списка, чтобы оставить на месте.</UIRethemedAnimals_DragTip>
-  <UIRethemedAnimals_MoveUp>Выше</UIRethemedAnimals_MoveUp>
-  <UIRethemedAnimals_MoveUpTip>Ctrl+щелчок — в начало списка.</UIRethemedAnimals_MoveUpTip>
-  <UIRethemedAnimals_MoveDown>Ниже</UIRethemedAnimals_MoveDown>
-  <UIRethemedAnimals_MoveDownTip>Ctrl+щелчок — в конец списка.</UIRethemedAnimals_MoveDownTip>
-
-  <!-- Добавлено 2026-12-08 -->
   <UIRethemedAnimals_TabPart>Вкладка «Питомцы»</UIRethemedAnimals_TabPart>
   <UIRethemedAnimals_TabName>Вкладка «Питомцы»</UIRethemedAnimals_TabName>
   <UIRethemedAnimals_WindowsPart>Оформленные окна вкладки «Питомцы»</UIRethemedAnimals_WindowsPart>
@@ -431,7 +372,7 @@
   <UIRethemedAnimals_Help_GroupCheck>Галочка в конце названия</UIRethemedAnimals_Help_GroupCheck>
   <UIRethemedAnimals_Help_GroupCheckDoes>Выбирает всех животных группы или снимает выбор, если выбраны все.</UIRethemedAnimals_Help_GroupCheckDoes>
   <UIRethemedAnimals_Help_GroupControls>Галочки и кнопки на группе</UIRethemedAnimals_Help_GroupControls>
-  <UIRethemedAnimals_Help_GroupControlsDoes>Задают дрессировку, приказы, лечение или зону всем животным группы.</UIRethemedAnimals_Help_GroupControlsDoes>
+  <UIRethemedAnimals_Help_GroupControlsDoes>Задают дрессировку, приказы, лечение, зону, дрессировщика или политику питания всем животным группы.</UIRethemedAnimals_Help_GroupControlsDoes>
   <UIRethemedAnimals_Help_GroupBy>«Группировать по» в меню сортировки</UIRethemedAnimals_Help_GroupBy>
   <UIRethemedAnimals_Help_GroupByDoes>Группирует животных по виду, зоне, хозяину или стадии жизни либо не группирует.</UIRethemedAnimals_Help_GroupByDoes>
   <UIRethemedAnimals_Help_GroupCount>Число на картинке</UIRethemedAnimals_Help_GroupCount>
@@ -453,7 +394,7 @@
   <UIRethemedAnimals_Help_BatchHeading>Кнопки в заголовке</UIRethemedAnimals_Help_BatchHeading>
   <UIRethemedAnimals_Help_BatchHeadingDoes>Задают зону, хозяина, дрессировщика, лечение или дрессировку и приказы всем выбранным.</UIRethemedAnimals_Help_BatchHeadingDoes>
   <UIRethemedAnimals_Help_BatchRow>Его строка</UIRethemedAnimals_Help_BatchRow>
-  <UIRethemedAnimals_Help_BatchRowDoes>Задаёт галочку дрессировки или приказа, лечение или зону всем выбранным, кому это доступно.</UIRethemedAnimals_Help_BatchRowDoes>
+  <UIRethemedAnimals_Help_BatchRowDoes>Задаёт галочку дрессировки или приказа, лечение, зону, дрессировщика или политику питания всем выбранным, кому это доступно.</UIRethemedAnimals_Help_BatchRowDoes>
   <UIRethemedAnimals_Help_BatchFold>Клик по заголовку</UIRethemedAnimals_Help_BatchFold>
   <UIRethemedAnimals_Help_BatchFoldDoes>Сворачивает или раскрывает строку.</UIRethemedAnimals_Help_BatchFoldDoes>
   <UIRethemedAnimals_Help_BatchClear>Кнопка сброса</UIRethemedAnimals_Help_BatchClear>
@@ -488,4 +429,51 @@
   <UIRethemedAnimals_Help_WindowsDoes>Открывают окна игры в стиле темы.</UIRethemedAnimals_Help_WindowsDoes>
   <UIRethemedAnimals_Help_Gear>Шестерёнка</UIRethemedAnimals_Help_Gear>
   <UIRethemedAnimals_Help_GearDoes>Открывает настройки: размер, панели, группы, столбцы и части подробностей.</UIRethemedAnimals_Help_GearDoes>
+  <UIRethemedAnimals_PenChipTip>Животные, которых принимает «{0}».</UIRethemedAnimals_PenChipTip>
+  <UIRethemedAnimals_NoPenChipTip>Загонные животные, которых не принимает ни один загон.</UIRethemedAnimals_NoPenChipTip>
+  <UIRethemedAnimals_Pen>Загон</UIRethemedAnimals_Pen>
+  <UIRethemedAnimals_NoPen>Нет загона</UIRethemedAnimals_NoPen>
+  <UIRethemedAnimals_PenTip>Нажмите, чтобы выбрать загон.</UIRethemedAnimals_PenTip>
+  <UIRethemedAnimals_InPenNow>Сейчас в загоне «{0}».</UIRethemedAnimals_InPenNow>
+  <UIRethemedAnimals_NotInPenNow>Сейчас не в загоне.</UIRethemedAnimals_NotInPenNow>
+  <UIRethemedAnimals_Menu_OnlyIn>Только в</UIRethemedAnimals_Menu_OnlyIn>
+  <UIRethemedAnimals_Menu_AllowedIn>Можно в</UIRethemedAnimals_Menu_AllowedIn>
+  <UIRethemedAnimals_PenByKind>По виду</UIRethemedAnimals_PenByKind>
+  <UIRethemedAnimals_PenByKindNote>Решает фильтр каждого загона</UIRethemedAnimals_PenByKindNote>
+  <UIRethemedAnimals_PenByKindAlready>Для них уже решают фильтры загонов.</UIRethemedAnimals_PenByKindAlready>
+  <UIRethemedAnimals_PenNote>Принимает: {0}</UIRethemedAnimals_PenNote>
+  <UIRethemedAnimals_NoPens>На этой карте нет загонов.</UIRethemedAnimals_NoPens>
+  <UIRethemedAnimals_NoPenAnimals>Никто из этих животных не содержится в загонах.</UIRethemedAnimals_NoPenAnimals>
+  <UIRethemedAnimals_FoodPolicy>Политика питания</UIRethemedAnimals_FoodPolicy>
+  <UIRethemedAnimals_FoodPolicyTip>Нажмите, чтобы выбрать, что может есть это животное.</UIRethemedAnimals_FoodPolicyTip>
+  <UIRethemedAnimals_Col_FoodPolicyTip>Что может есть каждое животное. Нажмите на ячейку, чтобы выбрать другое, или задайте многим сразу через «Групповые изменения».</UIRethemedAnimals_Col_FoodPolicyTip>
+  <UIRethemedAnimals_DefaultFoodPolicy>По умолчанию</UIRethemedAnimals_DefaultFoodPolicy>
+  <UIRethemedAnimals_EditFoodPolicyNote>Открывает «{0}» для изменения.</UIRethemedAnimals_EditFoodPolicyNote>
+  <UIRethemedAnimals_NoFoodPolicyAnimals>Ни у кого из этих животных нет политики питания.</UIRethemedAnimals_NoFoodPolicyAnimals>
+  <UIRethemedAnimals_BatchHandlerTip>Нажмите, чтобы выбрать одного дрессировщика для всех.</UIRethemedAnimals_BatchHandlerTip>
+  <UIRethemedAnimals_BatchFoodPolicyTip>Нажмите, чтобы выбрать одну политику питания для всех.</UIRethemedAnimals_BatchFoodPolicyTip>
+  <UIRethemedAnimals_BatchPenTip>Нажмите, чтобы выбрать загоны для всех.</UIRethemedAnimals_BatchPenTip>
+  <UIRethemedAnimals_Bulk_PenTip>Выбрать загоны, в которых содержатся эти животные. Животных, ограниченных зонами, это не меняет.</UIRethemedAnimals_Bulk_PenTip>
+  <UIRethemedAnimals_Bulk_FoodPolicyTip>Задать политику питания этим животным.</UIRethemedAnimals_Bulk_FoodPolicyTip>
+  <UIRethemedAnimals_Help_PenCell>Загон</UIRethemedAnimals_Help_PenCell>
+  <UIRethemedAnimals_Help_PenCellDoes>Выбирает загоны для животного. «Только в» убирает его из всех остальных загонов.</UIRethemedAnimals_Help_PenCellDoes>
+  <UIRethemedAnimals_Help_FoodPolicyCell>Политика питания</UIRethemedAnimals_Help_FoodPolicyCell>
+  <UIRethemedAnimals_Help_FoodPolicyCellDoes>Выбирает, что животному можно есть.</UIRethemedAnimals_Help_FoodPolicyCellDoes>
+  <UIRethemedAnimals_Help_GroupPen>Группа загона</UIRethemedAnimals_Help_GroupPen>
+  <UIRethemedAnimals_Help_GroupPenDoes>Содержит загонных животных, которых принимают её загоны, при группировке по зоне.</UIRethemedAnimals_Help_GroupPenDoes>
+  <UIRethemedAnimals_PresetTip>Сохраняет то, что сейчас у каждого животного, в текущий набор. Затем загружает выбранный.</UIRethemedAnimals_PresetTip>
+  <UIRethemedAnimals_PresetManage>Управление наборами</UIRethemedAnimals_PresetManage>
+  <UIRethemedAnimals_PresetManageTip>Открывает окно, где их можно добавлять, переименовывать и удалять.</UIRethemedAnimals_PresetManageTip>
+  <UIRethemedAnimals_PresetCopy>Копировать набор</UIRethemedAnimals_PresetCopy>
+  <UIRethemedAnimals_PresetCopyTip>Копирует текущий набор.</UIRethemedAnimals_PresetCopyTip>
+  <UIRethemedAnimals_PresetPaste>Вставить набор</UIRethemedAnimals_PresetPaste>
+  <UIRethemedAnimals_PresetPasteTip>Вставляет скопированный набор поверх текущего.</UIRethemedAnimals_PresetPasteTip>
+  <UIRethemedAnimals_PresetPasteNoneTip>Пока ничего не скопировано.</UIRethemedAnimals_PresetPasteNoneTip>
+  <UIRethemedAnimals_Help_Presets>Наборы</UIRethemedAnimals_Help_Presets>
+  <UIRethemedAnimals_Help_PresetPick>Клик по набору</UIRethemedAnimals_Help_PresetPick>
+  <UIRethemedAnimals_Help_PresetPickDoes>Сохраняет то, что сейчас у каждого животного, в текущий набор. Затем загружает выбранный.</UIRethemedAnimals_Help_PresetPickDoes>
+  <UIRethemedAnimals_Help_PresetManage>Шестерёнка</UIRethemedAnimals_Help_PresetManage>
+  <UIRethemedAnimals_Help_PresetManageDoes>Открывает окно, где наборы можно добавлять, переименовывать и удалять.</UIRethemedAnimals_Help_PresetManageDoes>
+  <UIRethemedAnimals_Help_PresetCopy>Копирование и вставка</UIRethemedAnimals_Help_PresetCopy>
+  <UIRethemedAnimals_Help_PresetCopyDoes>«Копировать» берёт текущий набор. «Вставить» помещает его поверх текущего.</UIRethemedAnimals_Help_PresetCopyDoes>
 </LanguageData>

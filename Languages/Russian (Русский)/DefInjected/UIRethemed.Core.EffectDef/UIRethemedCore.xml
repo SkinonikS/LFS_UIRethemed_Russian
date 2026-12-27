@@ -2,4 +2,13 @@
 <LanguageData>
   <UIRethemedCore_VoidMist.label>туман пустоты</UIRethemedCore_VoidMist.label>
   <UIRethemedCore_VoidMist.description>Чёрный туман, поднимающийся по краям, с тянущимися из него щупальцами пустоты, чёрными, переходящими в фиолетовый на концах.</UIRethemedCore_VoidMist.description>
+
+  <UIRethemedCore_Embers.label>угольки</UIRethemedCore_Embers.label>
+  <UIRethemedCore_Embers.description>Угольки, поднимающиеся и мерцающие от нижнего края, на лету остывая до красного.</UIRethemedCore_Embers.description>
+  <UIRethemedCore_Motes.label>искорки</UIRethemedCore_Motes.label>
+  <UIRethemedCore_Motes.description>Мягкие искорки света, медленно плывущие вверх, в цвете темы.</UIRethemedCore_Motes.description>
+  <UIRethemedCore_Stars.label>звёзды</UIRethemedCore_Stars.label>
+  <UIRethemedCore_Stars.description>Звёздное поле: несколько ярких и много тусклых звёзд, мерцающих и медленно плывущих на фоне.</UIRethemedCore_Stars.description>
+  <UIRethemedCore_Snow.label>снег</UIRethemedCore_Snow.label>
+  <UIRethemedCore_Snow.description>Падающий снег, который кружится и качается; ближайшие снежинки — самые крупные.</UIRethemedCore_Snow.description>
 </LanguageData>

@@ -4,10 +4,6 @@
   <UIRethemedInspectorTabs_Needs_TotalMoodEffect>Общее влияние на настроение</UIRethemedInspectorTabs_Needs_TotalMoodEffect>
   <UIRethemedInspectorTabs_Needs_TotalMoodEffectTip>Сумма влияния всех мыслей на настроение. Настроение стремится к базовому уровню плюс эта сумма.</UIRethemedInspectorTabs_Needs_TotalMoodEffectTip>
   <UIRethemedInspectorTabs_Needs_Minor>Второстепенные потребности</UIRethemedInspectorTabs_Needs_Minor>
-  <UIRethemedInspectorTabs_Needs_Heading>стремится к {0}</UIRethemedInspectorTabs_Needs_Heading>
-  <UIRethemedInspectorTabs_Needs_BreakExtreme>Крайний: {0}</UIRethemedInspectorTabs_Needs_BreakExtreme>
-  <UIRethemedInspectorTabs_Needs_BreakMajor>Серьёзный: {0}</UIRethemedInspectorTabs_Needs_BreakMajor>
-  <UIRethemedInspectorTabs_Needs_BreakMinor>Лёгкий: {0}</UIRethemedInspectorTabs_Needs_BreakMinor>
   <UIRethemedInspectorTabs_Needs_BreakThresholds>Пороги нервных срывов</UIRethemedInspectorTabs_Needs_BreakThresholds>
   <UIRethemedInspectorTabs_Needs_Level>Уровень</UIRethemedInspectorTabs_Needs_Level>
   <UIRethemedInspectorTabs_Needs_Current>Текущий</UIRethemedInspectorTabs_Needs_Current>
@@ -25,7 +21,5 @@
   <UIRethemedInspectorTabs_Needs_FromPrecept>От принципа</UIRethemedInspectorTabs_Needs_FromPrecept>
   <UIRethemedInspectorTabs_Needs_Positive>Положительные</UIRethemedInspectorTabs_Needs_Positive>
   <UIRethemedInspectorTabs_Needs_Negative>Отрицательные</UIRethemedInspectorTabs_Needs_Negative>
-
-  <!-- Добавлено 2026-12-08 -->
   <UIRethemedInspectorTabs_Needs_Major>Основные нужды</UIRethemedInspectorTabs_Needs_Major>
 </LanguageData>

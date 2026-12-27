@@ -8,7 +8,7 @@
 
 ## Переведённые модули
 
-Core, Main Bar, Inspector Tabs, Colonist Card, Notifications, Wildlife, History, Factions, Quests, Architect, Animals, Ideology, Work.
+Core, Main Bar, Inspector Tabs, Colonist Card, Notifications, Wildlife, History, Factions, Quests, Architect, Animals, Ideology, Work, Relationships, Info Card, Schedule, Colonist Portrait, Loading Screen, Assign, Saves, Plants, Research.
 
 ## Установка
 

@@ -95,4 +95,5 @@
   <UIRethemedFactions_RoadsOfTheRim.rows.1.label>дорожные бригады</UIRethemedFactions_RoadsOfTheRim.rows.1.label>
   <UIRethemedFactions_RoadsOfTheRim.rows.1.description>Эта фракция недавно помогала с дорогой и какое-то время не сможет снова.</UIRethemedFactions_RoadsOfTheRim.rows.1.description>
   <UIRethemedFactions_RoadsOfTheRim.rows.1.format>Через {0} дн.</UIRethemedFactions_RoadsOfTheRim.rows.1.format>
+  <UIRethemedFactions_AirTerritories.rows.0.format>Действует</UIRethemedFactions_AirTerritories.rows.0.format>
 </LanguageData>
